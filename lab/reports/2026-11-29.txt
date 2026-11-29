@@ -16,7 +16,7 @@ NFL
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0006), yards per carry (+0.0008), volume (−0.0001).
   Game sims vs the final
-    - Last 30 days: 46 games, winner right in 31 (67%); each team's points missed by 8.2 on average, running +0.9 vs projected. Furthest-leaning stat: rushing yards, +4.3 per player vs projected.
+    - Last 30 days: 52 games, winner right in 37 (71%); each team's points missed by 7.9 on average, running +0.9 vs projected. Furthest-leaning stat: rushing yards, +3.9 per player vs projected.
 
 CFB
   Picks
