@@ -1,0 +1,63 @@
+The Lab daily report, Sunday, Nov 29 (results from Saturday, Nov 28)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 12-11 −4.41u
+  CFB: 62-15 +2.58u / 7-1 +1.57u
+  NBA: 78-56 +2.93u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Featured picks this season: 186 of 336 (55%).
+    - Off calibration: Props Strong: running cold (142 of 265 hit vs 70% expected).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0006), yards per carry (+0.0008), volume (−0.0001).
+  Game sims vs the final
+    - Last 30 days: 46 games, winner right in 31 (67%); each team's points missed by 8.2 on average, running +0.9 vs projected. Furthest-leaning stat: rushing yards, +4.3 per player vs projected.
+
+CFB
+  Picks
+    - 18 picks are waiting on a final stat line: Ohio State to win (ML -425); Marshall to win (ML -230); Florida International to win (ML -470); South Carolina to win (ML -250); Penn State to win (ML -290); SMU to win (ML -285); South Florida to win (ML -238); USC to win (ML -205); Under 77.5; Oklahoma State to win (ML -225); Washington State to win (ML -162); Over 52.5; Pittsburgh to win (ML -355); Arizona to win (ML -325); UNLV to win (ML -198); Texas State to win (ML -290); Houston to win (ML -162); Over 39.5. They are graded on the next refresh after the result posts.
+  How the model did
+    - Winners (3 games): 2-1 (67%). By confidence: 70%+ hit 100% of 2, under 60% hit 0% of 1.
+    - Spreads (3 games): 1-2 (33%). By confidence: under 60% hit 33% of 3.
+    - Totals (3 games): 3-0 (100%). By confidence: under 60% hit 100% of 3.
+    - Furthest off: Texas at Texas A&M (projected 42.3 total, scored 22, −20.3); West Virginia at Utah (projected 67.2 total, scored 80, +12.8).
+    - Suggested college bets this season: 70-83 (46%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (296 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran +0.01 vs the pregame input (typical miss 7.2).
+    - Yards per play ran −0.07 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.5 points vs 12.3 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - Surest hit: Ryan Rollins under 6.5 assists (63%), finished with 6.
+    - Miss: Tre Jones under 6.5 assists at 63%. Finished with 8.
+    - Miss: Coby White under 16.5 points at 56%. Finished with 37.
+    - Miss: Naz Reid under 29.5 pts + reb + ast at 56%. Finished with 33.
+    - Miss: Andrew Nembhard over 1.5 threes made at 56%. Finished with 0.
+    - Miss: Nic Claxton over 1.5 assists at 56%. Finished with 1.
+    - Miss: Kel'el Ware under 13.5 points at 56%. Finished with 30.
+  How the model did
+    - Every lean the model made on 5 games: 189-180 (51%). By confidence: 70%+ hit 61% of 28, 60-70% hit 59% of 37, under 60% hit 49% of 304.
+    - Unders 50% (169), overs 53% (200).
+    - Furthest off among confident leans: Jalen Slawson pra (projected 22.1, had 5, line 9.5); Jarace Walker pra (projected 18.5, had 4, line 10.5); Jarace Walker points (projected 9.5, had 3, line 3.5).
+  Where it was off and why
+    - Re-run with the minutes players really got, 4074 of 8439 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.6 per player vs the projection (typical miss 5.1).
+    - Team scoring: rotations scored −4.1 points per team vs projected (typical miss 12.8).
+  Model changes
+    - Refit this morning on every box score through 2026-11-28; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - IND 107-108 CHI (sims IND 119-116 CHI, winner ✗); biggest misses: Kelly Oubre Jr. 19 points (sims 11.1), Jalen Slawson 2 points (sims 8.1)
+    - OKC 111-119 MIL (sims OKC 126-98 MIL, winner ✗); biggest misses: Kel'el Ware 30 points (sims 7.7), Ryan Rollins 28 points (sims 11)
+    - BKN 118-116 CHA (sims BKN 107-103 CHA, winner ✓); biggest misses: Coby White 37 points (sims 13.9), Brandon Miller 4 points (sims 20.3)
+    - ORL 116-91 WSH (sims ORL 119-117 WSH, winner ✓); biggest misses: Desmond Bane 7 points (sims 20.6), Nikola Vucevic 15 points (sims 4.8)
+    - Last 30 days: 162 games, winner right in 90 (56%); each team's points missed by 10.5 on average (the book's line by 9.3), running -1.7 vs projected. Furthest-leaning stat: rebounds, -0.2 per player vs projected.
