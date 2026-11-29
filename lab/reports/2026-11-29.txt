@@ -3,7 +3,7 @@ The Lab daily report, Sunday, Nov 29 (results from Saturday, Nov 28)
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 12-11 −4.41u
-  CFB: 62-15 +2.58u / 7-1 +1.57u
+  CFB: 73-19 +3.21u / 7-1 +1.57u
   NBA: 78-56 +2.93u / 26-12 +2.50u
 
 NFL
@@ -20,18 +20,23 @@ NFL
 
 CFB
   Picks
-    - 18 picks are waiting on a final stat line: Ohio State to win (ML -425); Marshall to win (ML -230); Florida International to win (ML -470); South Carolina to win (ML -250); Penn State to win (ML -290); SMU to win (ML -285); South Florida to win (ML -238); USC to win (ML -205); Under 77.5; Oklahoma State to win (ML -225); Washington State to win (ML -162); Over 52.5; Pittsburgh to win (ML -355); Arizona to win (ML -325); UNLV to win (ML -198); Texas State to win (ML -290); Houston to win (ML -162); Over 39.5. They are graded on the next refresh after the result posts.
+    - Surest hit: Florida International to win (ML -470) (80%), final 16–28.
+    - Miss: Pittsburgh to win (ML -355) at 74%. Final 17–41.
+    - Miss: Texas State to win (ML -290) at 71%. Final 31–37.
+    - Miss: SMU to win (ML -285) at 70%. Final 34–35.
+    - Miss: South Carolina to win (ML -250) at 70%. Final 17–21.
+    - Miss: Over 39.5 at 51%. Final 13–16 (29 total).
   How the model did
-    - Winners (3 games): 2-1 (67%). By confidence: 70%+ hit 100% of 2, under 60% hit 0% of 1.
-    - Spreads (3 games): 1-2 (33%). By confidence: under 60% hit 33% of 3.
-    - Totals (3 games): 3-0 (100%). By confidence: under 60% hit 100% of 3.
-    - Furthest off: Texas at Texas A&M (projected 42.3 total, scored 22, −20.3); West Virginia at Utah (projected 67.2 total, scored 80, +12.8).
-    - Suggested college bets this season: 70-83 (46%).
+    - Winners (56 games): 35-21 (63%). By confidence: 70%+ hit 89% of 19, 60-70% hit 78% of 9, under 60% hit 39% of 28.
+    - Spreads (56 games): 30-26 (54%). By confidence: under 60% hit 54% of 56.
+    - Totals (56 games): 30-26 (54%). By confidence: under 60% hit 54% of 56.
+    - Furthest off: Kansas at Oklahoma State (projected 64 total, scored 96, +32.0); New Mexico State at Middle Tennessee (projected 52.1 total, scored 84, +31.9).
+    - Suggested college bets this season: 78-97 (45%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (296 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran +0.01 vs the pregame input (typical miss 7.2).
-    - Yards per play ran −0.07 vs the pregame input (typical miss 1).
-    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8 points (348 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.16 vs the pregame input (typical miss 7.3).
+    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.04 vs the pregame input (typical miss 0.9).
   Model changes
     - Totals: typical miss 12.5 points vs 12.3 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
 
