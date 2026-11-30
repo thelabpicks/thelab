@@ -16,7 +16,7 @@ NFL
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0006), yards per carry (+0.0008), volume (−0.0001).
   Game sims vs the final
-    - Last 30 days: 52 games, winner right in 37 (71%); each team's points missed by 7.9 on average, running +0.9 vs projected. Furthest-leaning stat: rushing yards, +3.9 per player vs projected.
+    - Last 30 days: 55 games, winner right in 39 (71%); each team's points missed by 7.7 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -13.7 per player vs projected.
 
 CFB
   Picks
@@ -65,4 +65,4 @@ NBA
     - OKC 111-119 MIL (sims OKC 126-98 MIL, winner ✗); biggest misses: Kel'el Ware 30 points (sims 7.7), Ryan Rollins 28 points (sims 11)
     - BKN 118-116 CHA (sims BKN 107-103 CHA, winner ✓); biggest misses: Coby White 37 points (sims 13.9), Brandon Miller 4 points (sims 20.3)
     - ORL 116-91 WSH (sims ORL 119-117 WSH, winner ✓); biggest misses: Desmond Bane 7 points (sims 20.6), Nikola Vucevic 15 points (sims 4.8)
-    - Last 30 days: 162 games, winner right in 90 (56%); each team's points missed by 10.5 on average (the book's line by 9.3), running -1.7 vs projected. Furthest-leaning stat: rebounds, -0.2 per player vs projected.
+    - Last 30 days: 158 games, winner right in 87 (55%); each team's points missed by 10.3 on average (the book's line by 9.1), running -1.9 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
