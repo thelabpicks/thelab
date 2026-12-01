@@ -8,13 +8,29 @@ Records count only picks at a line a sportsbook posted with a 60%+ chance at loc
 
 NFL
   Picks
-    - 9 picks are waiting on a final stat line: Ted Hurst III under 2.5 receptions; Bucky Irving under 2.5 receptions; Cade Otton under 25.5 receiving yards; Bryce Young under 1.5 passing TDs; Jalen Coker under 3.5 receptions; Baker Mayfield under 1.5 passing TDs; Chuba Hubbard under 18.5 receiving yards; Chris Godwin Jr. over 2.5 receptions; Tommy Tremble under 2.5 receptions. They are graded on the next refresh after the result posts.
+    - Surest hit: Bucky Irving under 2.5 receptions (59%), finished with 2.
+    - Miss: Ted Hurst III under 2.5 receptions at 64%. Finished with 3.
+    - Miss: Cade Otton under 25.5 receiving yards at 58%. Finished with 60.
+    - Miss: Bryce Young under 1.5 passing TDs at 57%. Finished with 2.
+    - Miss: Jalen Coker under 3.5 receptions at 57%. Finished with 6.
+    - Miss: Chuba Hubbard under 18.5 receiving yards at 57%. Finished with 22.
+    - Graded since the last report: Josh Cameron under 3.5 receptions ✗; Tai Felton under 2.5 receptions ✓; Jordyn Tyson under 45.5 receiving yards ✓; Geno Smith under 1.5 passing TDs ✓; Christian McCaffrey under 4.5 receptions ✗; Zach Charbonnet under 56.5 rushing yards ✗; Keenan Allen over 2.5 receptions ✗; KC Concepcion under 4.5 receptions ✗; Dylan Sampson under 20.5 receiving yards ✓; Quinshon Judkins under 61.5 rushing yards ✓; Ashton Jeanty under 46.5 rushing yards ✓.
   How the model did
-    - Featured picks this season: 186 of 336 (55%).
-    - Off calibration: Props Strong: running cold (142 of 265 hit vs 70% expected).
+    - Every graded prop and TD lean on 1 game: 15-34 (31%). By confidence: 70%+ hit 0% of 1, 60-70% hit 33% of 6, under 60% hit 31% of 42.
+    - Featured picks this season: 222 of 393 (56%).
+    - Off calibration: Props Strong: running cold (174 of 317 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (272 of 483 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 23.0 to 13.8, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.5 passes over 170). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Favorite's margin vs spread keeps running above the pregame input (+2.2 points over 85). Watching it; no automatic correction for this input.
+    - Expected players who sat out keeps running above the pregame input (+0.8 players over 170). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.3 yards over 152). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+1.0 pct pts over 1948). Watching it; no automatic correction for this input.
+    - Biggest misses: Josh Johnson pass yards (sim 268.9, had 66; team volume); Baker Mayfield pass yards (sim 168.4, had 323; team volume); Joe Burrow pass yards (sim 289.8, had 141; team volume).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
-    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0006), yards per carry (+0.0008), volume (−0.0001).
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0005), yards per carry (+0.0005), volume (−0.0001).
   Game sims vs the final
     - CAR 38-20 TB (sims CAR 20-23 TB, winner ✗); biggest misses: Baker Mayfield 323 passing yards (sims 179.5), Chuba Hubbard 198 rushing yards (sims 61.8)
     - Last 30 days: 57 games, winner right in 39 (68%); each team's points missed by 7.7 on average, running +0.9 vs projected. Furthest-leaning stat: rushing yards, +4.2 per player vs projected.
