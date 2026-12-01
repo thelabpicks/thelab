@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "ran_at": "2026-11-30T21:55:51+00:00",
+  "date": "2026-12-01",
+  "ran_at": "2026-12-01T06:18:20+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -53,15 +53,19 @@
   },
   "espn": {
     "injuries": {
-      "saved": "2026-11-30.json",
-      "items": 28
+      "saved": "2026-12-01.json",
+      "items": 29
     },
     "scoreboard": {
-      "saved": "2026-11-30.json",
-      "items": 7
+      "saved": "2026-12-01.json",
+      "items": 8
     }
   },
   "espn_box": {
+    "2026-11-30": {
+      "finals": 7,
+      "saved": 7
+    },
     "2026-11-29": {
       "finals": 10,
       "saved": 10
@@ -69,28 +73,44 @@
     "2026-11-28": {
       "finals": 5,
       "saved": 5
-    },
-    "2026-11-27": {
-      "finals": 11,
-      "saved": 11
     }
   },
   "official_injuries": {
-    "saved": "2026-11-30.json",
-    "players": 88,
-    "report": "Injury-Report_2026-11-30_04_45PM.pdf"
+    "saved": "2026-12-01.json",
+    "players": 77,
+    "report": "Injury-Report_2026-12-01_01_15AM.pdf"
   },
   "rosters": {
     "teams": 30,
     "errors": {}
   },
   "espn_props": {
-    "saved": "2026-11-30.json",
-    "lines": 372,
-    "errors": {}
+    "saved": "2026-12-01.json",
+    "lines": 221,
+    "errors": {
+      "401910070": "HTTP Error 404: Not Found",
+      "401910072": "HTTP Error 404: Not Found",
+      "401910075": "HTTP Error 404: Not Found",
+      "401910074": "HTTP Error 404: Not Found"
+    }
   },
   "odds": {
-    "kept": "2026-11-30.json"
+    "saved": "2026-12-01.json",
+    "game_lines": 0,
+    "props": 0,
+    "budget": {
+      "plan": "free",
+      "allowance": 500.0,
+      "reserve": 200.0,
+      "remaining": 497.0,
+      "game_lines": false,
+      "espn_lines": true,
+      "props": false,
+      "cost": 0,
+      "reason": "free plan: player props need a paid plan"
+    },
+    "credits_remaining": 497.0,
+    "errors": []
   },
   "license": "NBA box scores and schedules: sportsdataverse / hoopR (ESPN data), https://github.com/sportsdataverse/sportsdataverse-data. Injuries and scoreboard: ESPN public site feed."
 }
