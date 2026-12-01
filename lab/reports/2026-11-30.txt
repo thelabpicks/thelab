@@ -71,4 +71,4 @@ NBA
     - PHX 105-112 UTAH (sims PHX 113-114 UTAH, winner ✓); biggest misses: Jaxson Hayes 1 points (sims 11), Jusuf Nurkic 13 assists (sims 3.5)
     - BOS 105-126 SA (sims BOS 109-112 SA, winner ✓); biggest misses: De'Aaron Fox 2 points (sims 12.5)
     - MIA 124-119 CLE (sims MIA 114-120 CLE, winner ✗); biggest misses: Jarrett Allen 21 points (sims 12.2), Meleek Thomas 18 points (sims 10.2)
-    - Last 30 days: 156 games, winner right in 85 (54%); each team's points missed by 10.3 on average (the book's line by 9.1), running -1.9 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
+    - Last 30 days: 153 games, winner right in 82 (54%); each team's points missed by 10.3 on average (the book's line by 9.2), running -2.1 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
