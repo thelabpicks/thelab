@@ -26,7 +26,7 @@ NFL
     - NYG 34-30 IND (sims NYG 24-18 IND, winner ✓); biggest misses: Malachi Fields 140 receiving yards (sims 34), Jonathan Taylor 133 rushing yards (sims 72.6)
     - NYJ 23-12 MIA (sims NYJ 23-17 MIA, winner ✓); biggest misses: Garrett Wilson 94 receiving yards (sims 57), Ollie Gordon II 48 receiving yards (sims 11.4)
     - TEN 20-37 JAX (sims TEN 17-31 JAX, winner ✓); biggest misses: Carnell Tate 141 receiving yards (sims 73.8), Trevor Lawrence 1 rushing yards (sims 35.6)
-    - Last 30 days: 56 games, winner right in 39 (70%); each team's points missed by 7.7 on average, running +0.8 vs projected. Furthest-leaning stat: passing yards, -13.8 per player vs projected.
+    - Last 30 days: 57 games, winner right in 39 (68%); each team's points missed by 7.7 on average, running +0.9 vs projected. Furthest-leaning stat: rushing yards, +4.2 per player vs projected.
 
 CFB
   Picks
@@ -38,12 +38,12 @@ CFB
     - Furthest off: Texas State at Utah State (projected 54.6 total, scored 68, +13.4); Sacramento State at Hawai'i (projected 41.8 total, scored 29, −12.8).
     - Suggested college bets this season: 78-97 (45%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8 points (348 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.16 vs the pregame input (typical miss 7.3).
-    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
-    - Turnovers ran +0.04 vs the pregame input (typical miss 0.9).
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (363 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.04 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
   Model changes
-    - Totals: typical miss 12.5 points vs 12.3 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
 
 NBA
   Picks
@@ -71,4 +71,4 @@ NBA
     - PHX 105-112 UTAH (sims PHX 113-114 UTAH, winner ✓); biggest misses: Jaxson Hayes 1 points (sims 11), Jusuf Nurkic 13 assists (sims 3.5)
     - BOS 105-126 SA (sims BOS 109-112 SA, winner ✓); biggest misses: De'Aaron Fox 2 points (sims 12.5)
     - MIA 124-119 CLE (sims MIA 114-120 CLE, winner ✗); biggest misses: Jarrett Allen 21 points (sims 12.2), Meleek Thomas 18 points (sims 10.2)
-    - Last 30 days: 154 games, winner right in 82 (53%); each team's points missed by 10.3 on average (the book's line by 9.1), running -2.1 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
+    - Last 30 days: 156 games, winner right in 84 (54%); each team's points missed by 10.3 on average (the book's line by 9.1), running -2.2 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
