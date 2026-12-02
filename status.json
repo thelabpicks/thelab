@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "ran_at": "2026-12-01T11:03:39+00:00",
+  "date": "2026-12-02",
+  "ran_at": "2026-12-02T06:30:20+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -36,30 +36,36 @@
     },
     {
       "file": "player_box_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 4258872
     },
     {
       "file": "nba_schedule_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 3791646
     }
   ],
   "box_scores": {
     "season": 2027,
-    "games": 296,
-    "player_rows": 6583,
-    "last_game_date": "2026-11-29"
+    "games": 303,
+    "player_rows": 6732,
+    "last_game_date": "2026-11-30"
   },
   "espn": {
     "injuries": {
-      "saved": "2026-12-01.json",
-      "items": 29
+      "saved": "2026-12-02.json",
+      "items": 28
     },
     "scoreboard": {
-      "saved": "2026-12-01.json",
-      "items": 8
+      "saved": "2026-12-02.json",
+      "items": 11
     }
   },
   "espn_box": {
+    "2026-12-01": {
+      "finals": 7,
+      "saved": 7
+    },
     "2026-11-30": {
       "finals": 7,
       "saved": 7
@@ -67,28 +73,49 @@
     "2026-11-29": {
       "finals": 10,
       "saved": 10
-    },
-    "2026-11-28": {
-      "finals": 5,
-      "saved": 5
     }
   },
   "official_injuries": {
-    "saved": "2026-12-01.json",
-    "players": 77,
-    "report": "Injury-Report_2026-12-01_06_00AM.pdf"
+    "saved": "2026-12-02.json",
+    "players": 64,
+    "report": "Injury-Report_2026-12-02_01_15AM.pdf"
   },
   "rosters": {
     "teams": 30,
     "errors": {}
   },
   "espn_props": {
-    "saved": "2026-12-01.json",
-    "lines": 428,
-    "errors": {}
+    "saved": "2026-12-02.json",
+    "lines": 84,
+    "errors": {
+      "401910076": "HTTP Error 404: Not Found",
+      "401910077": "HTTP Error 404: Not Found",
+      "401910079": "HTTP Error 404: Not Found",
+      "401910080": "HTTP Error 404: Not Found",
+      "401910081": "HTTP Error 404: Not Found",
+      "401910085": "HTTP Error 404: Not Found",
+      "401910088": "HTTP Error 404: Not Found",
+      "401910083": "HTTP Error 404: Not Found",
+      "401910084": "HTTP Error 404: Not Found"
+    }
   },
   "odds": {
-    "kept": "2026-12-01.json"
+    "saved": "2026-12-02.json",
+    "game_lines": 0,
+    "props": 0,
+    "budget": {
+      "plan": "free",
+      "allowance": 500.0,
+      "reserve": 200.0,
+      "remaining": 497.0,
+      "game_lines": false,
+      "espn_lines": true,
+      "props": false,
+      "cost": 0,
+      "reason": "free plan: player props need a paid plan"
+    },
+    "credits_remaining": 497.0,
+    "errors": []
   },
   "license": "NBA box scores and schedules: sportsdataverse / hoopR (ESPN data), https://github.com/sportsdataverse/sportsdataverse-data. Injuries and scoreboard: ESPN public site feed."
 }
