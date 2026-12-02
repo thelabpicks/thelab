@@ -1,0 +1,55 @@
+The Lab daily report, Wednesday, Dec 2 (results from Tuesday, Dec 1)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 12-11 −4.41u
+  CFB: 73-19 +3.21u / 7-1 +1.57u
+  NBA: 90-63 +2.93u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Featured picks this season: 222 of 393 (56%).
+    - Off calibration: Props Strong: running cold (174 of 317 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (272 of 483 hit vs 61% expected).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0005), yards per carry (+0.0005), volume (−0.0001).
+  Game sims vs the final
+    - Last 30 days: 45 games, winner right in 30 (67%); each team's points missed by 7.4 on average, running +1.1 vs projected. Furthest-leaning stat: interceptions, +0.1 per player vs projected.
+
+CFB
+  Picks
+    - No CFB picks were played on this day.
+  How the model did
+    - Suggested college bets this season: 78-97 (45%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (363 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.04 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - Surest hit: Reed Sheppard under 3.5 assists (64%), finished with 1.
+    - Miss: Tyrese Haliburton over 2.5 rebounds at 63%. Finished with 2.
+    - Miss: Draymond Green over 4.5 assists at 63%. Finished with 1.
+    - Miss: Oso Ighodaro over 2.5 assists at 63%. Finished with 1.
+    - Miss: Karl-Anthony Towns under 21.5 points at 56%. Finished with 23.
+    - 1 pick is waiting on a final stat line: Donovan Clingan under 12.5 rebounds. It is graded on the next refresh after the result posts.
+  How the model did
+    - Every lean the model made on 7 games: 304-240 (56%). By confidence: 70%+ hit 71% of 24, 60-70% hit 64% of 75, under 60% hit 54% of 445.
+    - Unders 58% (262), overs 54% (282).
+    - Furthest off among confident leans: Georges Niang pra (projected 18.2, had 5, line 10.5); Jaylen Wells pra (projected 21.1, had 9, line 14.5); Jahmai Mashack pra (projected 10.6, had 3, line 3.5).
+  Where it was off and why
+    - Re-run with the minutes players really got, 4458 of 9271 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.6 per player vs the projection (typical miss 5).
+    - Team scoring: rotations scored −4.1 points per team vs projected (typical miss 12.6).
+  Model changes
+    - Refit this morning on every box score through 2026-12-01; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - Last 30 days: 152 games, winner right in 82 (54%); each team's points missed by 10.2 on average (the book's line by 9), running -2.4 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
