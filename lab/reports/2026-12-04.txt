@@ -44,13 +44,24 @@ CFB
 
 NBA
   Picks
-    - 10 picks are waiting on a final stat line: Trae Young over 15.5 points; AJ Dybantsa under 1.5 threes made; Meleek Thomas over 1.5 threes made; Donovan Mitchell under 38.5 pts + reb + ast; Josh Giddey under 30.5 pts + reb + ast; Jarrett Allen under 15.5 points; Ace Bailey over 1.5 threes made; Scoot Henderson over 18.5 pts + reb + ast; Jusuf Nurkic over 8.5 points; Jrue Holiday over 13.5 points. They are graded on the next refresh after the result posts.
+    - Surest hit: Donovan Mitchell under 38.5 pts + reb + ast (56%), finished with 32.
+    - Miss: Trae Young over 15.5 points at 56%. Finished with 12.
+    - Miss: Meleek Thomas over 1.5 threes made at 56%. Finished with 1.
+    - Miss: Ace Bailey over 1.5 threes made at 56%. Finished with 1.
+    - Miss: Jusuf Nurkic over 8.5 points at 56%. Finished with 5.
+    - Miss: Jarrett Allen under 15.5 points at 56%. Finished with 22.
+    - Miss: Jrue Holiday over 13.5 points at 56%. Finished with 12.
+    - Graded since the last report: Scottie Barnes over 4.5 assists (void).
+  How the model did
+    - Every lean the model made on 3 games: 121-121 (50%). By confidence: 70%+ hit 67% of 12, 60-70% hit 60% of 15, under 60% hit 48% of 215.
+    - Unders 51% (103), overs 49% (139).
+    - Furthest off among confident leans: Alex Sarr pra (projected 21.3, had 12, line 14.5).
   Where it was off and why
-    - Re-run with the minutes players really got, 4628 of 9671 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 4678 of 9792 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 5).
-    - Team scoring: rotations scored −4.0 points per team vs projected (typical miss 12.7).
+    - Team scoring: rotations scored −4.1 points per team vs projected (typical miss 12.6).
   Model changes
-    - Refit this morning on every box score through 2026-12-02; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Refit this morning on every box score through 2026-12-03; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
     - CLE 116-104 CHI (sims CLE 120-116 CHI, winner ✓); biggest misses: Jordan Hawkins 0 points (sims 11.5), Meleek Thomas 5 points (sims 13.5)
