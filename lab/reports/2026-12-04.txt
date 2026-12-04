@@ -1,0 +1,58 @@
+The Lab daily report, Friday, Dec 4 (results from Thursday, Dec 3)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 12-11 −4.41u
+  CFB: 73-19 +3.21u / 7-1 +1.57u
+  NBA: 94-66 +3.47u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Every graded prop and TD lean on 1 game: 26-34 (43%). By confidence: 70%+ hit 91% of 11, 60-70% hit 58% of 12, under 60% hit 24% of 37.
+    - Featured picks this season: 235 of 409 (57%).
+    - Off calibration: Props Strong: running cold (186 of 331 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (280 of 495 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 23.0 to 13.8, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.5 passes over 172). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Favorite's margin vs spread keeps running above the pregame input (+2.2 points over 86). Watching it; no automatic correction for this input.
+    - Expected players who sat out keeps running above the pregame input (+0.8 players over 172). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.3 yards over 154). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+0.9 pct pts over 1972). Watching it; no automatic correction for this input.
+    - Biggest misses: Patrick Mahomes pass yards (sim 200.6, had 315; team volume); Matthew Stafford pass yards (sim 217.2, had 126; team volume); Josh Downs rec yards (sim 9.3, had 86; his role).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0006), yards per carry (+0.0008), volume (−0.0000).
+  Game sims vs the final
+    - KC 17-10 LA (sims KC 23-20 LA, winner ✓); biggest misses: Josh Downs 86 receiving yards (sims 23.2), Kyren Williams 1 receiving yards (sims 50.6)
+    - Last 30 days: 45 games, winner right in 31 (69%); each team's points missed by 7.4 on average, running +0.9 vs projected. Furthest-leaning stat: interceptions, +0.1 per player vs projected.
+
+CFB
+  Picks
+    - No CFB picks were played on this day.
+  How the model did
+    - Suggested college bets this season: 78-97 (45%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (363 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.04 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - 10 picks are waiting on a final stat line: Trae Young over 15.5 points; AJ Dybantsa under 1.5 threes made; Meleek Thomas over 1.5 threes made; Donovan Mitchell under 38.5 pts + reb + ast; Josh Giddey under 30.5 pts + reb + ast; Jarrett Allen under 15.5 points; Ace Bailey over 1.5 threes made; Scoot Henderson over 18.5 pts + reb + ast; Jusuf Nurkic over 8.5 points; Jrue Holiday over 13.5 points. They are graded on the next refresh after the result posts.
+  Where it was off and why
+    - Re-run with the minutes players really got, 4628 of 9671 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.5 per player vs the projection (typical miss 5).
+    - Team scoring: rotations scored −4.0 points per team vs projected (typical miss 12.7).
+  Model changes
+    - Refit this morning on every box score through 2026-12-02; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - CLE 116-104 CHI (sims CLE 120-116 CHI, winner ✓); biggest misses: Jordan Hawkins 0 points (sims 11.5), Meleek Thomas 5 points (sims 13.5)
+    - WSH 121-125 MIA (sims WSH 123-115 MIA, winner ✗); biggest misses: Tre Johnson 22 points (sims 7.5), Kyshawn George 28 points (sims 16.5)
+    - Last 30 days: 152 games, winner right in 80 (53%); each team's points missed by 10 on average (the book's line by 8.9), running -2.3 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
