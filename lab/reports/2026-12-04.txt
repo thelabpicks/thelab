@@ -66,4 +66,4 @@ NBA
   Game sims vs the final
     - CLE 116-104 CHI (sims CLE 120-116 CHI, winner ✓); biggest misses: Jordan Hawkins 0 points (sims 11.5), Meleek Thomas 5 points (sims 13.5)
     - WSH 121-125 MIA (sims WSH 123-115 MIA, winner ✗); biggest misses: Tre Johnson 22 points (sims 7.5), Kyshawn George 28 points (sims 16.5)
-    - Last 30 days: 152 games, winner right in 80 (53%); each team's points missed by 10 on average (the book's line by 8.9), running -2.3 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
+    - Last 30 days: 138 games, winner right in 72 (52%); each team's points missed by 10.2 on average (the book's line by 9.1), running -2.5 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
