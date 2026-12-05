@@ -45,7 +45,7 @@ NBA
     - Every lean the model made on 2 games: 81-68 (54%). By confidence: 70%+ hit 75% of 4, 60-70% hit 67% of 15, under 60% hit 52% of 130.
     - Unders 64% (75), overs 45% (74).
   Where it was off and why
-    - Re-run with the minutes players really got, 4712 of 9860 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 4711 of 9858 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 5).
     - Team scoring: rotations scored −4.0 points per team vs projected (typical miss 12.6).
   Model changes
