@@ -3,7 +3,7 @@ The Lab daily report, Saturday, Dec 5 (results from Friday, Dec 4)
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 12-11 −4.41u
-  CFB: 73-19 +3.21u / 7-1 +1.57u
+  CFB: 75-20 +3.08u / 7-1 +1.57u
   NBA: 94-66 +3.47u / 26-12 +2.50u
 
 NFL
@@ -15,15 +15,21 @@ NFL
     - Off calibration: Props Solid: running cold (280 of 495 hit vs 61% expected).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
-    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0006), yards per carry (+0.0008), volume (−0.0000).
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0005), yards per carry (+0.0005), volume (−0.0000).
   Game sims vs the final
     - Last 30 days: 45 games, winner right in 31 (69%); each team's points missed by 7.4 on average, running +0.9 vs projected. Furthest-leaning stat: interceptions, +0.1 per player vs projected.
 
 CFB
   Picks
-    - 5 picks are waiting on a final stat line: Liberty to win (ML -500); Georgia Southern to win (ML -170); Utah to win (ML -120); Under 62.5; New Mexico to win (ML -355). They are graded on the next refresh after the result posts.
+    - Surest hit: New Mexico to win (ML -355) (75%), final 27–30.
+    - Miss: Liberty to win (ML -500) at 79%. Final 20–17.
+    - Miss: Under 62.5 at 55%. Final 33–34 (67 total).
   How the model did
-    - Suggested college bets this season: 78-97 (45%).
+    - Winners (5 games): 5-0 (100%). By confidence: 70%+ hit 100% of 2, 60-70% hit 100% of 1, under 60% hit 100% of 2.
+    - Spreads (5 games): 1-4 (20%). By confidence: under 60% hit 20% of 5.
+    - Totals (5 games): 2-3 (40%). By confidence: under 60% hit 40% of 5.
+    - Furthest off: North Dakota State at New Mexico (projected 37.8 total, scored 57, +19.2); Jacksonville State at Liberty (projected 51 total, scored 37, −14.0).
+    - Suggested college bets this season: 78-98 (44%).
   Where it was off and why
     - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (363 games), so most of the miss was the inputs, not chance.
     - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
