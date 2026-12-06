@@ -17,7 +17,7 @@ NFL
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0005), yards per carry (+0.0005), volume (−0.0000).
   Game sims vs the final
-    - Last 30 days: 45 games, winner right in 31 (69%); each team's points missed by 7.4 on average, running +0.9 vs projected. Furthest-leaning stat: interceptions, +0.1 per player vs projected.
+    - Last 30 days: 44 games, winner right in 30 (68%); each team's points missed by 7.4 on average, running +0.8 vs projected. Furthest-leaning stat: interceptions, +0.1 per player vs projected.
 
 CFB
   Picks
@@ -60,4 +60,4 @@ NBA
   Game sims vs the final
     - SA 129-122 DAL (sims SA 122-116 DAL, winner ✓); biggest misses: Daniel Gafford 32 points (sims 10.1), Cooper Flagg 38 points (sims 23.5)
     - PHI 98-107 ATL (sims PHI 121-110 ATL, winner ✗); biggest misses: Anfernee Simons 0 points (sims 11.1), Dyson Daniels 17 points (sims 9.2)
-    - Last 30 days: 140 games, winner right in 73 (52%); each team's points missed by 10.2 on average (the book's line by 9.2), running -2.5 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
+    - Last 30 days: 139 games, winner right in 72 (52%); each team's points missed by 10.2 on average (the book's line by 9.2), running -2.5 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
