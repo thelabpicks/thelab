@@ -44,6 +44,10 @@ export type Answer = {
 };
 
 const MIN_EDGE = 0.03;
+/** Price band where our anytime-TD chance beat the best US price in the W7-13 2026 replay (+30 to +39% ROI on 244 bets).
+ * The band was chosen after looking at the data, so it is a forward test. Past +800 there was no edge at all. */
+export const TD_VALUE_MIN = 200;
+export const TD_VALUE_MAX = 800;
 const RISKY = new Set(["Questionable", "Doubtful", "Out"]);
 
 /* ------------------------------------------------------------------ vocabulary */
@@ -333,7 +337,10 @@ export function answerProps(d: AskData, market: string, n: number, f: Filters, s
 export function answerValue(d: AskData, n: number, f: Filters, markets?: string[]): Answer {
   if (!d.feed.at) return { title: "Best value bets", summary: "Value needs sportsbook prices, and none are loaded for this week yet. They arrive with the Saturday price pull.", notes: [], followups: ["Top 5 TD scorers", "One TD scorer from each game"] };
   const ms = markets ?? ["td", ...Object.keys(d.props)];
-  const all = ms.flatMap((m) => (m === "td" ? tdPool(d, f) : propPool(d, m, f))).filter((p) => p.edge != null && p.edge >= MIN_EDGE);
+  const tdOnly = ms.length === 1 && ms[0] === "td";
+  // Longshots past +800 showed no edge in any market, so they never make the value list. A TD-only ask keeps the tested +200..+800 band.
+  const all = ms.flatMap((m) => (m === "td" ? tdPool(d, f) : propPool(d, m, f)))
+    .filter((p) => p.edge != null && p.edge >= MIN_EDGE && p.price != null && p.price <= TD_VALUE_MAX && (!tdOnly || p.price >= TD_VALUE_MIN));
   all.sort((a, b) => (b.edge as number) - (a.edge as number));
   const seen = new Set<string>();
   const picks = all.filter((p) => (seen.has(p.id) ? false : (seen.add(p.id), true))).slice(0, n);
@@ -341,7 +348,10 @@ export function answerValue(d: AskData, n: number, f: Filters, markets?: string[
   return {
     title: `Best value${describe(f) ? ` (${describe(f)})` : ""}`,
     summary: "Where our chance beats the chance implied by the best price at any US book by the widest margin (3 points minimum).",
-    picks, notes: ["The implied chance includes the book's margin. An edge is an estimate, not a sure thing; the against-the-books record on the Track record page builds week by week.", ...noteTier(picks)],
+    picks, notes: ["The implied chance includes the book's margin. An edge is an estimate, not a sure thing; the against-the-books record on the Track record page builds week by week.",
+      "Prices past +800 are left out: those longshots showed no edge over the best book price.",
+      ...(tdOnly ? [`TD value is limited to +${TD_VALUE_MIN} to +${TD_VALUE_MAX}, where our chance beat the best price in weeks 7-13 of 2026. That band was picked after looking, so treat it as a test that is still running.`] : []),
+      ...noteTier(picks)],
     followups: ["Build a value parlay", "Top 5 TD scorers", "One TD scorer from each game"],
   };
 }
