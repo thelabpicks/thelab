@@ -4,7 +4,7 @@ import { useQuery } from "@tanstack/react-query";
 import { ChevronDown, Star, Trophy } from "lucide-react";
 import { STATIC } from "@/lib/api";
 import { chicago, cn, pct } from "@/lib/format";
-import { BET, BOARD_MIN_PRICE, confidenceOf, counts, isBet, LEAN_ONLY_ADVICE, leanOnly, DAILY_MIN_CHANCE, DAILY_MIN_EDGE, LEAN, SPORTS, SURE, SPORT_LABEL, playDate, tally, type DailyPick, type LabBoard, type LabPick, type LabRecord, type Sport } from "@/lib/lab";
+import { BET, BOARD_MIN_PRICE, confidenceOf, counts, isBet, LEAN_ONLY_ADVICE, leanOnly, DAILY_MIN_CHANCE, DAILY_MIN_CHANCE_NFL_TD, DAILY_MIN_EDGE, LEAN, SPORTS, SURE, SPORT_LABEL, playDate, tally, type DailyPick, type LabBoard, type LabPick, type LabRecord, type Sport } from "@/lib/lab";
 import { PageTitle } from "@/components/Layout";
 import { Badge, Card, CardBody, CardHeader, LoadingBlock, Notice } from "@/components/ui";
 import { WriteUp } from "@/components/WriteUp";
@@ -73,7 +73,7 @@ export default function LabPicks({ sport }: { sport: Sport }) {
             Only lines a sportsbook has posted count, priced {BOARD_MIN_PRICE} or longer (a heavier favorite risks too much to win too little).</p>
           <p><b className="text-ok">Top confidence</b> {n100(SURE)}%+ · <b className="text-accent">Bet</b> {n100(BET)}%+ · <b className="text-warn">Lean</b> {n100(LEAN)}–{n100(BET)}%, a small bet at most ·{" "}
             <b className="text-danger">Risky</b> under {n100(LEAN)}%, close to a coin flip.</p>
-          <p>Picks of the day (starred) are stricter: {n100(DAILY_MIN_CHANCE)}%+ to hit and at least {n100(DAILY_MIN_EDGE)} points likelier than the book's price says,
+          <p>Picks of the day (starred) are stricter: {n100(DAILY_MIN_CHANCE)}%+ to hit ({n100(DAILY_MIN_CHANCE_NFL_TD)}%+ for NFL anytime touchdowns, the one NFL market that has beaten the books) and at least {n100(DAILY_MIN_EDGE)} points likelier than the book's price says,
             locked when chosen and tracked on their own record. A day with no pick that strong gets none.</p>
           <p>A pick on the list at kickoff is frozen and graded after the final. Records count only book lines with a {n100(BET)}%+ chance at lock; leans under that still show, marked NC (not counted). NFL player props (not anytime touchdowns) are shown as leans and not counted
             for now: since Week 8 the model has not beaten the books' own lines on them, so they return only once a new input does over 3+ weeks. Units assume 1 unit a pick at the locked price.
@@ -102,7 +102,7 @@ export function DailyPicks() {
   return (
     <div className="space-y-4">
       <PageTitle kicker={b ? `Updated ${chicago(b.generated_at)}` : "The Lab"} title="Picks of the day" />
-      <p className="-mt-3 text-sm text-muted">Our strongest picks only: {n100(DAILY_MIN_CHANCE)}%+ to hit at a sportsbook line, and likelier than the book's price says. Locked when posted, graded after the final.</p>
+      <p className="-mt-3 text-sm text-muted">Our strongest picks only: {n100(DAILY_MIN_CHANCE)}%+ to hit at a sportsbook line ({n100(DAILY_MIN_CHANCE_NFL_TD)}%+ for NFL anytime touchdowns), and likelier than the book's price says. Locked when posted, graded after the final.</p>
       {r?.n ? (
         <div className="flex flex-wrap gap-x-5 gap-y-1 text-sm">
           <span><span className="text-muted">All sports</span> <b>{recText(r)}</b>{r.rate != null && <span className="text-muted"> ({pct(r.rate, 0)})</span>}

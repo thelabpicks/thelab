@@ -371,6 +371,12 @@ type Pick2 = { price: number | null; chance: number };
  *  are fewer. Locked picks of the day through Nov 17 went 43-19 at 60%+ but 31-8 at 65%+ (NBA 17-4, NFL 7-4, CFB 7-0),
  *  so the bar is 65%. A thin day fills its slots with Extra picks that are not counted. */
 export const DAILY_MIN_CHANCE = 0.65;
+/** NFL anytime TDs are the one market that beat the books: at posted prices, weeks 7-13 of 2026, TD picks the model gave
+ *  60%+ went 10-1 (+4.2 units) and 55%+ went 23-8, while NFL yardage props at 65%+ hit only 59%. Andrew (2026-12-07):
+ *  NFL TD picks of the day count from 60%. Small sample, mostly the same few running backs: recheck after 3 more weeks. */
+export const DAILY_MIN_CHANCE_NFL_TD = 0.6;
+/** The chance a pick needs to be a pick of the day. */
+export const dailyFloor = (p: { sport: Sport; market: string }) => (p.sport === "nfl" && p.market === "td" ? DAILY_MIN_CHANCE_NFL_TD : DAILY_MIN_CHANCE);
 const DAILY_KEEP_DAYS = 90;
 /** The Central-time date a game is played on: picks of the day follow the US sports day, not UTC. */
 export const playDate = (iso: string | Date) => new Date(iso).toLocaleDateString("en-CA", { timeZone: "America/Chicago" });
@@ -387,7 +393,7 @@ export function chooseDaily(prev: DailyPick[], open: LabPick[], now: Date): Dail
       if (have.length >= DAILY_SIZE) continue;
       const games = new Set(have.map((d) => d.game_id)), players = new Set(have.map((d) => d.player_id).filter(Boolean));
       const pool = open.filter((p) => p.sport === sp && playDate(p.kickoff) === date && new Date(p.kickoff) > now && listable(p)
-        && p.chance >= DAILY_MIN_CHANCE && !leanOnly(p) && (p.price == null || p.price >= DAILY_MIN_PRICE) && beatsPrice(p) && p.potd !== false && !games.has(p.game_id) && !(p.player_id && players.has(p.player_id)));
+        && p.chance >= dailyFloor(p) && !leanOnly(p) && (p.price == null || p.price >= DAILY_MIN_PRICE) && beatsPrice(p) && p.potd !== false && !games.has(p.game_id) && !(p.player_id && players.has(p.player_id)));
       rankBoard(pool, DAILY_SIZE - have.length, false).forEach((p, i) => {
         const { frozen_at: _f, ...rest } = p;
         out.push({ ...rest, date, slot: have.length + i + 1, chosen_at: now.toISOString() });
@@ -417,8 +423,8 @@ export function advance(prev: LabState, cands: LabPick[], res: Results, now: Dat
   const daily = chooseDaily((prev.daily ?? []).filter((d) => d.date >= cutoff), open, now)
     .map((d) => flipped(d) ? { ...d, result: "void" as const, actual: "Withdrawn before kickoff: the model now backs the other side", withdrawn: true } : d)
     // and so is one locked under the current floor
-    .map((d) => !d.result && !started(d) && d.chance < DAILY_MIN_CHANCE
-      ? { ...d, result: "void" as const, actual: `Withdrawn before kickoff: under the ${DAILY_MIN_CHANCE * 100}% floor for a pick of the day`, withdrawn: true } : d)
+    .map((d) => !d.result && !started(d) && d.chance < dailyFloor(d)
+      ? { ...d, result: "void" as const, actual: `Withdrawn before kickoff: under the ${Math.round(dailyFloor(d) * 100)}% floor for a pick of the day`, withdrawn: true } : d)
     // and an NFL prop locked before props became leans only (leanOnly)
     .map((d) => !d.result && !started(d) && leanOnly(d)
       ? { ...d, result: "void" as const, actual: `Withdrawn before kickoff: ${LEAN_ONLY_ADVICE}`, withdrawn: true } : d)

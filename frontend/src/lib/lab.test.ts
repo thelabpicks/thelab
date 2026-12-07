@@ -213,6 +213,17 @@ describe("picks of the day", () => {
       new Date("2026-10-25T15:00:00Z"));
     expect(s3.daily!.find((x) => x.id === "p3")!.result).toBe("void");
   });
+  it("takes NFL anytime TDs from 60%, everything else from 65%", () => {
+    const d = chooseDaily([], [
+      at(1, { sport: "nfl", market: "td", side: "yes", line: null, price: null, chance: 0.61 }),
+      at(2, { sport: "nfl", market: "td", side: "yes", line: null, price: null, chance: 0.59 }),
+      at(3, { chance: 0.62 }),
+    ], now);
+    expect(d.map((x) => x.id)).toEqual(["p1"]);
+    const td = { ...at(4, { sport: "nfl", market: "td", side: "yes", line: null, price: null, chance: 0.62 }), date: "2026-10-24", slot: 1, chosen_at: "2026-10-23T12:00:00Z" };
+    const s = advance({ updated_at: null, board: [], frozen: [], daily: [td] }, [], {}, now);
+    expect(s.daily![0].withdrawn).toBeUndefined();
+  });
   it("withdraws a locked pick under the 65% floor before kickoff, but never one already played", () => {
     const old = { ...at(5, { chance: 0.51 }), date: "2026-10-24", slot: 1, chosen_at: "2026-10-23T12:00:00Z" };
     const done = { ...at(6, { chance: 0.52, kickoff: "2026-10-23T23:00:00Z" }), date: "2026-10-23", slot: 1, chosen_at: "2026-10-22T12:00:00Z" };
