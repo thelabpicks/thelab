@@ -2,17 +2,28 @@ The Lab daily report, Monday, Dec 7 (results from Sunday, Dec 6)
 
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
-  NFL: 37-19 +8.41u / 12-11 −4.41u
+  NFL: 37-19 +8.41u / 14-11 −3.80u
   CFB: 78-21 +3.23u / 7-1 +1.57u
   NBA: 102-68 +5.54u / 26-12 +2.50u
 
 NFL
   Picks
-    - 10 picks are waiting on a final stat line: Jahmyr Gibbs to score a touchdown; Ollie Gordon II over 50.5 rushing yards; Chris Bell under 2.5 receptions; Zach Ertz under 1.5 receptions; James Cook to score a touchdown; Justin Jefferson under 82.5 receiving yards; Roman Wilson over 0.5 receptions; David Montgomery under 41.5 rushing yards; Dalton Schultz under 23.5 receiving yards; Rico Dowdle under 38.5 rushing yards. They are graded on the next refresh after the result posts.
+    - Surest hit: Jahmyr Gibbs to score a touchdown (70%), scored.
+    - Miss: Justin Jefferson under 82.5 receiving yards at 63%. Finished with 219.
+    - Miss: Ollie Gordon II over 50.5 rushing yards at 62%. Finished with 32.
   How the model did
-    - Featured picks this season: 235 of 409 (57%).
-    - Off calibration: Props Strong: running cold (186 of 331 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (280 of 495 hit vs 61% expected).
+    - Every graded prop and TD lean on 12 games: 187-274 (41%). By confidence: 70%+ hit 50% of 22, 60-70% hit 54% of 74, under 60% hit 37% of 365.
+    - Featured picks this season: 260 of 456 (57%).
+    - Off calibration: Props Strong: running cold (207 of 370 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (318 of 571 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 23.1 to 13.8, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.5 passes over 196). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.9 carries over 196). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 196). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.4 yards over 173). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+0.9 pct pts over 2269). Watching it; no automatic correction for this input.
+    - Biggest misses: Kirk Cousins pass yards (sim 196.2, had 382; efficiency); Justin Jefferson rec yards (sim 44.3, had 219; efficiency); Carnell Tate rec yards (sim 69.3, had 187; efficiency).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0005), yards per carry (+0.0005), volume (−0.0000).
