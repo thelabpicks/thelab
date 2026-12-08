@@ -83,3 +83,20 @@ def test_only_the_starting_quarterback_runs_and_throws():
     assert "backup" not in out and "attempts" in out["qb"] and out["qb"]["carries"].mean() > 0
     # without last week's passes to go on, the one with the most attempts per game starts
     assert gamesim.starting_qb(rows.drop(columns=["last_att_share"])) == "backup"
+
+
+def test_questionable_quarterback_who_missed_practice_does_not_start():
+    rows = _team()
+    backup = {**rows.iloc[0].to_dict(), "player_id": "backup", "attempts_pg": 20.0, "last_att_share": 0.0}
+    rows["last_att_share"] = np.where(rows.player_id == "qb", 1.0, np.nan)
+    rows = pd.concat([rows, pd.DataFrame([backup])], ignore_index=True)
+    rows["report_status"] = np.where(rows.player_id == "qb", "Questionable", None)
+    rows["practice_status"] = np.where(rows.player_id == "qb", "Did Not Participate In Practice", None)
+    assert gamesim.starting_qb(rows) == "backup"
+    # a limited practice keeps him as the starter
+    rows["practice_status"] = np.where(rows.player_id == "qb", "Limited Participation in Practice", None)
+    assert gamesim.starting_qb(rows) == "qb"
+    # the only quarterback listed still starts
+    assert gamesim.starting_qb(rows[rows.player_id != "backup"].assign(
+        practice_status="Did Not Participate In Practice")) == "qb"
+
