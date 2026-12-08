@@ -794,5 +794,5 @@ def upcoming_rows(feats: pd.DataFrame, season: int, week: int) -> pd.DataFrame:
     """Roster rows for a week whose games are not played yet (from the TD feature cache: status, injuries)."""
     u = feats[(feats.season == season) & (feats.week == week) & (feats.game_completed == 0)]
     cols = ["season", "week", "game_id", "player_id", "player_name", "position", "team", "opponent", "status", "report_status",
-            "injury_report_published"]
+            "practice_status", "injury_report_published"]
     return u[[c_ for c_ in cols if c_ in u.columns]].drop_duplicates(["player_id", "team"])

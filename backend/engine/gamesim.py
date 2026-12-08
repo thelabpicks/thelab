@@ -84,6 +84,13 @@ def starting_qb(rows: pd.DataFrame):
     qbs = rows[rows.position == "QB"]
     if not len(qbs):
         return None
+    # A quarterback listed Questionable who did not practice at all the last day usually sits: 2021-2026 nflverse injury
+    # reports, the team's previous starter in that spot threw 10+ passes in 4 of 17 games (Limited: 35 of 65; Full: 10
+    # of 13). 2026 W13 ATL: Penix (Questionable, DNP) was simulated for 233 passing yards; Dalton started and threw 253.
+    if "report_status" in qbs and "practice_status" in qbs:
+        dnp = qbs.report_status.eq("Questionable") & qbs.practice_status.fillna("").str.startswith("Did Not")
+        if dnp.any() and not dnp.all():
+            qbs = qbs[~dnp]
     if "last_att_share" in qbs:
         last = _num(qbs.last_att_share, np.nan)
         if np.isfinite(last).any() and np.nanmax(last) > 0:
