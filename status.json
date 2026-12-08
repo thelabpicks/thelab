@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "ran_at": "2026-12-06T22:10:07+00:00",
+  "date": "2026-12-07",
+  "ran_at": "2026-12-08T03:53:24+00:00",
   "files": [
     {
       "file": "cfb_schedules_2010.csv",
@@ -69,7 +69,7 @@
     {
       "file": "cfb_schedules_2026.csv",
       "status": "downloaded",
-      "bytes": 235117
+      "bytes": 255184
     },
     {
       "file": "team_box_2012.csv",
@@ -218,21 +218,21 @@
   ],
   "espn": {
     "scoreboard": {
-      "saved": "2026-12-06.json",
+      "saved": "2026-12-07.json",
       "items": 1
     },
     "rankings": {
-      "saved": "2026-12-06.json",
+      "saved": "2026-12-07.json",
       "items": 4
     },
     "finals": {
       "games": 10,
-      "saved": "2026-12-06.json"
+      "saved": "2026-12-07.json"
     }
   },
   "odds": {
     "skipped": "not a line day (Tuesday and Saturday)",
-    "credits_remaining": 399.0
+    "credits_remaining": 396.0
   },
   "license": "College football scores, schedules, closing lines and player stats: cfbfastR / CollegeFootballData.com, https://github.com/sportsdataverse/cfbfastR-data. Scoreboard: ESPN public site feed. Prices: The Odds API."
 }
