@@ -84,4 +84,4 @@ NBA
     - ORL 118-105 CLE (sims ORL 106-116 CLE, winner ✗); biggest misses: Jaylon Tyson 3 points (sims 10.6)
     - MIL 109-136 UTAH (sims MIL 113-132 UTAH, winner ✓); biggest misses: Kyle Kuzma 4 points (sims 14.6), Cam Thomas 4 points (sims 13.6)
     - PHX 110-121 HOU (sims PHX 106-107 HOU, winner ✓); biggest misses: Alperen Sengun 35 points (sims 20.3), Dillon Brooks 32 points (sims 17.5)
-    - Last 30 days: 138 games, winner right in 72 (52%); each team's points missed by 10.1 on average (the book's line by 9.1), running -2.4 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
+    - Last 30 days: 139 games, winner right in 73 (53%); each team's points missed by 10.1 on average (the book's line by 9.1), running -2.3 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
