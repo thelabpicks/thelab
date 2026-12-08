@@ -13,7 +13,7 @@ NFL
     - Miss: Ryan Flournoy under 2.5 receptions at 57%. Finished with 4.
     - Miss: CeeDee Lamb under 83.5 receiving yards at 56%. Finished with 99.
   How the model did
-    - Every graded prop and TD lean on 1 game: 15-21 (42%). By confidence: 70%+ hit 100% of 1, 60-70% hit 78% of 9, under 60% hit 27% of 26.
+    - Every graded prop and TD lean on 1 game: 15-23 (39%). By confidence: 70%+ hit 100% of 1, 60-70% hit 78% of 9, under 60% hit 25% of 28.
     - Featured picks this season: 266 of 465 (57%).
     - Off calibration: Props Strong: running cold (213 of 377 hit vs 70% expected).
     - Off calibration: Props Solid: running cold (320 of 575 hit vs 61% expected).
@@ -24,11 +24,11 @@ NFL
     - Favorite's margin vs spread keeps running above the pregame input (+2.1 points over 99). Watching it; no automatic correction for this input.
     - Expected players who sat out keeps running above the pregame input (+0.7 players over 198). Watching it; no automatic correction for this input.
     - Yards per pass attempt keeps running above the pregame input (+0.4 yards over 175). A correction was tested on past weeks and did not help yet, so it is left alone.
-    - Snap share keeps running above the pregame input (+0.9 pct pts over 2269). Watching it; no automatic correction for this input.
+    - Snap share keeps running above the pregame input (+0.9 pct pts over 2292). Watching it; no automatic correction for this input.
     - Biggest misses: Kirk Cousins pass yards (sim 196.2, had 382; efficiency); Justin Jefferson rec yards (sim 44.3, had 219; efficiency); Carnell Tate rec yards (sim 69.3, had 187; efficiency).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
-    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0004), yards per carry (+0.0006), volume (+0.0002).
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0005), yards per carry (+0.0005), volume (−0.0002).
   Game sims vs the final
     - DAL 10-36 SEA (sims DAL 23-29 SEA, winner ✓); biggest misses: Jaxon Smith-Njigba 32 receiving yards (sims 129.2), Zach Charbonnet 111 rushing yards (sims 60)
     - Last 30 days: 57 games, winner right in 38 (67%); each team's points missed by 7.5 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -13 per player vs projected.
