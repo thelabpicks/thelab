@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "ran_at": "2026-12-09T22:35:39+00:00",
+  "ran_at": "2026-12-09T23:52:55+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -75,8 +75,8 @@
   },
   "official_injuries": {
     "saved": "2026-12-09.json",
-    "players": 73,
-    "report": "Injury-Report_2026-12-09_05_30PM.pdf"
+    "players": 78,
+    "report": "Injury-Report_2026-12-09_06_45PM.pdf"
   },
   "rosters": {
     "teams": 30,
