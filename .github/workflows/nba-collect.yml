@@ -15,6 +15,9 @@ on:
     - cron: "0 16 * * *"   # every day 16:00 UTC (noon ET in summer time, 11:00 ET in winter), before tip-off
     - cron: "30 22 * * *"  # pre-tip refresh (6:30 pm ET in summer time, 5:30 pm in winter): latest injury report, rosters and
                            # box scores; re-saves the leans of games not yet started. Odds are kept from the morning (no credits).
+    - cron: "37 21 * * *"  # backup pre-tip refresh, 21:37 UTC (4:37 pm ET in winter): the 22:30 run has started 1-5 hours
+                           # late since 2026-11-22 (Dec 8: 01:31 UTC), after the first 7 pm ET tips, so those games kept leans from before
+                           # the afternoon injury report. Extra runs cost no credits: odds and props are bought once a day.
   workflow_dispatch:
 
 permissions:
