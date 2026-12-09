@@ -145,3 +145,4 @@
 {"date": "2026-12-08", "ran_at": "2026-12-08T22:48:40+00:00", "box_scores": {"season": 2027, "games": 340, "player_rows": 7519, "last_game_date": "2026-12-07"}, "odds": {"kept": "2026-12-08.json"}}
 {"date": "2026-12-08", "ran_at": "2026-12-09T01:32:15+00:00", "box_scores": {"season": 2027, "games": 340, "player_rows": 7519, "last_game_date": "2026-12-07"}, "odds": {"kept": "2026-12-08.json"}}
 {"date": "2026-12-09", "ran_at": "2026-12-09T06:56:27+00:00", "box_scores": {"season": 2027, "games": 340, "player_rows": 7519, "last_game_date": "2026-12-07"}, "odds": {"saved": "2026-12-09.json", "game_lines": 0, "props": 0, "credits_remaining": 393.0, "errors": []}}
+{"date": "2026-12-09", "ran_at": "2026-12-09T19:48:08+00:00", "box_scores": {"season": 2027, "games": 342, "player_rows": 7561, "last_game_date": "2026-12-08"}, "odds": {"saved": "2026-12-09.json", "game_lines": 0, "props": 0, "credits_remaining": 387.0, "errors": []}}
