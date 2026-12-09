@@ -1,0 +1,54 @@
+The Lab daily report, Wednesday, Dec 9 (results from Tuesday, Dec 8)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 14-11 −3.80u
+  CFB: 78-21 +3.23u / 7-1 +1.57u
+  NBA: 106-71 +5.54u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Featured picks this season: 266 of 465 (57%).
+    - Off calibration: Props Strong: running cold (213 of 377 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (320 of 575 hit vs 61% expected).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0005), yards per carry (+0.0005), volume (−0.0002).
+  Game sims vs the final
+    - Last 30 days: 57 games, winner right in 38 (67%); each team's points missed by 7.5 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -13 per player vs projected.
+
+CFB
+  Picks
+    - No CFB picks were played on this day.
+  How the model did
+    - Suggested college bets this season: 78-101 (44%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.1 points (363 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.04 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - Surest hit: Derrick White under 2.5 threes made (63%), finished with 2.
+    - Miss: Jaylen Wells over 14.5 pts + reb + ast at 63%. Finished with 12.
+    - Miss: Jalen Johnson over 5.5 assists at 55%. Finished with 4.
+    - Miss: Victor Wembanyama under 2.5 threes made at 55%. Finished with 4.
+    - Miss: Zach Edey over 8.5 points at 52%. Finished with 5.
+  How the model did
+    - Every lean the model made on 2 games: 83-60 (58%). By confidence: 70%+ hit 80% of 5, 60-70% hit 64% of 11, under 60% hit 57% of 127.
+    - Unders 61% (82), overs 54% (61).
+  Where it was off and why
+    - Re-run with the minutes players really got, 4963 of 10371 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.5 per player vs the projection (typical miss 5).
+    - Team scoring: rotations scored −4.2 points per team vs projected (typical miss 12.5).
+  Model changes
+    - Refit this morning on every box score through 2026-12-08; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - BOS 111-97 ATL (sims BOS 107-113 ATL, winner ✗); biggest misses: Mitchell Robinson 15 rebounds (sims 6.5), Hugo Gonzalez 11 points (sims 2.9)
+    - Last 30 days: 142 games, winner right in 75 (53%); each team's points missed by 10.1 on average (the book's line by 9), running -2.4 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
