@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "ran_at": "2026-12-10T19:48:59+00:00",
+  "ran_at": "2026-12-10T22:51:48+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -36,13 +36,11 @@
     },
     {
       "file": "player_box_2027.csv",
-      "status": "downloaded",
-      "bytes": 4786193
+      "status": "kept"
     },
     {
       "file": "nba_schedule_2027.csv",
-      "status": "downloaded",
-      "bytes": 4032220
+      "status": "kept"
     }
   ],
   "box_scores": {
@@ -77,8 +75,8 @@
   },
   "official_injuries": {
     "saved": "2026-12-10.json",
-    "players": 120,
-    "report": "Injury-Report_2026-12-10_02_45PM.pdf"
+    "players": 122,
+    "report": "Injury-Report_2026-12-10_05_45PM.pdf"
   },
   "rosters": {
     "teams": 30,
@@ -86,7 +84,7 @@
   },
   "espn_props": {
     "saved": "2026-12-10.json",
-    "lines": 752,
+    "lines": 782,
     "errors": {}
   },
   "odds": {
