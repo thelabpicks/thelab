@@ -22,7 +22,7 @@ import pandas as pd
 from engine import measured
 from engine.util import utcnow
 
-from . import collect, correlation, history, predict, props, report, sources, teamfit
+from . import collect, correlation, history, predict, props, report, sources, teamfit, teamscore
 
 SITE_ROWS_MIN_MINUTES = report.PROP_MIN_MINUTES  # books rarely list deep-bench players
 
@@ -150,8 +150,15 @@ def run(out: Path, log=print, today: str | None = None) -> dict:
         if got.get("prices"):
             odds = book_odds(today)
             rows = slate_json(proj, f, oos, reports, odds, due_markets, book_cal)
+    # team-level score model (shown beside each game sim and graded on its own; the sims keep player projections)
+    try:
+        team_model = teamscore.project(d, slate) if len(slate) else {}
+    except Exception as e:  # never lose the slate over it
+        log(f"nba team model failed: {e}")
+        team_model = {}
     games = [{"game_id": g.game_id, "date": str(g.game_date.date()), "time": g.game_date_time, "home": g.home_abbreviation,
-              "away": g.away_abbreviation, **odds["games"].get((g.home_abbreviation, g.away_abbreviation), {})}
+              "away": g.away_abbreviation, **odds["games"].get((g.home_abbreviation, g.away_abbreviation), {}),
+              **({"team_model": team_model[str(g.game_id)]} if str(g.game_id) in team_model else {})}
              for g in slate.itertuples()]
     slate_date = str(slate.game_date.min().date()) if len(slate) else None
     frozen = freeze(slate_date, rows, tip_times(slate)) if slate_date else None
