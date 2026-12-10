@@ -51,4 +51,4 @@ NBA
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
     - BOS 111-97 ATL (sims BOS 107-113 ATL, winner ✗); biggest misses: Mitchell Robinson 15 rebounds (sims 6.5), Hugo Gonzalez 11 points (sims 2.9)
-    - Last 30 days: 142 games, winner right in 75 (53%); each team's points missed by 10.1 on average (the book's line by 9), running -2.4 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
+    - Last 30 days: 140 games, winner right in 73 (52%); each team's points missed by 10.2 on average (the book's line by 9.1), running -2.5 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
