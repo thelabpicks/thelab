@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-09",
-  "ran_at": "2026-12-09T23:52:55+00:00",
+  "date": "2026-12-10",
+  "ran_at": "2026-12-10T06:00:43+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -36,11 +36,13 @@
     },
     {
       "file": "player_box_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 4786193
     },
     {
       "file": "nba_schedule_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 4032323
     }
   ],
   "box_scores": {
@@ -51,15 +53,19 @@
   },
   "espn": {
     "injuries": {
-      "saved": "2026-12-09.json",
+      "saved": "2026-12-10.json",
       "items": 28
     },
     "scoreboard": {
-      "saved": "2026-12-09.json",
-      "items": 0
+      "saved": "2026-12-10.json",
+      "items": 13
     }
   },
   "espn_box": {
+    "2026-12-09": {
+      "finals": 0,
+      "saved": 0
+    },
     "2026-12-08": {
       "finals": 2,
       "saved": 2
@@ -67,28 +73,24 @@
     "2026-12-07": {
       "finals": 4,
       "saved": 4
-    },
-    "2026-12-06": {
-      "finals": 7,
-      "saved": 7
     }
   },
   "official_injuries": {
-    "saved": "2026-12-09.json",
-    "players": 78,
-    "report": "Injury-Report_2026-12-09_06_45PM.pdf"
+    "saved": "2026-12-10.json",
+    "players": 112,
+    "report": "Injury-Report_2026-12-10_12_45AM.pdf"
   },
   "rosters": {
     "teams": 30,
     "errors": {}
   },
   "espn_props": {
-    "saved": "2026-12-09.json",
-    "lines": 0,
+    "saved": "2026-12-10.json",
+    "lines": 747,
     "errors": {}
   },
   "odds": {
-    "saved": "2026-12-09.json",
+    "saved": "2026-12-10.json",
     "game_lines": 0,
     "props": 0,
     "budget": {
@@ -97,10 +99,10 @@
       "reserve": 200.0,
       "remaining": 387.0,
       "game_lines": false,
-      "espn_lines": false,
+      "espn_lines": true,
       "props": false,
       "cost": 0,
-      "reason": "no games today"
+      "reason": "free plan: player props need a paid plan"
     },
     "credits_remaining": 387.0,
     "errors": []
