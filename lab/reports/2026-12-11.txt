@@ -44,6 +44,8 @@ NBA
     - Refit this morning on every box score through 2026-12-08; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
+    - UTAH 120-119 LAL (sims UTAH 112-109 LAL, winner ✓); biggest misses: Darryn Peterson 6 points (sims 16.4), Quentin Grimes 24 points (sims 14.5)
+    - MIN 106-109 SAC (sims MIN 128-103 SAC, winner ✗); biggest misses: Jaden McDaniels 7 points (sims 18.9), De'Andre Hunter 25 points (sims 14.7)
     - OKC 123-104 PHX (sims OKC 116-109 PHX, winner ✓); biggest misses: Dillon Brooks 33 points (sims 17.6), Bennett Stirtz 20 points (sims 7.5)
     - TOR 130-119 MIL (sims TOR 109-100 MIL, winner ✓); biggest misses: Nate Ament 19 points (sims 4.4), Jamison Battle 23 points (sims 11.1)
     - NO 116-121 BKN (sims NO 112-127 BKN, winner ✓); biggest misses: Jeremiah Fears 4 points (sims 15.6), Mikel Brown Jr. 29 points (sims 17.9)
@@ -52,4 +54,4 @@ NBA
     - CHI 106-101 ORL (sims CHI 107-112 ORL, winner ✗); biggest misses: Kevin Porter Jr. 24 points (sims 4.2), Tristan da Silva 5 points (sims 14.1)
     - DET 110-93 PHI (sims DET 120-108 PHI, winner ✓); biggest misses: Tolu Smith 10 rebounds (sims 3), Tolu Smith 11 points (sims 4.1)
     - IND 105-106 WSH (sims IND 122-117 WSH, winner ✗); biggest misses: Andrew Nembhard 4 points (sims 12.8)
-    - Last 30 days: 138 games, winner right in 73 (53%); each team's points missed by 10.4 on average (the book's line by 9.1), running -2.3 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
+    - Last 30 days: 140 games, winner right in 74 (53%); each team's points missed by 10.4 on average (the book's line by 9.1), running -2.3 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
