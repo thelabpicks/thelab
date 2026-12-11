@@ -43,4 +43,4 @@ NBA
     - Refit this morning on every box score through 2026-12-08; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
-    - Last 30 days: 134 games, winner right in 69 (51%); each team's points missed by 10.2 on average (the book's line by 9), running -2.4 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
+    - Last 30 days: 131 games, winner right in 68 (52%); each team's points missed by 10.2 on average (the book's line by 9), running -2.5 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
