@@ -78,4 +78,4 @@ NBA
     - CHI 106-101 ORL (sims CHI 107-112 ORL, winner ✗); biggest misses: Kevin Porter Jr. 24 points (sims 4.2), Tristan da Silva 5 points (sims 14.1)
     - DET 110-93 PHI (sims DET 120-108 PHI, winner ✓); biggest misses: Tolu Smith 10 rebounds (sims 3), Tolu Smith 11 points (sims 4.1)
     - IND 105-106 WSH (sims IND 122-117 WSH, winner ✗); biggest misses: Andrew Nembhard 4 points (sims 12.8)
-    - Last 30 days: 138 games, winner right in 75 (54%); each team's points missed by 10.4 on average (the book's line by 9.1), running -2 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
+    - Last 30 days: 133 games, winner right in 73 (55%); each team's points missed by 10.3 on average (the book's line by 9.1), running -2.3 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
