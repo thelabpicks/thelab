@@ -4,7 +4,7 @@ Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 14-11 −3.80u
   CFB: 78-21 +3.23u / 7-1 +1.57u
-  NBA: 113-74 +4.54u / 26-12 +2.50u
+  NBA: 114-74 +4.54u / 26-12 +2.50u
 
 NFL
   Picks
@@ -34,13 +34,22 @@ CFB
 
 NBA
   Picks
-    - 10 picks are waiting on a final stat line: Dylan Harper under 1.5 threes made; De'Aaron Fox under 1.5 threes made; Stephon Castle under 2.5 threes made; Julian Champagnie over 9.5 points; Devin Vassell over 2.5 assists; Paul George under 5.5 rebounds; Payton Pritchard under 3.5 rebounds; Neemias Queta over 6.5 rebounds; Victor Wembanyama under 3.5 assists; Jayson Tatum under 6.5 assists. They are graded on the next refresh after the result posts.
+    - Surest hit: Dylan Harper under 1.5 threes made (63%), finished with 0.
+    - Miss: Stephon Castle under 2.5 threes made at 55%. Finished with 3.
+    - Miss: Julian Champagnie over 9.5 points at 55%. Finished with 5.
+    - Miss: Paul George under 5.5 rebounds at 55%. Finished with 6.
+    - Miss: Neemias Queta over 6.5 rebounds at 55%. Finished with 5.
+    - Miss: Jayson Tatum under 6.5 assists at 53%. Finished with 7.
+    - Graded since the last report: Draymond Green over 16.5 pts + reb + ast (void).
+  How the model did
+    - Every lean the model made on 1 game: 43-24 (64%). By confidence: 70%+ hit 80% of 5, 60-70% hit 100% of 2, under 60% hit 62% of 60.
+    - Unders 67% (39), overs 61% (28).
   Where it was off and why
-    - Re-run with the minutes players really got, 5172 of 10857 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 5184 of 10881 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 4.9).
     - Team scoring: rotations scored −4.2 points per team vs projected (typical miss 12.5).
   Model changes
-    - Refit this morning on every box score through 2026-12-10; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Refit this morning on every box score through 2026-12-11; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
     - SA 84-94 BOS (sims SA 121-103 BOS, winner ✗); biggest misses: De'Aaron Fox 3 points (sims 14.7), Jayson Tatum 18 rebounds (sims 8.1)
