@@ -25,9 +25,9 @@ CFB
   How the model did
     - Suggested college bets this season: 78-101 (44%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.1 points (363 games), so most of the miss was the inputs, not chance.
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.2 points (373 games), so most of the miss was the inputs, not chance.
     - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
-    - Yards per play ran −0.04 vs the pregame input (typical miss 1).
+    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
     - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
   Model changes
     - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
