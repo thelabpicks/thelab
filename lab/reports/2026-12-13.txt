@@ -48,7 +48,7 @@ NBA
     - Unders 59% (324), overs 49% (317).
     - Furthest off among confident leans: Gary Payton II pra (projected 14.9, had 6, line 6.5); Ryan Dunn pra (projected 11.8, had 4, line 5.5); Cody Williams pra (projected 7.6, had 0, line 1.5).
   Where it was off and why
-    - Re-run with the minutes players really got, 5317 of 11176 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 5317 of 11175 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 4.9).
     - Team scoring: rotations scored −4.3 points per team vs projected (typical miss 12.4).
     - Pts + Reb + Ast has run below the projections for 7 days (−1.53 per player). If it holds, that's a skewed input to correct.
