@@ -53,4 +53,4 @@ NBA
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
     - SA 84-94 BOS (sims SA 121-103 BOS, winner ✗); biggest misses: De'Aaron Fox 3 points (sims 14.7), Jayson Tatum 18 rebounds (sims 8.1)
-    - Last 30 days: 133 games, winner right in 73 (55%); each team's points missed by 10.3 on average (the book's line by 9.2), running -2.4 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
+    - Last 30 days: 131 games, winner right in 72 (55%); each team's points missed by 10.2 on average (the book's line by 9.1), running -2.6 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
