@@ -4,7 +4,7 @@ Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 14-11 −3.80u
   CFB: 78-21 +3.23u / 7-1 +1.57u
-  NBA: 114-74 +4.54u / 26-12 +2.50u
+  NBA: 119-75 +5.28u / 26-12 +2.50u
 
 NFL
   Picks
@@ -39,13 +39,21 @@ CFB
 
 NBA
   Picks
-    - 14 picks are waiting on a final stat line: Brayden Burries over 4.5 rebounds; Ousmane Dieng under 1.5 threes made; Dennis Schroder over 2.5 assists; VJ Edgecombe over 3.5 assists; Meleek Thomas under 2.5 threes made; De'Anthony Melton over 2.5 assists; Yaxel Lendeborg over 6.5 rebounds; Brandin Podziemski over 3.5 assists; Landry Shamet over 13.5 pts + reb + ast; Jaden McDaniels over 3.5 assists; Dejounte Murray over 3.5 rebounds; Rudy Gobert over 22.5 pts + reb + ast; Nikola Jokic under 47.5 pts + reb + ast; Jalen Johnson under 1.5 threes made. They are graded on the next refresh after the result posts.
+    - Surest hit: Meleek Thomas under 2.5 threes made (64%), finished with 0.
+    - Miss: Brayden Burries over 4.5 rebounds at 63%. Finished with 1.
+    - Miss: Landry Shamet over 13.5 pts + reb + ast at 55%. Finished with 6.
+    - Miss: Dennis Schroder over 2.5 assists at 55%. Finished with 2.
+  How the model did
+    - Every lean the model made on 8 games: 346-295 (54%). By confidence: 70%+ hit 77% of 30, 60-70% hit 62% of 71, under 60% hit 52% of 540.
+    - Unders 59% (324), overs 49% (317).
+    - Furthest off among confident leans: Gary Payton II pra (projected 14.9, had 6, line 6.5); Ryan Dunn pra (projected 11.8, had 4, line 5.5); Cody Williams pra (projected 7.6, had 0, line 1.5).
   Where it was off and why
-    - Re-run with the minutes players really got, 5184 of 10881 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 5317 of 11176 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 4.9).
-    - Team scoring: rotations scored −4.2 points per team vs projected (typical miss 12.5).
+    - Team scoring: rotations scored −4.3 points per team vs projected (typical miss 12.4).
+    - Pts + Reb + Ast has run below the projections for 7 days (−1.53 per player). If it holds, that's a skewed input to correct.
   Model changes
-    - Refit this morning on every box score through 2026-12-11; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Refit this morning on every box score through 2026-12-12; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
     - MIN 131-119 PHX (sims MIN 121-112 PHX, winner ✓); biggest misses: Zyon Pullin 25 points (sims 8.1), Miles Bridges 26 points (sims 13.9)
