@@ -2,7 +2,7 @@ The Lab daily report, Sunday, Dec 13 (results from Saturday, Dec 12)
 
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
-  NFL: 37-19 +8.41u / 14-11 −3.80u
+  NFL: 37-19 +8.41u / 15-11 −3.80u
   CFB: 78-21 +3.23u / 7-1 +1.57u
   NBA: 119-75 +5.28u / 26-12 +2.50u
 
@@ -10,9 +10,10 @@ NFL
   Picks
     - No NFL picks were played on this day.
   How the model did
-    - Featured picks this season: 270 of 473 (57%).
-    - Off calibration: Props Strong: running cold (217 of 385 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (322 of 584 hit vs 61% expected).
+    - Featured picks this season: 297 of 525 (57%).
+    - Off calibration: TD Lean: running hot (152 of 506 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (241 of 430 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (368 of 666 hit vs 61% expected).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0009), yards per carry (+0.0009), volume (−0.0000).
@@ -63,4 +64,4 @@ NBA
     - ORL 118-100 PHI (sims ORL 107-115 PHI, winner ✗); biggest misses: Jalen Suggs 22 points (sims 8.8), Kevin Porter Jr. 14 points (sims 6.6)
     - CHA 96-90 WSH (sims CHA 105-119 WSH, winner ✗); biggest misses: Christian Anderson 10 points (sims 2.6), Trae Young 4 assists (sims 10.3)
     - MIL 103-136 MEM (sims MIL 115-111 MEM, winner ✗); biggest misses: Javon Small 17 points (sims 6.4), Cam Spencer 25 points (sims 15)
-    - Last 30 days: 131 games, winner right in 71 (54%); each team's points missed by 10.5 on average (the book's line by 9.2), running -2.6 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
+    - Last 30 days: 130 games, winner right in 71 (55%); each team's points missed by 10.6 on average (the book's line by 9.2), running -2.6 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
