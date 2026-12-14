@@ -18,7 +18,7 @@ NFL
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0009), yards per carry (+0.0009), volume (−0.0000).
   Game sims vs the final
-    - Last 30 days: 59 games, winner right in 40 (68%); each team's points missed by 7.7 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -12.5 per player vs projected.
+    - Last 30 days: 60 games, winner right in 41 (68%); each team's points missed by 7.8 on average, running +1.1 vs projected. Furthest-leaning stat: passing yards, -11.9 per player vs projected.
 
 CFB
   Picks
@@ -31,10 +31,10 @@ CFB
     - Furthest off: Navy at Army (projected 39.8 total, scored 51, +11.2).
     - Suggested college bets this season: 79-101 (44%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.2 points (373 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (373 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.13 vs the pregame input (typical miss 7.4).
     - Yards per play ran −0.05 vs the pregame input (typical miss 1).
-    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+    - Turnovers ran +0.02 vs the pregame input (typical miss 0.9).
   Model changes
     - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
 
