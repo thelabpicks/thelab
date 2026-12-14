@@ -63,4 +63,4 @@ NBA
     - ORL 118-100 PHI (sims ORL 107-115 PHI, winner ✗); biggest misses: Jalen Suggs 22 points (sims 8.8), Kevin Porter Jr. 14 points (sims 6.6)
     - CHA 96-90 WSH (sims CHA 105-119 WSH, winner ✗); biggest misses: Christian Anderson 10 points (sims 2.6), Trae Young 4 assists (sims 10.3)
     - MIL 103-136 MEM (sims MIL 115-111 MEM, winner ✗); biggest misses: Javon Small 17 points (sims 6.4), Cam Spencer 25 points (sims 15)
-    - Last 30 days: 136 games, winner right in 74 (54%); each team's points missed by 10.4 on average (the book's line by 9.1), running -2.6 vs projected. Furthest-leaning stat: assists, -0.2 per player vs projected.
+    - Last 30 days: 134 games, winner right in 73 (54%); each team's points missed by 10.5 on average (the book's line by 9.2), running -2.6 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
