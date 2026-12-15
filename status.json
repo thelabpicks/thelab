@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "ran_at": "2026-12-15T06:03:05+00:00",
+  "ran_at": "2026-12-15T12:20:25+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -36,11 +36,13 @@
     },
     {
       "file": "player_box_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 5172476
     },
     {
       "file": "nba_schedule_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 4188361
     }
   ],
   "box_scores": {
@@ -76,7 +78,7 @@
   "official_injuries": {
     "saved": "2026-12-15.json",
     "players": 18,
-    "report": "Injury-Report_2026-12-15_01_00AM.pdf"
+    "report": "Injury-Report_2026-12-15_07_15AM.pdf"
   },
   "rosters": {
     "teams": 30,
@@ -84,26 +86,11 @@
   },
   "espn_props": {
     "saved": "2026-12-15.json",
-    "lines": 105,
+    "lines": 112,
     "errors": {}
   },
   "odds": {
-    "saved": "2026-12-15.json",
-    "game_lines": 0,
-    "props": 0,
-    "budget": {
-      "plan": "free",
-      "allowance": 500.0,
-      "reserve": 200.0,
-      "remaining": 288.0,
-      "game_lines": false,
-      "espn_lines": true,
-      "props": false,
-      "cost": 0,
-      "reason": "free plan: player props need a paid plan"
-    },
-    "credits_remaining": 288.0,
-    "errors": []
+    "kept": "2026-12-15.json"
   },
   "license": "NBA box scores and schedules: sportsdataverse / hoopR (ESPN data), https://github.com/sportsdataverse/sportsdataverse-data. Injuries and scoreboard: ESPN public site feed."
 }
