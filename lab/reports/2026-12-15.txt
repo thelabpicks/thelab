@@ -1,0 +1,61 @@
+The Lab daily report, Tuesday, Dec 15 (results from Monday, Dec 14)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 15-11 −3.80u
+  CFB: 78-21 +3.23u / 7-1 +1.57u
+  NBA: 125-79 +6.75u / 26-12 +2.50u
+
+NFL
+  Picks
+    - 9 picks are waiting on a final stat line: Germie Bernard over 2.5 receptions; DK Metcalf under 3.5 receptions; Trevor Lawrence under 228.5 passing yards; Jaylen Warren under 18.5 receiving yards; Pat Freiermuth under 20.5 receiving yards; Darnell Washington under 1.5 receptions; Jakobi Meyers under 4.5 receptions; Brenton Strange under 33.5 receiving yards; Michael Pittman over 1.5 receptions. They are graded on the next refresh after the result posts.
+  How the model did
+    - Featured picks this season: 297 of 525 (57%).
+    - Off calibration: TD Lean: running hot (152 of 506 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (241 of 430 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (368 of 666 hit vs 61% expected).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0009), yards per carry (+0.0009), volume (−0.0000).
+  Game sims vs the final
+    - PIT 9-27 JAX (sims PIT 16-22 JAX, winner ✓); biggest misses: DK Metcalf 91 receiving yards (sims 40.6), Bhayshul Tuten 79 rushing yards (sims 30.4)
+    - Last 30 days: 61 games, winner right in 42 (69%); each team's points missed by 7.8 on average, running +1.1 vs projected. Furthest-leaning stat: passing yards, -12.2 per player vs projected.
+
+CFB
+  Picks
+    - No CFB picks were played on this day.
+  How the model did
+    - Suggested college bets this season: 79-101 (44%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (373 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.13 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.02 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - Surest hit: Brayden Burries over 2.5 assists (64%), finished with 4.
+    - Miss: Yaxel Lendeborg over 3.5 assists at 64%. Finished with 3.
+    - Miss: Ja'Kobe Walter over 15.5 pts + reb + ast at 64%. Finished with 7.
+    - Miss: Austin Reaves under 40.5 pts + reb + ast at 63%. Finished with 44.
+    - Miss: Tristan da Silva under 4.5 rebounds at 56%. Finished with 5.
+  How the model did
+    - Every lean the model made on 11 games: 471-404 (54%). By confidence: 70%+ hit 79% of 56, 60-70% hit 63% of 95, under 60% hit 51% of 724.
+    - Unders 58% (439), overs 50% (436).
+    - Furthest off among confident leans: Jamal Shead pra (projected 19.4, had 3, line 13.5); Chaney Johnson pra (projected 12.6, had 0, line 5.5); Jericho Sims pra (projected 10.9, had 0, line 3.5).
+  Where it was off and why
+    - Re-run with the minutes players really got, 5608 of 11772 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.5 per player vs the projection (typical miss 4.9).
+    - Team scoring: rotations scored −4.2 points per team vs projected (typical miss 12.4).
+  Model changes
+    - Refit this morning on every box score through 2026-12-14; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - ATL 106-124 PHX (sims ATL 108-125 PHX, winner ✓); biggest misses: Collin Gillespie 25 points (sims 12.7), Jordan Goodwin 0 points (sims 9.5)
+    - MIN 119-115 UTAH (sims MIN 127-110 UTAH, winner ✓); biggest misses: Darryn Peterson 1 points (sims 14.5), Jonathan Kuminga 7 points (sims 19.8)
+    - MIA 125-120 CHI (sims MIA 116-121 CHI, winner ✗); biggest misses: Norman Powell 34 points (sims 19.6), Bam Adebayo 30 points (sims 18.7)
+    - TOR 99-110 CHA (sims TOR 113-105 CHA, winner ✗); biggest misses: Naz Reid 4 points (sims 16), Ja'Kobe Walter 2 points (sims 12.4)
+    - PHI 101-133 ORL (sims PHI 116-109 ORL, winner ✗); biggest misses: Jalen Suggs 26 points (sims 14.3), Anthony Black 26 points (sims 15.1)
+    - Last 30 days: 132 games, winner right in 72 (55%); each team's points missed by 10.5 on average (the book's line by 9.1), running -2.6 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected.
