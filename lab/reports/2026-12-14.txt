@@ -73,4 +73,4 @@ NBA
   Game sims vs the final
     - NO 122-110 SAC (sims NO 112-101 SAC, winner ✓); biggest misses: Jalen Green 4 points (sims 14.2), Maxime Raynaud 16 points (sims 5.8)
     - HOU 107-115 CHI (sims HOU 115-119 CHI, winner ✓); biggest misses: Amen Thompson 31 points (sims 15.7), Jordan Hawkins 19 points (sims 7.9)
-    - Last 30 days: 131 games, winner right in 72 (55%); each team's points missed by 10.6 on average (the book's line by 9.2), running -2.5 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
+    - Last 30 days: 127 games, winner right in 70 (55%); each team's points missed by 10.6 on average (the book's line by 9.1), running -2.7 vs projected. Furthest-leaning stat: rebounds, -0.3 per player vs projected.
