@@ -53,9 +53,10 @@ NBA
     - Refit this morning on every box score through 2026-12-14; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
+    - NO 103-111 LAL (sims NO 115-113 LAL, winner ✗); biggest misses: Jake LaRavia 15 points (sims 7.4), Herbert Jones 0 points (sims 7.2)
     - ATL 106-124 PHX (sims ATL 108-125 PHX, winner ✓); biggest misses: Collin Gillespie 25 points (sims 12.7), Jordan Goodwin 0 points (sims 9.5)
     - MIN 119-115 UTAH (sims MIN 127-110 UTAH, winner ✓); biggest misses: Darryn Peterson 1 points (sims 14.5), Jonathan Kuminga 7 points (sims 19.8)
     - MIA 125-120 CHI (sims MIA 116-121 CHI, winner ✗); biggest misses: Norman Powell 34 points (sims 19.6), Bam Adebayo 30 points (sims 18.7)
     - TOR 99-110 CHA (sims TOR 113-105 CHA, winner ✗); biggest misses: Naz Reid 4 points (sims 16), Ja'Kobe Walter 2 points (sims 12.4)
     - PHI 101-133 ORL (sims PHI 116-109 ORL, winner ✗); biggest misses: Jalen Suggs 26 points (sims 14.3), Anthony Black 26 points (sims 15.1)
-    - Last 30 days: 132 games, winner right in 72 (55%); each team's points missed by 10.5 on average (the book's line by 9.1), running -2.6 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected.
+    - Last 30 days: 133 games, winner right in 72 (54%); each team's points missed by 10.5 on average (the book's line by 9.1), running -2.7 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected.
