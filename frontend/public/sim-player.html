@@ -937,6 +937,7 @@ function renderIntro(){
   <div class="flasks">${[0,1].map(ti=>{const T=G.teams[ti];return flaskHtml(ti,`<span class="ab">${T.abbr}</span><span class="full">${T.name}</span><span class="pj">Projected <b>${T.target.toFixed(1)}</b></span>`,0,scale,'',T.target)}).join('<span class="at">at</span>')}</div>
   <div class="wsplit"><div class="wb"><span style="width:${pa}%;background:${A.color}"></span><span style="width:${pb}%;background:${B.color}"></span></div><div class="wl"><span>${A.abbr} wins <b>${pa}%</b></span><span>${B.abbr} wins <b>${pb}%</b></span></div></div>
   <div class="meta">${G.venue} · ${G.when}${G.sport==='nba'?` · Book total <b>${G.book.total}</b>`:''} · Projected total <b>${(A.target+B.target).toFixed(1)}</b></div>
+  ${G.teamModel?`<div class="meta" title="A separate team-level model: each team's scoring and defense learned from final scores. Graded on its own; the replay uses the player projections.">Team model <b>${A.abbr} ${G.teamModel.away.toFixed(1)} · ${B.abbr} ${G.teamModel.home.toFixed(1)}</b></div>`:''}
   <button class="btn primary" id="go">▶ Start the reaction</button>
   <div class="meta">We play the game 5,000 times and replay the run closest to the middle. The dashed line on each beaker is our projection. Not a real game.</div></div>`;
   el.hidden=false;
@@ -1033,7 +1034,7 @@ function makeGames(){GAMES={
 }}
 function build(gm){
   if(gm.G)return gm.G;
-  if(gm.sport==='nba'){const s=gm.src;NBA={sport:'nba',runs:5000,key:gm.key,teams:gm.teams.map(t=>({...t})),venue:gm.venue||'',when:fmtWhen(gm.when),book:{total:s.total,spread:s.spread,fav:s.fav===s.home?1:0,favAbbr:s.fav}};setupNBA();gm.G=NBA}
+  if(gm.sport==='nba'){const s=gm.src;NBA={sport:'nba',runs:5000,key:gm.key,teams:gm.teams.map(t=>({...t})),venue:gm.venue||'',when:fmtWhen(gm.when),book:{total:s.total,spread:s.spread,fav:s.fav===s.home?1:0,favAbbr:s.fav},teamModel:s.team_model||null};setupNBA();gm.G=NBA}
   else{NFL={sport:'nfl',runs:5000,key:gm.key,src:gm.src,legacy:(DATA.pins||[]).some(p=>p.key===gm.key),teams:gm.teams.map(t=>({...t})),venue:gm.venue||'',when:fmtWhen(gm.when)};setupNFL();gm.G=NFL}
   gm.G.picks=gamePicks(gm,gm.G);
   runAll(gm.G,gm.sport==='nba'?simNBA:simNFL);

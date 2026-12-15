@@ -35,7 +35,9 @@ export type NbaRow = {
     /** minutes counting coach's-decision DNPs as 0 (game simulations), and NBA games played before tonight */
     minutes_expected?: number | null; career_games?: number };
 };
-export type NbaGame = { game_id: number; date: string; time: string; home: string; away: string; total?: number | null; home_spread?: number | null };
+export type NbaGame = { game_id: number; date: string; time: string; home: string; away: string; total?: number | null; home_spread?: number | null;
+  /** The team-level score model (backend nba/teamscore.py): shown beside the sim and graded on its own. */
+  team_model?: { home: number; away: number } | null };
 /** Every projected player not ruled out (the game simulations' rotation): stats are his projections when he plays his
  *  usual minutes; minutes_expected also counts coach's-decision DNPs as 0. */
 export type RotationRow = { player_id: string; player_name: string; team: string; minutes: number | null; minutes_expected: number | null;

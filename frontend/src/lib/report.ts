@@ -65,7 +65,8 @@ function simLines(f: SimGradesFile | null | undefined, sport: "nba" | "nfl", day
     const lean = (x: number) => `${x > 0 ? "+" : ""}${x}`;
     out.push(`Last 30 days: ${s.games} games, winner right in ${s.winners} (${Math.round((100 * s.winners) / s.games)}%); each team's points missed by ${s.team_miss} on average`
       + `${s.book_miss != null ? ` (the book's line by ${s.book_miss})` : ""}, running ${lean(s.team_bias)} vs projected.`
-      + (worst ? ` Furthest-leaning stat: ${worst.label}, ${lean(worst.bias)} per player vs projected.` : ""));
+      + (worst ? ` Furthest-leaning stat: ${worst.label}, ${lean(worst.bias)} per player vs projected.` : "")
+      + (s.team_model ? ` Team model (shown beside the sims): ${s.team_model.games} games, winner right in ${s.team_model.winners}; final margin missed by ${s.team_model.margin_miss} vs sims ${s.team_model.sims_margin_miss}${s.team_model.book_margin_miss != null ? ` and the book ${s.team_model.book_margin_miss}` : ""}.` : ""));
   }
   return out;
 }

@@ -20,6 +20,8 @@ export const STAT_LABEL: Record<Stat, string> = {
 export type FrozenSim = {
   key: string; sport: Sport; espn_id?: string; start: string; away: string; home: string;
   proj: Record<string, number>; book: Record<string, number> | null;
+  /** The team-level score model's points for each team (NBA), graded beside the sims. */
+  team?: Record<string, number>;
   players: { team: string; name: string; stats: Partial<Record<Stat, number>> }[];
 };
 export type PlayerGrade = { team: string; name: string; stat: Stat; proj: number; actual: number };
@@ -27,6 +29,7 @@ export type SimGrade = {
   key: string; sport: Sport; start: string; away: string; home: string; espn_id: string;
   final: Record<string, number>; proj: Record<string, number>; book: Record<string, number> | null;
   winner_right: boolean; players: PlayerGrade[]; graded_at: string;
+  team?: Record<string, number>; team_winner_right?: boolean;
   /** Who really scored first (NBA: the first field goal; NFL: the first touchdown), from ESPN's play-by-play. Left out
    *  when the summary had no play-by-play to read. */
   first?: FirstScore;
@@ -48,6 +51,7 @@ export function freezeSims(sims: SimGames, frozen: Record<string, FrozenSim>, no
       key: `nba-${date(g.start)}-${g.away}-${g.home}`.toLowerCase(), sport: "nba", espn_id: g.espn_id, start: g.start, away: g.away, home: g.home,
       proj: { [g.away]: total(g.away), [g.home]: total(g.home) },
       book: { [g.away]: g.fav === g.away ? hi : lo, [g.home]: g.fav === g.home ? hi : lo },
+      ...(g.team_model ? { team: { [g.away]: g.team_model.away, [g.home]: g.team_model.home } } : {}),
       players: [g.away, g.home].flatMap((t) => ps(t).map((p) => ({ team: t, name: p.name, stats: { pts: p.pts, reb: p.reb, ast: p.ast, tpm: p.tpm } }))),
     });
   }
@@ -153,6 +157,7 @@ export function gradeSim(f: FrozenSim, espnId: string, box: NonNullable<ReturnTy
   return {
     key: f.key, sport: f.sport, start: f.start, away: f.away, home: f.home, espn_id: espnId, final, proj: f.proj, book: f.book,
     winner_right: sign(f.proj[f.home] - f.proj[f.away]) === sign(final[f.home] - final[f.away]), players, graded_at: now.toISOString(),
+    ...(f.team ? { team: f.team, team_winner_right: sign(f.team[f.home] - f.team[f.away]) === sign(final[f.home] - final[f.away]) } : {}),
   };
 }
 
@@ -160,6 +165,10 @@ export type StatSummary = { stat: Stat; label: string; n: number; miss: number; 
 export type SimSummary = {
   sport: Sport; games: number; winners: number; team_miss: number; team_bias: number; book_miss: number | null;
   total_miss: number; total_bias: number; stats: StatSummary[];
+  /** Final margin missed by the sims and the book on the same games, and the team-level model's grade on the games it
+   *  scored (NBA). */
+  margin_miss: number; book_margin_miss: number | null;
+  team_model: { games: number; winners: number; team_miss: number; margin_miss: number; sims_margin_miss: number; book_margin_miss: number | null } | null;
 };
 
 /** How the sims did over a set of graded games: winners picked, the typical miss and the lean (actual minus projected)
@@ -175,8 +184,20 @@ export function summarize(grades: SimGrade[], sport: Sport): SimSummary | null {
     const xs = gs.flatMap((g) => g.players.filter((p) => p.stat === stat).map((p) => p.actual - p.proj));
     return { stat, label: STAT_LABEL[stat], n: xs.length, miss: r1(mean(xs.map(Math.abs))), bias: r1(mean(xs)) };
   }).filter((x) => x.n);
+  const margin = (g: SimGrade, x: Record<string, number>) => Math.abs(g.final[g.home] - g.final[g.away] - (x[g.home] - x[g.away]));
+  const withBook = gs.filter((g) => g.book);
+  const tm = gs.filter((g) => g.team);
+  const tmBook = tm.filter((g) => g.book);
+  const team_model = tm.length ? {
+    games: tm.length, winners: tm.filter((g) => g.team_winner_right).length,
+    team_miss: r1(mean(tm.flatMap((g) => [g.away, g.home].map((t) => Math.abs(g.final[t] - g.team![t]))))),
+    margin_miss: r1(mean(tm.map((g) => margin(g, g.team!)))), sims_margin_miss: r1(mean(tm.map((g) => margin(g, g.proj)))),
+    book_margin_miss: tmBook.length ? r1(mean(tmBook.map((g) => margin(g, g.book!)))) : null,
+  } : null;
   return {
     sport, games: gs.length, winners: gs.filter((g) => g.winner_right).length,
+    margin_miss: r1(mean(gs.map((g) => margin(g, g.proj)))), book_margin_miss: sport === "nba" && withBook.length ? r1(mean(withBook.map((g) => margin(g, g.book!)))) : null,
+    team_model,
     team_miss: r1(mean(teamErr.map(Math.abs))), team_bias: r1(mean(teamErr)), book_miss: bookErr.length ? r1(mean(bookErr.map(Math.abs))) : null,
     total_miss: r1(mean(totErr.map(Math.abs))), total_bias: r1(mean(totErr)), stats,
   };
@@ -188,5 +209,5 @@ export function gradeLine(g: SimGrade): string {
   const misses = g.players.map((p) => ({ ...p, d: p.actual - p.proj })).filter((p) => Math.abs(p.d) >= Math.max(6, 0.6 * p.proj))
     .sort((a, b) => Math.abs(b.d) - Math.abs(a.d)).slice(0, 2)
     .map((p) => `${p.name} ${p.actual} ${STAT_LABEL[p.stat]} (sims ${p.proj})`);
-  return `${s(g.final)} (sims ${s(g.proj)}, winner ${g.winner_right ? "✓" : "✗"})${misses.length ? `; biggest misses: ${misses.join(", ")}` : ""}`;
+  return `${s(g.final)} (sims ${s(g.proj)}, winner ${g.winner_right ? "✓" : "✗"}${g.team ? `; team model ${s(g.team)}, winner ${g.team_winner_right ? "✓" : "✗"}` : ""})${misses.length ? `; biggest misses: ${misses.join(", ")}` : ""}`;
 }
