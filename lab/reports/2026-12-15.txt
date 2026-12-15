@@ -2,21 +2,35 @@ The Lab daily report, Tuesday, Dec 15 (results from Monday, Dec 14)
 
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
-  NFL: 37-19 +8.41u / 15-11 −3.80u
+  NFL: 37-19 +8.41u / 16-11 −3.80u
   CFB: 78-21 +3.23u / 7-1 +1.57u
   NBA: 125-79 +6.75u / 26-12 +2.50u
 
 NFL
   Picks
-    - 9 picks are waiting on a final stat line: Germie Bernard over 2.5 receptions; DK Metcalf under 3.5 receptions; Trevor Lawrence under 228.5 passing yards; Jaylen Warren under 18.5 receiving yards; Pat Freiermuth under 20.5 receiving yards; Darnell Washington under 1.5 receptions; Jakobi Meyers under 4.5 receptions; Brenton Strange under 33.5 receiving yards; Michael Pittman over 1.5 receptions. They are graded on the next refresh after the result posts.
+    - Surest hit: Germie Bernard over 2.5 receptions (56%), finished with 3.
+    - Miss: Jaylen Warren under 18.5 receiving yards at 56%. Finished with 22.
+    - Miss: Pat Freiermuth under 20.5 receiving yards at 56%. Finished with 52.
+    - Miss: Jakobi Meyers under 4.5 receptions at 56%. Finished with 9.
+    - Miss: Michael Pittman over 1.5 receptions at 56%. Finished with 1.
+    - Graded since the last report: Keon Coleman over 14.5 receiving yards ✓.
   How the model did
-    - Featured picks this season: 297 of 525 (57%).
-    - Off calibration: TD Lean: running hot (152 of 506 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (241 of 430 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (368 of 666 hit vs 61% expected).
+    - Every graded prop and TD lean on 1 game: 14-25 (36%). By confidence: 70%+ hit 33% of 3, 60-70% hit 56% of 9, under 60% hit 30% of 27.
+    - Featured picks this season: 304 of 538 (57%).
+    - Off calibration: TD Lean: running hot (156 of 516 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (247 of 442 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (375 of 683 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 23.2 to 13.8, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.3 passes over 228). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.8 carries over 228). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 228). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.3 yards over 204). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+0.9 pct pts over 2639). Watching it; no automatic correction for this input.
+    - Biggest misses: Joe Milton III pass yards (sim 208, had 69; efficiency); Kyle McCord pass yards (sim 181.8, had 315; team volume); Quentin Johnston rec yards (sim 6.1, had 136; his role).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
-    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0009), yards per carry (+0.0009), volume (−0.0000).
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
   Game sims vs the final
     - PIT 9-27 JAX (sims PIT 16-22 JAX, winner ✓); biggest misses: DK Metcalf 91 receiving yards (sims 40.6), Bhayshul Tuten 79 rushing yards (sims 30.4)
     - Last 30 days: 61 games, winner right in 42 (69%); each team's points missed by 7.8 on average, running +1.1 vs projected. Furthest-leaning stat: passing yards, -12.2 per player vs projected.
