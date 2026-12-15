@@ -33,7 +33,7 @@ NFL
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
   Game sims vs the final
     - PIT 9-27 JAX (sims PIT 16-22 JAX, winner ✓); biggest misses: DK Metcalf 91 receiving yards (sims 40.6), Bhayshul Tuten 79 rushing yards (sims 30.4)
-    - Last 30 days: 61 games, winner right in 42 (69%); each team's points missed by 7.8 on average, running +1.1 vs projected. Furthest-leaning stat: passing yards, -12.2 per player vs projected.
+    - Last 30 days: 60 games, winner right in 41 (68%); each team's points missed by 7.7 on average, running +1.1 vs projected. Furthest-leaning stat: receiving yards, +3.3 per player vs projected.
 
 CFB
   Picks
