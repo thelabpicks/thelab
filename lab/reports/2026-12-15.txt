@@ -33,7 +33,7 @@ NFL
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
   Game sims vs the final
     - PIT 9-27 JAX (sims PIT 16-22 JAX, winner ✓); biggest misses: DK Metcalf 91 receiving yards (sims 40.6), Bhayshul Tuten 79 rushing yards (sims 30.4)
-    - Last 30 days: 60 games, winner right in 41 (68%); each team's points missed by 7.7 on average, running +1.1 vs projected. Furthest-leaning stat: receiving yards, +3.3 per player vs projected.
+    - Last 30 days: 51 games, winner right in 35 (69%); each team's points missed by 7.6 on average, running +1 vs projected. Furthest-leaning stat: passing yards, -14.7 per player vs projected.
 
 CFB
   Picks
@@ -73,4 +73,4 @@ NBA
     - MIA 125-120 CHI (sims MIA 116-121 CHI, winner ✗); biggest misses: Norman Powell 34 points (sims 19.6), Bam Adebayo 30 points (sims 18.7)
     - TOR 99-110 CHA (sims TOR 113-105 CHA, winner ✗); biggest misses: Naz Reid 4 points (sims 16), Ja'Kobe Walter 2 points (sims 12.4)
     - PHI 101-133 ORL (sims PHI 116-109 ORL, winner ✗); biggest misses: Jalen Suggs 26 points (sims 14.3), Anthony Black 26 points (sims 15.1)
-    - Last 30 days: 133 games, winner right in 72 (54%); each team's points missed by 10.5 on average (the book's line by 9.1), running -2.7 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected.
+    - Last 30 days: 128 games, winner right in 68 (53%); each team's points missed by 10.5 on average (the book's line by 9.1), running -3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected.
