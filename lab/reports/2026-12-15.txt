@@ -73,4 +73,4 @@ NBA
     - MIA 125-120 CHI (sims MIA 116-121 CHI, winner ✗); biggest misses: Norman Powell 34 points (sims 19.6), Bam Adebayo 30 points (sims 18.7)
     - TOR 99-110 CHA (sims TOR 113-105 CHA, winner ✗); biggest misses: Naz Reid 4 points (sims 16), Ja'Kobe Walter 2 points (sims 12.4)
     - PHI 101-133 ORL (sims PHI 116-109 ORL, winner ✗); biggest misses: Jalen Suggs 26 points (sims 14.3), Anthony Black 26 points (sims 15.1)
-    - Last 30 days: 125 games, winner right in 66 (53%); each team's points missed by 10.6 on average (the book's line by 9), running -3.1 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected.
+    - Last 30 days: 126 games, winner right in 67 (53%); each team's points missed by 10.5 on average (the book's line by 9), running -3.1 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 1 games, winner right in 1; final margin missed by 5 vs sims 7 and the book 0.5.
