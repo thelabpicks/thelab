@@ -1,0 +1,48 @@
+The Lab daily report, Wednesday, Dec 16 (results from Tuesday, Dec 15)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 16-11 −3.80u
+  CFB: 78-21 +3.23u / 7-1 +1.57u
+  NBA: 125-79 +6.75u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Featured picks this season: 304 of 538 (57%).
+    - Off calibration: TD Lean: running hot (156 of 516 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (247 of 442 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (375 of 683 hit vs 61% expected).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
+  Game sims vs the final
+    - Last 30 days: 50 games, winner right in 34 (68%); each team's points missed by 7.6 on average, running +1 vs projected. Furthest-leaning stat: passing yards, -15.2 per player vs projected.
+
+CFB
+  Picks
+    - 2 picks are waiting on a final stat line: Tulsa to win (ML -178); North Texas to win (ML -440). They are graded on the next refresh after the result posts.
+  How the model did
+    - Suggested college bets this season: 79-101 (44%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (374 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.13 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.02 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - 16 picks are waiting on a final stat line: Tobias Harris over 8.5 points; Victor Wembanyama under 13.5 rebounds; Stephon Castle over 1.5 threes made; Peyton Watson over 1.5 assists; Julian Champagnie under 5.5 rebounds; Devin Vassell under 2.5 threes made; Sidy Cissoko over 1.5 assists; Nikola Jokic under 46.5 pts + reb + ast; Scoot Henderson over 1.5 threes made; DeMar DeRozan over 1.5 assists; Deni Avdija under 2.5 threes made; Cameron Johnson over 2.5 rebounds; Jamal Murray under 4.5 rebounds; Christian Braun under 1.5 threes made; Aaron Gordon under 2.5 assists; Donovan Clingan over 2.5 assists. They are graded on the next refresh after the result posts.
+  Where it was off and why
+    - Re-run with the minutes players really got, 5608 of 11772 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.5 per player vs the projection (typical miss 4.9).
+    - Team scoring: rotations scored −4.2 points per team vs projected (typical miss 12.4).
+  Model changes
+    - Refit this morning on every box score through 2026-12-14; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - SA 117-113 CLE (sims SA 119-108 CLE, winner ✓; team model SA 117-108 CLE, winner ✓); biggest misses: Ja'Kobi Gillespie 0 points (sims 7.7), Jaylon Tyson 0 points (sims 6.3)
+    - Last 30 days: 126 games, winner right in 67 (53%); each team's points missed by 10.5 on average (the book's line by 9), running -3.1 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 1 games, winner right in 1; final margin missed by 5 vs sims 7 and the book 0.5.
