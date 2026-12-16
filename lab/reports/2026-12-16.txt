@@ -30,10 +30,10 @@ CFB
     - Furthest off: Buffalo at North Texas (projected 57 total, scored 79, +22.0); Kennesaw State at Tulsa (projected 53.6 total, scored 52, −1.6).
     - Suggested college bets this season: 79-102 (44%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (374 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.13 vs the pregame input (typical miss 7.4).
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (378 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
     - Yards per play ran −0.05 vs the pregame input (typical miss 1).
-    - Turnovers ran +0.02 vs the pregame input (typical miss 0.9).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
   Model changes
     - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
 
