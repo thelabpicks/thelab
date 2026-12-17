@@ -18,7 +18,7 @@ NFL
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
   Game sims vs the final
-    - Last 30 days: 50 games, winner right in 34 (68%); each team's points missed by 7.6 on average, running +1 vs projected. Furthest-leaning stat: passing yards, -15.2 per player vs projected.
+    - Last 30 days: 49 games, winner right in 34 (69%); each team's points missed by 7.7 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -14.4 per player vs projected.
 
 CFB
   Picks
@@ -55,4 +55,4 @@ NBA
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
     - SA 117-113 CLE (sims SA 119-108 CLE, winner ✓; team model SA 117-108 CLE, winner ✓); biggest misses: Ja'Kobi Gillespie 0 points (sims 7.7), Jaylon Tyson 0 points (sims 6.3)
-    - Last 30 days: 126 games, winner right in 67 (53%); each team's points missed by 10.5 on average (the book's line by 9), running -3.1 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 1 games, winner right in 1; final margin missed by 5 vs sims 7 and the book 0.5.
+    - Last 30 days: 120 games, winner right in 66 (55%); each team's points missed by 10.5 on average (the book's line by 8.9), running -3.2 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 1 games, winner right in 1; final margin missed by 5 vs sims 7 and the book 0.5.
