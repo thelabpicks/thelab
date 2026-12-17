@@ -53,3 +53,4 @@
 {"date": "2026-12-15", "ran_at": "2026-12-15T11:46:06+00:00", "odds": {"saved": "2026-12-15.json", "game_lines": 474, "team_totals": 0, "props": 0, "credits_remaining": 285.0, "errors": []}}
 {"date": "2026-12-16", "ran_at": "2026-12-16T07:14:20+00:00", "odds": {"skipped": "not a line day (Tuesday and Saturday)", "credits_remaining": 283.0}}
 {"date": "2026-12-16", "ran_at": "2026-12-16T22:26:40+00:00", "odds": {"skipped": "not a line day (Tuesday and Saturday)", "credits_remaining": 280.0}}
+{"date": "2026-12-17", "ran_at": "2026-12-17T19:28:05+00:00", "odds": {"skipped": "not a line day (Tuesday and Saturday)", "credits_remaining": 279.0}}
