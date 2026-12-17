@@ -3,7 +3,7 @@ The Lab daily report, Thursday, Dec 17 (results from Wednesday, Dec 16)
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 16-11 −3.80u
-  CFB: 80-21 +4.01u / 7-1 +1.57u
+  CFB: 81-21 +4.56u / 7-1 +1.57u
   NBA: 130-84 +5.75u / 26-12 +2.50u
 
 NFL
@@ -22,16 +22,16 @@ NFL
 
 CFB
   Picks
-    - 1 pick is waiting on a final stat line: Fresno State to win (ML -182). It is graded on the next refresh after the result posts.
+    - Surest hit: Fresno State to win (ML -182) (63%), final 7–38.
   How the model did
-    - Winners (1 game): 1-0 (100%). By confidence: 70%+ hit 100% of 1.
-    - Spreads (1 game): 0-1 (0%). By confidence: under 60% hit 0% of 1.
-    - Totals (1 game): 0-1 (0%). By confidence: under 60% hit 0% of 1.
-    - Furthest off: Buffalo at North Texas (projected 57 total, scored 79, +22.0).
+    - Winners (2 games): 2-0 (100%). By confidence: 70%+ hit 100% of 1, 60-70% hit 100% of 1.
+    - Spreads (2 games): 1-1 (50%). By confidence: under 60% hit 50% of 2.
+    - Totals (2 games): 1-1 (50%). By confidence: under 60% hit 50% of 2.
+    - Furthest off: Buffalo at North Texas (projected 57 total, scored 79, +22.0); South Alabama at Fresno State (projected 55.7 total, scored 45, −10.7).
     - Suggested college bets this season: 79-102 (44%).
   Where it was off and why
     - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (378 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.12 vs the pregame input (typical miss 7.4).
+    - Pace (plays) ran −0.11 vs the pregame input (typical miss 7.4).
     - Yards per play ran −0.05 vs the pregame input (typical miss 1).
     - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
   Model changes
