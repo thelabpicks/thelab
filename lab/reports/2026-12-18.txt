@@ -1,0 +1,70 @@
+The Lab daily report, Friday, Dec 18 (results from Thursday, Dec 17)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 16-11 −3.80u
+  CFB: 81-21 +4.56u / 7-1 +1.57u
+  NBA: 130-84 +5.75u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Featured picks this season: 304 of 538 (57%).
+    - Off calibration: TD Lean: running hot (156 of 516 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (247 of 442 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (375 of 683 hit vs 61% expected).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
+  Game sims vs the final
+    - SF 31-21 LAC (sims SF 31-20 LAC, winner ✓); biggest misses: Christian McCaffrey 113 receiving yards (sims 30.9), Mike Evans 106 receiving yards (sims 46.2)
+    - Last 30 days: 50 games, winner right in 35 (70%); each team's points missed by 7.5 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -12.4 per player vs projected.
+
+CFB
+  Picks
+    - No CFB picks were played on this day.
+  How the model did
+    - Winners (1 game): 1-0 (100%). By confidence: 60-70% hit 100% of 1.
+    - Spreads (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
+    - Totals (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
+    - Furthest off: South Alabama at Fresno State (projected 55.7 total, scored 45, −10.7).
+    - Suggested college bets this season: 79-102 (44%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (378 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.11 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - Surest hit: Naji Marshall under 3.5 assists (55%), finished with 1.
+    - Miss: Dyson Daniels under 7.5 assists at 55%. Finished with 8.
+    - Miss: Tyrese Maxey under 2.5 threes made at 55%. Finished with 5.
+    - Miss: Daniel Gafford over 1.5 assists at 55%. Finished with 0.
+    - Miss: Kingston Flemings under 12.5 points at 55%. Finished with 19.
+    - Miss: Scoot Henderson over 19.5 pts + reb + ast at 55%. Finished with 11.
+    - Miss: Aaron Nesmith under 2.5 threes made at 55%. Finished with 3.
+    - Miss: Jamal Murray under 4.5 rebounds at 55%. Finished with 5.
+    - Miss: Nickeil Alexander-Walker under 21.5 points at 55%. Finished with 32.
+    - Miss: Nikola Jokic under 46.5 pts + reb + ast at 55%. Finished with 49.
+    - Miss: Luguentz Dort under 3.5 rebounds at 55%. Finished with 5.
+  How the model did
+    - Every lean the model made on 3 games: 109-130 (46%). By confidence: 70%+ hit 50% of 14, 60-70% hit 65% of 20, under 60% hit 43% of 205.
+    - Unders 48% (117), overs 43% (122).
+    - Furthest off among confident leans: Jarace Walker pra (projected 14.2, had 0, line 7.5); Ryan Nembhard pra (projected 15.1, had 4, line 6.5); Jarace Walker points (projected 7.6, had 0, line 2.5).
+  Where it was off and why
+    - Re-run with the minutes players really got, 5910 of 12436 losing leans would have been right, so minutes caused 48% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.6 per player vs the projection (typical miss 4.9).
+    - Team scoring: rotations scored −4.4 points per team vs projected (typical miss 12.4).
+    - Pts + Reb + Ast has run below the projections for 7 days (−1.52 per player). If it holds, that's a skewed input to correct.
+    - Rebounds has run below the projections for 7 days (−0.51 per player). If it holds, that's a skewed input to correct.
+  Model changes
+    - Refit this morning on every box score through 2026-12-17; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - ATL 122-115 DEN (sims ATL 111-136 DEN, winner ✗; team model ATL 115-116 DEN, winner ✗); biggest misses: Aaron Wiggins 2 points (sims 15.4), Nickeil Alexander-Walker 32 points (sims 20)
+    - POR 108-100 IND (sims POR 132-126 IND, winner ✓; team model POR 112-113 IND, winner ✗); biggest misses: Scoot Henderson 6 points (sims 16.9), Jay Huff 0 points (sims 6.3)
+    - Last 30 days: 130 games, winner right in 70 (54%); each team's points missed by 10.5 on average (the book's line by 8.8), running -3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 16 games, winner right in 11; final margin missed by 11.5 vs sims 16.7 and the book 11.4.
