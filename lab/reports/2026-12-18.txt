@@ -31,7 +31,7 @@ CFB
     - Furthest off: South Alabama at Fresno State (projected 55.7 total, scored 45, −10.7).
     - Suggested college bets this season: 79-102 (44%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (378 games), so most of the miss was the inputs, not chance.
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (379 games), so most of the miss was the inputs, not chance.
     - Pace (plays) ran −0.11 vs the pregame input (typical miss 7.4).
     - Yards per play ran −0.05 vs the pregame input (typical miss 1).
     - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
