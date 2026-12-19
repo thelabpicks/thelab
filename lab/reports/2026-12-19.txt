@@ -10,10 +10,10 @@ NFL
   Picks
     - No NFL picks were played on this day.
   How the model did
-    - Featured picks this season: 304 of 538 (57%).
-    - Off calibration: TD Lean: running hot (156 of 516 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (247 of 442 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (375 of 683 hit vs 61% expected).
+    - Featured picks this season: 308 of 543 (57%).
+    - Off calibration: TD Lean: running hot (156 of 521 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (250 of 446 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (378 of 692 hit vs 61% expected).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
@@ -24,10 +24,14 @@ CFB
   Picks
     - No CFB picks were played on this day.
   How the model did
-    - Suggested college bets this season: 79-102 (44%).
+    - Winners (3 games): 2-1 (67%). By confidence: 70%+ hit 100% of 1, under 60% hit 50% of 2.
+    - Spreads (3 games): 1-2 (33%). By confidence: under 60% hit 33% of 3.
+    - Totals (3 games): 1-2 (33%). By confidence: under 60% hit 33% of 3.
+    - Furthest off: UConn at Florida Atlantic (projected 69 total, scored 59, −10.0); Cincinnati at Alabama (projected 55.4 total, scored 64, +8.6).
+    - Suggested college bets this season: 79-103 (43%).
   Where it was off and why
     - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (379 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.11 vs the pregame input (typical miss 7.4).
+    - Pace (plays) ran −0.11 vs the pregame input (typical miss 7.3).
     - Yards per play ran −0.05 vs the pregame input (typical miss 1).
     - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
   Model changes
