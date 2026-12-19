@@ -67,4 +67,4 @@ NBA
   Game sims vs the final
     - ATL 122-115 DEN (sims ATL 111-136 DEN, winner ✗; team model ATL 115-116 DEN, winner ✗); biggest misses: Aaron Wiggins 2 points (sims 15.4), Nickeil Alexander-Walker 32 points (sims 20)
     - POR 108-100 IND (sims POR 132-126 IND, winner ✓; team model POR 112-113 IND, winner ✗); biggest misses: Scoot Henderson 6 points (sims 16.9), Jay Huff 0 points (sims 6.3)
-    - Last 30 days: 130 games, winner right in 70 (54%); each team's points missed by 10.5 on average (the book's line by 8.8), running -3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 16 games, winner right in 11; final margin missed by 11.5 vs sims 16.7 and the book 11.4.
+    - Last 30 days: 124 games, winner right in 69 (56%); each team's points missed by 10.4 on average (the book's line by 8.8), running -3.1 vs projected. Furthest-leaning stat: threes, -0.2 per player vs projected. Team model (shown beside the sims): 16 games, winner right in 11; final margin missed by 11.5 vs sims 16.7 and the book 11.4.
