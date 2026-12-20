@@ -18,7 +18,7 @@ NFL
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
   Game sims vs the final
-    - Last 30 days: 50 games, winner right in 35 (70%); each team's points missed by 7.5 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -12.4 per player vs projected.
+    - Last 30 days: 49 games, winner right in 34 (69%); each team's points missed by 7.5 on average, running +1.1 vs projected. Furthest-leaning stat: receiving yards, +3.4 per player vs projected.
 
 CFB
   Picks
@@ -64,4 +64,4 @@ NBA
     - UTAH 129-144 BOS (sims UTAH 118-112 BOS, winner ✗; team model UTAH 103-116 BOS, winner ✓); biggest misses: Hugo Gonzalez 15 points (sims 3.9), Cam Thomas 19 points (sims 8.6)
     - OKC 109-121 CHA (sims OKC 120-112 CHA, winner ✗; team model OKC 108-105 CHA, winner ✗); biggest misses: Brandon Miller 7 points (sims 22.5), Grayson Allen 28 points (sims 15.8)
     - NY 105-108 WSH (sims NY 112-118 WSH, winner ✓; team model NY 114-106 WSH, winner ✗); biggest misses: Jose Alvarado 8 points (sims 1.6)
-    - Last 30 days: 127 games, winner right in 67 (53%); each team's points missed by 10.5 on average (the book's line by 8.9), running -2.9 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 22 games, winner right in 13; final margin missed by 12.3 vs sims 16.8 and the book 12.2.
+    - Last 30 days: 125 games, winner right in 66 (53%); each team's points missed by 10.6 on average (the book's line by 8.9), running -2.8 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 22 games, winner right in 13; final margin missed by 12.3 vs sims 16.8 and the book 12.2.
