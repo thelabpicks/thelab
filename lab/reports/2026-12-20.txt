@@ -3,7 +3,7 @@ The Lab daily report, Sunday, Dec 20 (results from Saturday, Dec 19)
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 16-12 −3.80u
-  CFB: 81-21 +4.56u / 7-1 +1.57u
+  CFB: 82-22 +3.92u / 7-1 +1.57u
   NBA: 135-87 +6.35u / 26-12 +2.50u
 
 NFL
@@ -32,16 +32,17 @@ NFL
 
 CFB
   Picks
-    - 2 picks are waiting on a final stat line: Tennessee to win (ML -198); Miami to win (ML -280). They are graded on the next refresh after the result posts.
+    - Surest hit: Miami to win (ML -280) (71%), final 33–35.
+    - Miss: Tennessee to win (ML -198) at 63%. Final 25–24.
   How the model did
-    - Winners (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
-    - Spreads (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
-    - Totals (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
-    - Furthest off: Indiana at BYU (projected 45.7 total, scored 52, +6.3).
-    - Suggested college bets this season: 79-103 (43%).
+    - Winners (4 games): 3-1 (75%). By confidence: 70%+ hit 100% of 1, under 60% hit 67% of 3.
+    - Spreads (4 games): 2-2 (50%). By confidence: under 60% hit 50% of 4.
+    - Totals (4 games): 2-2 (50%). By confidence: under 60% hit 50% of 4.
+    - Furthest off: Iowa at Tennessee (projected 37.9 total, scored 49, +11.1); Boise State at Texas (projected 52 total, scored 62, +10.0).
+    - Suggested college bets this season: 80-107 (43%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (379 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.11 vs the pregame input (typical miss 7.3).
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (385 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.05 vs the pregame input (typical miss 7.3).
     - Yards per play ran −0.05 vs the pregame input (typical miss 1).
     - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
   Model changes
