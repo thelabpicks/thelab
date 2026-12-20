@@ -2,18 +2,26 @@ The Lab daily report, Sunday, Dec 20 (results from Saturday, Dec 19)
 
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
-  NFL: 37-19 +8.41u / 16-11 −3.80u
+  NFL: 37-19 +8.41u / 16-12 −3.80u
   CFB: 81-21 +4.56u / 7-1 +1.57u
   NBA: 135-87 +6.35u / 26-12 +2.50u
 
 NFL
   Picks
-    - 1 pick is waiting on a final stat line: James Cook to score a touchdown. It is graded on the next refresh after the result posts.
+    - Miss: James Cook to score a touchdown at 66% (pick of the day). No touchdown.
   How the model did
-    - Featured picks this season: 308 of 543 (57%).
-    - Off calibration: TD Lean: running hot (156 of 521 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (250 of 446 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (378 of 692 hit vs 61% expected).
+    - Every graded prop and TD lean on 2 games: 32-46 (41%). By confidence: 70%+ hit 100% of 3, 60-70% hit 53% of 15, under 60% hit 35% of 60.
+    - Featured picks this season: 316 of 554 (57%).
+    - Off calibration: TD Lean: running hot (160 of 529 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (256 of 454 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (385 of 707 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.9 to 13.7, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.2 passes over 234). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 234). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.4 yards over 210). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+1.0 pct pts over 2711). Watching it; no automatic correction for this input.
+    - Biggest misses: Caleb Williams pass yards (sim 238.9, had 391; efficiency); Brock Purdy pass yards (sim 224.3, had 327; efficiency); Christian McCaffrey rec yards (sim 19.1, had 113; efficiency).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
