@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "ran_at": "2026-12-21T01:26:29+00:00",
+  "date": "2026-12-21",
+  "ran_at": "2026-12-21T16:58:31+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -36,30 +36,36 @@
     },
     {
       "file": "player_box_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 5918043
     },
     {
       "file": "nba_schedule_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 4510315
     }
   ],
   "box_scores": {
     "season": 2027,
-    "games": 415,
-    "player_rows": 9152,
-    "last_game_date": "2026-12-19"
+    "games": 425,
+    "player_rows": 9357,
+    "last_game_date": "2026-12-20"
   },
   "espn": {
     "injuries": {
-      "saved": "2026-12-20.json",
+      "saved": "2026-12-21.json",
       "items": 30
     },
     "scoreboard": {
-      "saved": "2026-12-20.json",
+      "saved": "2026-12-21.json",
       "items": 10
     }
   },
   "espn_box": {
+    "2026-12-20": {
+      "finals": 10,
+      "saved": 10
+    },
     "2026-12-19": {
       "finals": 4,
       "saved": 4
@@ -67,28 +73,39 @@
     "2026-12-18": {
       "finals": 12,
       "saved": 12
-    },
-    "2026-12-17": {
-      "finals": 3,
-      "saved": 3
     }
   },
   "official_injuries": {
-    "saved": "2026-12-20.json",
-    "players": 166,
-    "report": "Injury-Report_2026-12-20_08_15PM.pdf"
+    "saved": "2026-12-21.json",
+    "players": 48,
+    "report": "Injury-Report_2026-12-21_11_45AM.pdf"
   },
   "rosters": {
     "teams": 30,
     "errors": {}
   },
   "espn_props": {
-    "saved": "2026-12-20.json",
-    "lines": 552,
+    "saved": "2026-12-21.json",
+    "lines": 495,
     "errors": {}
   },
   "odds": {
-    "kept": "2026-12-20.json"
+    "saved": "2026-12-21.json",
+    "game_lines": 0,
+    "props": 0,
+    "budget": {
+      "plan": "free",
+      "allowance": 500.0,
+      "reserve": 200.0,
+      "remaining": 168.0,
+      "game_lines": false,
+      "espn_lines": true,
+      "props": false,
+      "cost": 0,
+      "reason": "would drop below the 200-credit reserve"
+    },
+    "credits_remaining": 168.0,
+    "errors": []
   },
   "license": "NBA box scores and schedules: sportsdataverse / hoopR (ESPN data), https://github.com/sportsdataverse/sportsdataverse-data. Injuries and scoreboard: ESPN public site feed."
 }
