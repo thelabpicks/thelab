@@ -1,0 +1,93 @@
+The Lab daily report, Monday, Dec 21 (results from Sunday, Dec 20)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 17-12 −3.80u
+  CFB: 82-22 +3.92u / 7-1 +1.57u
+  NBA: 137-88 +6.35u / 26-12 +2.50u
+
+NFL
+  Picks
+    - Surest hit: Chuba Hubbard to score a touchdown (62%), scored.
+    - Miss: Andy Dalton under 1.5 passing TDs at 62%. Finished with 3.
+    - 5 picks are waiting on a final stat line: Bucky Irving to score a touchdown; Harrison Wallace III under 4.5 receptions; Evan Engram under 2.5 receptions; Fernando Mendoza under 1.5 passing TDs; Jahmyr Gibbs to score a touchdown. They are graded on the next refresh after the result posts.
+  How the model did
+    - Every graded prop and TD lean on 8 games: 131-166 (44%). By confidence: 70%+ hit 60% of 20, 60-70% hit 67% of 54, under 60% hit 37% of 223.
+    - Featured picks this season: 342 of 596 (57%).
+    - Off calibration: TD Lean: running hot (171 of 564 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (279 of 489 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (420 of 764 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 23.0 to 13.7, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.2 passes over 250). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.8 carries over 250). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 250). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.3 yards over 225). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+1.0 pct pts over 2711). Watching it; no automatic correction for this input.
+    - Biggest misses: Caleb Williams pass yards (sim 238.9, had 391; efficiency); Quinn Ewers pass yards (sim 217.2, had 80; efficiency); Tetairoa McMillan rec yards (sim 46.5, had 171; efficiency).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
+  Game sims vs the final
+    - DET 27-24 MIN (sims DET 20-25 MIN, winner ✗); biggest misses: Jordan Addison 91 receiving yards (sims 40.2), Sam LaPorta 13 receiving yards (sims 34.8)
+    - DAL 23-30 LA (sims DAL 24-28 LA, winner ✓); biggest misses: CeeDee Lamb 21 receiving yards (sims 90.1), Colby Parkinson 71 receiving yards (sims 32.2)
+    - DEN 31-30 LV (sims DEN 26-19 LV, winner ✓); biggest misses: Fernando Mendoza 70 rushing yards (sims 14.7), Brock Bowers 110 receiving yards (sims 63.3)
+    - NYJ 35-14 ARI (sims NYJ 24-20 ARI, winner ✓); biggest misses: Reggie Virgil 79 receiving yards (sims 13.6), Jeremy Ruckert 49 receiving yards (sims 1.8)
+    - ATL 22-21 WAS (sims ATL 18-24 WAS, winner ✗); biggest misses: Zachariah Branch 81 receiving yards (sims 13), Drake London 0 receiving yards (sims 66.2)
+    - BAL 13-13 PIT (sims BAL 19-21 PIT, winner ✗); biggest misses: Ja'Kobi Lane 63 receiving yards (sims 19.6), Jaylen Warren 19 rushing yards (sims 57.2)
+    - CIN 20-45 CAR (sims CIN 30-26 CAR, winner ✗); biggest misses: Tetairoa McMillan 171 receiving yards (sims 60), John Metchie III 83 receiving yards (sims 12.7)
+    - CLE 13-21 NYG (sims CLE 19-22 NYG, winner ✓); biggest misses: Cam Skattebo 117 rushing yards (sims 59), Harold Fannin Jr. 114 receiving yards (sims 56.9)
+    - IND 14-20 TEN (sims IND 25-24 TEN, winner ✗); biggest misses: Carnell Tate 21 receiving yards (sims 91.4), Tony Pollard 143 rushing yards (sims 88.7)
+    - JAX 16-10 HOU (sims JAX 18-22 HOU, winner ✗); biggest misses: Quinn Ewers 80 passing yards (sims 228.9), Jakobi Meyers 0 receiving yards (sims 53.2)
+    - MIA 7-28 GB (sims MIA 15-28 GB, winner ✓); biggest misses: Jordan Love 47 rushing yards (sims 2.3), Josh Jacobs 82 rushing yards (sims 40.9)
+    - NO 32-20 TB (sims NO 18-25 TB, winner ✗); biggest misses: Chris Godwin Jr. 0 receiving yards (sims 34.3), Josh Williams 35 receiving yards (sims 5)
+    - Last 30 days: 63 games, winner right in 41 (65%); each team's points missed by 7.2 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -12.3 per player vs projected.
+
+CFB
+  Picks
+    - No CFB picks were played on this day.
+  How the model did
+    - Winners (1 game): 0-1 (0%). By confidence: under 60% hit 0% of 1.
+    - Spreads (1 game): 0-1 (0%). By confidence: under 60% hit 0% of 1.
+    - Totals (1 game): 0-1 (0%). By confidence: under 60% hit 0% of 1.
+    - Furthest off: Texas Tech at Miami (projected 60.6 total, scored 68, +7.4).
+    - Suggested college bets this season: 80-107 (43%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (385 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.05 vs the pregame input (typical miss 7.3).
+    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - Surest hit: Aday Mara over 1.5 assists (64%), finished with 2.
+    - Miss: Yaxel Lendeborg over 4.5 assists at 63%. Finished with 4.
+    - Miss: Cedric Coward under 32.5 pts + reb + ast at 55%. Finished with 40.
+    - Miss: Victor Wembanyama over 1.5 threes made at 55%. Finished with 0.
+    - Miss: Aaron Nesmith under 2.5 threes made at 55%. Finished with 3.
+    - Miss: Brice Sensabaugh over 1.5 threes made at 55%. Finished with 1.
+    - Miss: Giannis Antetokounmpo under 27.5 points at 55%. Finished with 33.
+    - Miss: Max Strus under 2.5 threes made at 55%. Finished with 7.
+    - Miss: Ivica Zubac under 28.5 pts + reb + ast at 55%. Finished with 30.
+    - Miss: Andrew Nembhard under 24.5 pts + reb + ast at 55%. Finished with 36.
+  How the model did
+    - Every lean the model made on 10 games: 410-376 (52%). By confidence: 70%+ hit 68% of 56, 60-70% hit 51% of 93, under 60% hit 51% of 637.
+    - Unders 58% (359), overs 48% (427).
+    - Furthest off among confident leans: Will Riley pra (projected 14.5, had 5, line 8.5); Georges Niang pra (projected 14, had 6, line 7.5); Marcus Smart rebounds (projected 2.3, had 6, line 3.5).
+  Where it was off and why
+    - Re-run with the minutes players really got, 6334 of 13373 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.5 per player vs the projection (typical miss 4.8).
+    - Team scoring: rotations scored −4.4 points per team vs projected (typical miss 12.3).
+  Model changes
+    - Refit this morning on every box score through 2026-12-20; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - DET 115-118 BOS (sims DET 117-107 BOS, winner ✗; team model DET 103-109 BOS, winner ✓); biggest misses: Paul George 30 points (sims 16.2), Isaiah Joe 6 points (sims 15.2)
+    - SA 109-96 NO (sims SA 130-117 NO, winner ✓; team model SA 119-108 NO, winner ✓); biggest misses: Julian Champagnie 24 points (sims 11.6), Bryce McGowens 13 points (sims 5.5)
+    - UTAH 115-119 CLE (sims UTAH 124-115 CLE, winner ✗; team model UTAH 115-120 CLE, winner ✓); biggest misses: Jaxson Hayes 19 points (sims 7.9), Ace Bailey 24 points (sims 14.5)
+    - SAC 107-119 MIA (sims SAC 114-114 MIA, winner ✗; team model SAC 110-122 MIA, winner ✓); biggest misses: Nikola Jovic 15 points (sims 6.9), Bam Adebayo 15 rebounds (sims 8.6)
+    - HOU 106-108 TOR (sims HOU 113-121 TOR, winner ✓; team model HOU 114-110 TOR, winner ✗); biggest misses: Fred VanVleet 22 points (sims 9.1), Amen Thompson 4 points (sims 16.7)
+    - WSH 102-105 BKN (sims WSH 119-119 BKN, winner ✗; team model WSH 113-115 BKN, winner ✓); biggest misses: Noah Clowney 0 points (sims 12.7), Jordan Poole 3 points (sims 10.9)
+    - Last 30 days: 127 games, winner right in 63 (50%); each team's points missed by 10.6 on average (the book's line by 8.7), running -3.2 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 32 games, winner right in 22; final margin missed by 10.1 vs sims 14.7 and the book 10.5.
