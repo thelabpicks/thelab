@@ -29,7 +29,7 @@ NFL
   Game sims vs the final
     - CHI 28-34 BUF (sims CHI 27-30 BUF, winner ✓); biggest misses: Khalil Shakir 130 receiving yards (sims 55.1), DJ Moore 113 receiving yards (sims 50)
     - SEA 25-17 PHI (sims SEA 26-14 PHI, winner ✓); biggest misses: Makai Lemon 64 receiving yards (sims 29.4), Emanuel Wilson 37 receiving yards (sims 5.8)
-    - Last 30 days: 59 games, winner right in 38 (64%); each team's points missed by 7.3 on average, running +0.7 vs projected. Furthest-leaning stat: passing yards, -11.3 per player vs projected.
+    - Last 30 days: 62 games, winner right in 41 (66%); each team's points missed by 7.2 on average, running +0.8 vs projected. Furthest-leaning stat: passing yards, -12.1 per player vs projected.
 
 CFB
   Picks
