@@ -32,7 +32,7 @@ NFL
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
   Game sims vs the final
     - NE 23-20 KC (sims NE 14-24 KC, winner ✗); biggest misses: Eli Raridon 75 receiving yards (sims 23.3), Josh Downs 6 receiving yards (sims 40.4)
-    - Last 30 days: 56 games, winner right in 35 (63%); each team's points missed by 7.2 on average, running +0.7 vs projected. Furthest-leaning stat: passing yards, -14.8 per player vs projected.
+    - Last 30 days: 54 games, winner right in 34 (63%); each team's points missed by 7.2 on average, running +0.5 vs projected. Furthest-leaning stat: passing yards, -14.3 per player vs projected.
 
 CFB
   Picks
