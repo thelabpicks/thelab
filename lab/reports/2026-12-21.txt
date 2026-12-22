@@ -2,28 +2,30 @@ The Lab daily report, Monday, Dec 21 (results from Sunday, Dec 20)
 
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
-  NFL: 37-19 +8.41u / 17-12 −3.80u
+  NFL: 37-19 +8.41u / 18-12 −3.80u
   CFB: 82-22 +3.92u / 7-1 +1.57u
   NBA: 137-88 +6.35u / 26-12 +2.50u
 
 NFL
   Picks
-    - Surest hit: Chuba Hubbard to score a touchdown (62%), scored.
+    - Surest hit: Jahmyr Gibbs to score a touchdown (64%), scored.
     - Miss: Andy Dalton under 1.5 passing TDs at 62%. Finished with 3.
-    - 5 picks are waiting on a final stat line: Bucky Irving to score a touchdown; Harrison Wallace III under 4.5 receptions; Evan Engram under 2.5 receptions; Fernando Mendoza under 1.5 passing TDs; Jahmyr Gibbs to score a touchdown. They are graded on the next refresh after the result posts.
+    - Miss: Fernando Mendoza under 1.5 passing TDs at 61%. Finished with 2.
+    - Miss: Harrison Wallace III under 4.5 receptions at 61%. Finished with 5.
+    - 1 pick is waiting on a final stat line: Bucky Irving to score a touchdown. It is graded on the next refresh after the result posts.
   How the model did
-    - Every graded prop and TD lean on 8 games: 131-166 (44%). By confidence: 70%+ hit 60% of 20, 60-70% hit 67% of 54, under 60% hit 37% of 223.
-    - Featured picks this season: 342 of 596 (57%).
-    - Off calibration: TD Lean: running hot (171 of 564 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (279 of 489 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (420 of 764 hit vs 61% expected).
+    - Every graded prop and TD lean on 12 games: 201-259 (44%). By confidence: 70%+ hit 57% of 23, 60-70% hit 62% of 82, under 60% hit 39% of 355.
+    - Featured picks this season: 352 of 612 (58%).
+    - Off calibration: TD Lean: running hot (178 of 584 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (286 of 500 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (434 of 798 hit vs 61% expected).
   Where it was off and why
-    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 23.0 to 13.7, mostly from his role.
-    - Team pass attempts keeps running below the pregame input (-1.2 passes over 250). A correction was tested on past weeks and did not help yet, so it is left alone.
-    - Team rush attempts keeps running above the pregame input (+0.8 carries over 250). A correction was tested on past weeks and did not help yet, so it is left alone.
-    - Expected players who sat out keeps running above the pregame input (+0.7 players over 250). Watching it; no automatic correction for this input.
-    - Yards per pass attempt keeps running above the pregame input (+0.3 yards over 225). A correction was tested on past weeks and did not help yet, so it is left alone.
-    - Snap share keeps running above the pregame input (+1.0 pct pts over 2711). Watching it; no automatic correction for this input.
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.7 to 13.6, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.2 passes over 258). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.8 carries over 258). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 258). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.3 yards over 233). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+1.0 pct pts over 2989). Watching it; no automatic correction for this input.
     - Biggest misses: Caleb Williams pass yards (sim 238.9, had 391; efficiency); Quinn Ewers pass yards (sim 217.2, had 80; efficiency); Tetairoa McMillan rec yards (sim 46.5, had 171; efficiency).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
@@ -90,4 +92,4 @@ NBA
     - SAC 107-119 MIA (sims SAC 114-114 MIA, winner ✗; team model SAC 110-122 MIA, winner ✓); biggest misses: Nikola Jovic 15 points (sims 6.9), Bam Adebayo 15 rebounds (sims 8.6)
     - HOU 106-108 TOR (sims HOU 113-121 TOR, winner ✓; team model HOU 114-110 TOR, winner ✗); biggest misses: Fred VanVleet 22 points (sims 9.1), Amen Thompson 4 points (sims 16.7)
     - WSH 102-105 BKN (sims WSH 119-119 BKN, winner ✗; team model WSH 113-115 BKN, winner ✓); biggest misses: Noah Clowney 0 points (sims 12.7), Jordan Poole 3 points (sims 10.9)
-    - Last 30 days: 127 games, winner right in 63 (50%); each team's points missed by 10.6 on average (the book's line by 8.7), running -3.2 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 32 games, winner right in 22; final margin missed by 10.1 vs sims 14.7 and the book 10.5.
+    - Last 30 days: 125 games, winner right in 62 (50%); each team's points missed by 10.5 on average (the book's line by 8.7), running -3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 32 games, winner right in 22; final margin missed by 10.1 vs sims 14.7 and the book 10.5.
