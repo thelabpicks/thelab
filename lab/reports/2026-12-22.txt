@@ -3,7 +3,7 @@ The Lab daily report, Tuesday, Dec 22 (results from Monday, Dec 21)
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 18-12 −3.80u
-  CFB: 82-22 +3.92u / 7-1 +1.57u
+  CFB: 84-22 +4.50u / 8-1 +1.78u
   NBA: 139-90 +6.35u / 26-12 +2.50u
 
 NFL
@@ -36,9 +36,13 @@ NFL
 
 CFB
   Picks
-    - 2 picks are waiting on a final stat line: App State to win (ML -270); Texas State to win (ML -475). They are graded on the next refresh after the result posts.
+    - Surest hit: Texas State to win (ML -475) (86%), final 17–65.
   How the model did
-    - Suggested college bets this season: 80-107 (43%).
+    - Winners (2 games): 1-1 (50%). By confidence: 70%+ hit 100% of 1, under 60% hit 0% of 1.
+    - Spreads (2 games): 1-1 (50%). By confidence: under 60% hit 50% of 2.
+    - Totals (2 games): 0-2 (0%). By confidence: under 60% hit 0% of 2.
+    - Furthest off: Western Michigan at Texas State (projected 56.8 total, scored 82, +25.2); App State at Middle Tennessee (projected 51.5 total, scored 55, +3.5).
+    - Suggested college bets this season: 80-108 (43%).
   Where it was off and why
     - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (385 games), so most of the miss was the inputs, not chance.
     - Pace (plays) ran −0.05 vs the pregame input (typical miss 7.3).
@@ -78,4 +82,4 @@ NBA
     - CHI 122-128 MIA (sims CHI 126-115 MIA, winner ✗; team model CHI 116-122 MIA, winner ✓); biggest misses: Norman Powell 40 points (sims 21.2), Buddy Hield 0 points (sims 10.7)
     - PHI 96-107 CHA (sims PHI 108-105 CHA, winner ✗; team model PHI 107-108 CHA, winner ✓); biggest misses: Naz Reid 16 rebounds (sims 8.2), Grant Williams 0 points (sims 7.1)
     - SAC 103-136 ORL (sims SAC 103-125 ORL, winner ✓; team model SAC 103-113 ORL, winner ✓); biggest misses: Jevon Carter 0 points (sims 6.7), Gabe Vincent 8 points (sims 1.8)
-    - Last 30 days: 133 games, winner right in 66 (50%); each team's points missed by 10.5 on average (the book's line by 8.7), running -3.1 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 40 games, winner right in 28; final margin missed by 10 vs sims 13.9 and the book 10.7.
+    - Last 30 days: 132 games, winner right in 66 (50%); each team's points missed by 10.4 on average (the book's line by 8.7), running -3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 40 games, winner right in 28; final margin missed by 10 vs sims 13.9 and the book 10.7.
