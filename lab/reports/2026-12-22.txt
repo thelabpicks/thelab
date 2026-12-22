@@ -8,18 +8,31 @@ Records count only picks at a line a sportsbook posted with a 60%+ chance at loc
 
 NFL
   Picks
-    - 8 picks are waiting on a final stat line: Josh Downs under 41.5 receiving yards; Romeo Doubs under 30.5 receiving yards; Eli Raridon under 2.5 receptions; Patrick Mahomes under 225.5 passing yards; Cyrus Allen under 19.5 receiving yards; Kenneth Walker III under 87.5 rushing yards; Mack Hollins under 28.5 receiving yards; Hunter Henry under 26.5 receiving yards. They are graded on the next refresh after the result posts.
+    - Surest hit: Josh Downs under 41.5 receiving yards (61%), finished with 6.
+    - Miss: Eli Raridon under 2.5 receptions at 61%. Finished with 3.
+    - Miss: Kenneth Walker III under 87.5 rushing yards at 57%. Finished with 113.
+    - Miss: Mack Hollins under 28.5 receiving yards at 56%. Finished with 33.
+    - Miss: Hunter Henry under 26.5 receiving yards at 55%. Finished with 40.
   How the model did
-    - Featured picks this season: 352 of 612 (58%).
-    - Off calibration: TD Lean: running hot (178 of 584 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (286 of 500 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (434 of 798 hit vs 61% expected).
+    - Every graded prop and TD lean on 1 game: 23-30 (43%). By confidence: 70%+ hit 50% of 8, 60-70% hit 60% of 10, under 60% hit 37% of 35.
+    - Featured picks this season: 360 of 626 (58%).
+    - Off calibration: TD Lean: running hot (178 of 589 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (293 of 513 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (437 of 805 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.7 to 13.6, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.2 passes over 260). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.9 carries over 260). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 260). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.3 yards over 235). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+1.0 pct pts over 3014). Watching it; no automatic correction for this input.
+    - Biggest misses: Caleb Williams pass yards (sim 238.9, had 391; efficiency); Quinn Ewers pass yards (sim 217.2, had 80; efficiency); Tetairoa McMillan rec yards (sim 46.5, had 171; efficiency).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
-    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0008), yards per carry (+0.0007), volume (−0.0002).
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
   Game sims vs the final
     - NE 23-20 KC (sims NE 14-24 KC, winner ✗); biggest misses: Eli Raridon 75 receiving yards (sims 23.3), Josh Downs 6 receiving yards (sims 40.4)
-    - Last 30 days: 64 games, winner right in 41 (64%); each team's points missed by 7.1 on average, running +0.9 vs projected. Furthest-leaning stat: passing yards, -12.9 per player vs projected.
+    - Last 30 days: 57 games, winner right in 35 (61%); each team's points missed by 7.1 on average, running +0.8 vs projected. Furthest-leaning stat: passing yards, -15.5 per player vs projected.
 
 CFB
   Picks
