@@ -54,7 +54,7 @@ NBA
     - Unders 59% (64), overs 52% (164).
     - Furthest off among confident leans: Gary Payton II pra (projected 20.6, had 8, line 8.5); Bub Carrington pra (projected 10.2, had 1, line 4.5); Malachi Smith pra (projected 8.7, had 0, line 3.5).
   Where it was off and why
-    - Re-run with the minutes players really got, 6526 of 13799 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 6526 of 13798 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 4.8).
     - Team scoring: rotations scored −4.5 points per team vs projected (typical miss 12.4).
   Model changes
