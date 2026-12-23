@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "ran_at": "2026-12-22T20:37:58+00:00",
+  "date": "2026-12-23",
+  "ran_at": "2026-12-23T20:17:54+00:00",
   "files": [
     {
       "file": "cfb_schedules_2010.csv",
@@ -69,7 +69,7 @@
     {
       "file": "cfb_schedules_2026.csv",
       "status": "downloaded",
-      "bytes": 256891
+      "bytes": 257396
     },
     {
       "file": "team_box_2012.csv",
@@ -130,7 +130,7 @@
     {
       "file": "team_box_2026.csv",
       "status": "downloaded",
-      "bytes": 198923
+      "bytes": 199560
     },
     {
       "file": "player_box_2021.csv",
@@ -155,11 +155,12 @@
     {
       "file": "player_box_2026.csv",
       "status": "downloaded",
-      "bytes": 8775449
+      "bytes": 8802819
     },
     {
       "file": "cfb_line_odds.csv.gz",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 7047701
     },
     {
       "file": "pbp_stats_2014.csv",
@@ -211,21 +212,22 @@
     },
     {
       "file": "play_by_play_2026.parquet",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 120918308
     }
   ],
   "espn": {
     "scoreboard": {
-      "saved": "2026-12-22.json",
+      "saved": "2026-12-23.json",
       "items": 19
     },
     "rankings": {
-      "saved": "2026-12-22.json",
+      "saved": "2026-12-23.json",
       "items": 4
     },
     "finals": {
       "games": 8,
-      "saved": "2026-12-22.json"
+      "saved": "2026-12-23.json"
     }
   },
   "odds": {
