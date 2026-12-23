@@ -1,0 +1,62 @@
+The Lab daily report, Wednesday, Dec 23 (results from Tuesday, Dec 22)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 18-12 −3.80u
+  CFB: 84-22 +4.50u / 8-1 +1.78u
+  NBA: 141-90 +6.35u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Featured picks this season: 360 of 626 (58%).
+    - Off calibration: TD Lean: running hot (178 of 589 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (293 of 513 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (437 of 805 hit vs 61% expected).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
+  Game sims vs the final
+    - Last 30 days: 53 games, winner right in 33 (62%); each team's points missed by 7.1 on average, running +0.6 vs projected. Furthest-leaning stat: passing yards, -15.4 per player vs projected.
+
+CFB
+  Picks
+    - 2 picks are waiting on a final stat line: Georgia Southern to win (ML -440); Washington to win (ML -355). They are graded on the next refresh after the result posts.
+  How the model did
+    - Suggested college bets this season: 80-108 (43%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.1 points (385 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.05 vs the pregame input (typical miss 7.3).
+    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - Surest hit: Yaxel Lendeborg over 4.5 assists (64%), finished with 6.
+    - Miss: Shai Gilgeous-Alexander over 5.5 assists at 55%. Finished with 4.
+    - Miss: Kevin Huerter over 16.5 pts + reb + ast at 55%. Finished with 13.
+    - Miss: Bennett Stirtz over 1.5 threes made at 55%. Finished with 1.
+    - Miss: Cooper Flagg under 7.5 rebounds at 55%. Finished with 8.
+    - Miss: Kenrich Williams over 16.5 pts + reb + ast at 55%. Finished with 16.
+    - Miss: Caleb Martin under 1.5 threes made at 55%. Finished with 4.
+    - Miss: Zaccharie Risacher under 1.5 threes made at 53%. Finished with 2.
+    - Miss: Santi Aldama over 4.5 rebounds at 53%. Finished with 3.
+    - Miss: Naji Marshall over 11.5 points at 51%. Finished with 3.
+  How the model did
+    - Every lean the model made on 3 games: 124-104 (54%). By confidence: 70%+ hit 50% of 18, 60-70% hit 57% of 28, under 60% hit 54% of 182.
+    - Unders 59% (64), overs 52% (164).
+    - Furthest off among confident leans: Gary Payton II pra (projected 20.6, had 8, line 8.5); Bub Carrington pra (projected 10.2, had 1, line 4.5); Malachi Smith pra (projected 8.7, had 0, line 3.5).
+  Where it was off and why
+    - Re-run with the minutes players really got, 6526 of 13799 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.5 per player vs the projection (typical miss 4.8).
+    - Team scoring: rotations scored −4.5 points per team vs projected (typical miss 12.4).
+  Model changes
+    - Refit this morning on every box score through 2026-12-22; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - DET 127-117 OKC (sims DET 122-126 OKC, winner ✗; team model DET 108-110 OKC, winner ✗); biggest misses: Isaiah Hartenstein 19 points (sims 10.2), Ausar Thompson 13 assists (sims 5.6)
+    - TOR 102-109 WSH (sims TOR 116-115 WSH, winner ✗; team model TOR 115-110 WSH, winner ✗); biggest misses: Immanuel Quickley 40 points (sims 17.5), Ja'Kobe Walter 5 points (sims 12.9)
+    - Last 30 days: 130 games, winner right in 63 (48%); each team's points missed by 10.4 on average (the book's line by 8.6), running -3.3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 42 games, winner right in 28; final margin missed by 10.1 vs sims 13.8 and the book 10.5.
