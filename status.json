@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "ran_at": "2026-12-23T01:43:41+00:00",
+  "ran_at": "2026-12-23T02:42:00+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -76,7 +76,7 @@
   "official_injuries": {
     "saved": "2026-12-22.json",
     "players": 149,
-    "report": "Injury-Report_2026-12-22_08_30PM.pdf"
+    "report": "Injury-Report_2026-12-22_09_30PM.pdf"
   },
   "rosters": {
     "teams": 30,
@@ -84,7 +84,7 @@
   },
   "espn_props": {
     "saved": "2026-12-22.json",
-    "lines": 176,
+    "lines": 171,
     "errors": {}
   },
   "odds": {
