@@ -63,4 +63,4 @@ NBA
   Game sims vs the final
     - DET 127-117 OKC (sims DET 122-126 OKC, winner ✗; team model DET 108-110 OKC, winner ✗); biggest misses: Isaiah Hartenstein 19 points (sims 10.2), Ausar Thompson 13 assists (sims 5.6)
     - TOR 102-109 WSH (sims TOR 116-115 WSH, winner ✗; team model TOR 115-110 WSH, winner ✗); biggest misses: Immanuel Quickley 40 points (sims 17.5), Ja'Kobe Walter 5 points (sims 12.9)
-    - Last 30 days: 125 games, winner right in 61 (49%); each team's points missed by 10.5 on average (the book's line by 8.7), running -3.5 vs projected. Furthest-leaning stat: threes, -0.2 per player vs projected. Team model (shown beside the sims): 42 games, winner right in 28; final margin missed by 10.1 vs sims 13.8 and the book 10.5.
+    - Last 30 days: 124 games, winner right in 60 (48%); each team's points missed by 10.5 on average (the book's line by 8.7), running -3.4 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 42 games, winner right in 28; final margin missed by 10.1 vs sims 13.8 and the book 10.5.
