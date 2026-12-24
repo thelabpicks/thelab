@@ -59,7 +59,7 @@ NBA
     - Unders 62% (594), overs 50% (567).
     - Furthest off among confident leans: Will Richard pra (projected 15.9, had 0, line 6.5); Josh Dix pra (projected 11.9, had 1, line 4.5); Luke Kennard pra (projected 12.8, had 2, line 7.5).
   Where it was off and why
-    - Re-run with the minutes players really got, 6779 of 14308 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 6779 of 14309 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 4.8).
     - Team scoring: rotations scored −4.6 points per team vs projected (typical miss 12.4).
     - Pts + Reb + Ast has run below the projections for 7 days (−1.54 per player). If it holds, that's a skewed input to correct.
