@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "ran_at": "2026-12-24T02:51:23+00:00",
+  "date": "2026-12-24",
+  "ran_at": "2026-12-24T10:24:11+00:00",
   "files": [
     {
       "file": "player_box_2019.csv",
@@ -36,11 +36,13 @@
     },
     {
       "file": "player_box_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 6091658
     },
     {
       "file": "nba_schedule_2027.csv",
-      "status": "kept"
+      "status": "downloaded",
+      "bytes": 4582744
     }
   ],
   "box_scores": {
@@ -51,15 +53,19 @@
   },
   "espn": {
     "injuries": {
-      "saved": "2026-12-23.json",
-      "items": 28
+      "saved": "2026-12-24.json",
+      "items": 29
     },
     "scoreboard": {
-      "saved": "2026-12-23.json",
-      "items": 15
+      "saved": "2026-12-24.json",
+      "items": 0
     }
   },
   "espn_box": {
+    "2026-12-23": {
+      "finals": 15,
+      "saved": 15
+    },
     "2026-12-22": {
       "finals": 3,
       "saved": 3
@@ -67,28 +73,38 @@
     "2026-12-21": {
       "finals": 10,
       "saved": 10
-    },
-    "2026-12-20": {
-      "finals": 10,
-      "saved": 10
     }
   },
   "official_injuries": {
-    "saved": "2026-12-23.json",
-    "players": 154,
-    "report": "Injury-Report_2026-12-23_09_45PM.pdf"
+    "error": "no players read",
+    "report": "Injury-Report_2026-12-24_05_15AM.pdf"
   },
   "rosters": {
     "teams": 30,
     "errors": {}
   },
   "espn_props": {
-    "saved": "2026-12-23.json",
-    "lines": 842,
+    "saved": "2026-12-24.json",
+    "lines": 0,
     "errors": {}
   },
   "odds": {
-    "kept": "2026-12-23.json"
+    "saved": "2026-12-24.json",
+    "game_lines": 0,
+    "props": 0,
+    "budget": {
+      "plan": "free",
+      "allowance": 500.0,
+      "reserve": 200.0,
+      "remaining": 168.0,
+      "game_lines": false,
+      "espn_lines": false,
+      "props": false,
+      "cost": 0,
+      "reason": "no games today"
+    },
+    "credits_remaining": 168.0,
+    "errors": []
   },
   "license": "NBA box scores and schedules: sportsdataverse / hoopR (ESPN data), https://github.com/sportsdataverse/sportsdataverse-data. Injuries and scoreboard: ESPN public site feed."
 }
