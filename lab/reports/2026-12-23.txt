@@ -18,7 +18,7 @@ NFL
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
   Game sims vs the final
-    - Last 30 days: 53 games, winner right in 33 (62%); each team's points missed by 7.1 on average, running +0.6 vs projected. Furthest-leaning stat: passing yards, -15.4 per player vs projected.
+    - Last 30 days: 52 games, winner right in 33 (63%); each team's points missed by 7.1 on average, running +0.7 vs projected. Furthest-leaning stat: passing yards, -16.2 per player vs projected.
 
 CFB
   Picks
@@ -63,4 +63,4 @@ NBA
   Game sims vs the final
     - DET 127-117 OKC (sims DET 122-126 OKC, winner ✗; team model DET 108-110 OKC, winner ✗); biggest misses: Isaiah Hartenstein 19 points (sims 10.2), Ausar Thompson 13 assists (sims 5.6)
     - TOR 102-109 WSH (sims TOR 116-115 WSH, winner ✗; team model TOR 115-110 WSH, winner ✗); biggest misses: Immanuel Quickley 40 points (sims 17.5), Ja'Kobe Walter 5 points (sims 12.9)
-    - Last 30 days: 130 games, winner right in 63 (48%); each team's points missed by 10.4 on average (the book's line by 8.6), running -3.3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 42 games, winner right in 28; final margin missed by 10.1 vs sims 13.8 and the book 10.5.
+    - Last 30 days: 125 games, winner right in 61 (49%); each team's points missed by 10.5 on average (the book's line by 8.7), running -3.5 vs projected. Furthest-leaning stat: threes, -0.2 per player vs projected. Team model (shown beside the sims): 42 games, winner right in 28; final margin missed by 10.1 vs sims 13.8 and the book 10.5.
