@@ -19,7 +19,7 @@ NFL
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
   Game sims vs the final
     - HOU 17-13 PHI (sims HOU 21-15 PHI, winner ✓); biggest misses: Nico Collins 8 receiving yards (sims 66), Xavier Hutchinson 5 receiving yards (sims 45.4)
-    - Last 30 days: 53 games, winner right in 34 (64%); each team's points missed by 7 on average, running +0.6 vs projected. Furthest-leaning stat: passing yards, -18.3 per player vs projected.
+    - Last 30 days: 54 games, winner right in 35 (65%); each team's points missed by 7 on average, running +0.5 vs projected. Furthest-leaning stat: passing yards, -19.3 per player vs projected.
 
 CFB
   Picks
@@ -50,4 +50,4 @@ NBA
     - Refit this morning on every box score through 2026-12-23; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
-    - Last 30 days: 130 games, winner right in 64 (49%); each team's points missed by 10.6 on average (the book's line by 8.8), running -3.5 vs projected. Furthest-leaning stat: threes, -0.2 per player vs projected. Team model (shown beside the sims): 51 games, winner right in 33; final margin missed by 11.7 vs sims 14.1 and the book 11.9.
+    - Last 30 days: 129 games, winner right in 63 (49%); each team's points missed by 10.7 on average (the book's line by 8.8), running -3.5 vs projected. Furthest-leaning stat: threes, -0.2 per player vs projected. Team model (shown beside the sims): 51 games, winner right in 33; final margin missed by 11.7 vs sims 14.1 and the book 11.9.
