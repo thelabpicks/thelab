@@ -1,0 +1,53 @@
+The Lab daily report, Friday, Dec 25 (results from Thursday, Dec 24)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 18-12 −3.80u
+  CFB: 87-22 +5.30u / 8-1 +1.78u
+  NBA: 146-94 +6.35u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Featured picks this season: 360 of 626 (58%).
+    - Off calibration: TD Lean: running hot (178 of 589 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (293 of 513 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (437 of 805 hit vs 61% expected).
+  Model changes
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
+  Game sims vs the final
+    - HOU 17-13 PHI (sims HOU 21-15 PHI, winner ✓); biggest misses: Nico Collins 8 receiving yards (sims 66), Xavier Hutchinson 5 receiving yards (sims 45.4)
+    - Last 30 days: 53 games, winner right in 34 (64%); each team's points missed by 7 on average, running +0.6 vs projected. Furthest-leaning stat: passing yards, -18.3 per player vs projected.
+
+CFB
+  Picks
+    - 1 pick is waiting on a final stat line: UNLV to win (ML -218). It is graded on the next refresh after the result posts.
+  How the model did
+    - Winners (2 games): 1-1 (50%). By confidence: under 60% hit 50% of 2.
+    - Spreads (2 games): 1-1 (50%). By confidence: under 60% hit 50% of 2.
+    - Totals (2 games): 0-2 (0%). By confidence: under 60% hit 0% of 2.
+    - Furthest off: Stanford at Oregon State (projected 63.5 total, scored 85, +21.5); Liberty at New Mexico (projected 45 total, scored 54, +9.0).
+    - Suggested college bets this season: 84-111 (43%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 17.9 to 8.2 points (394 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.07 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - No NBA picks were played on this day.
+  Where it was off and why
+    - Re-run with the minutes players really got, 6779 of 14309 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.5 per player vs the projection (typical miss 4.8).
+    - Team scoring: rotations scored −4.6 points per team vs projected (typical miss 12.4).
+    - Pts + Reb + Ast has run below the projections for 7 days (−1.54 per player). If it holds, that's a skewed input to correct.
+  Model changes
+    - Refit this morning on every box score through 2026-12-23; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - Last 30 days: 130 games, winner right in 64 (49%); each team's points missed by 10.6 on average (the book's line by 8.8), running -3.5 vs projected. Furthest-leaning stat: threes, -0.2 per player vs projected. Team model (shown beside the sims): 51 games, winner right in 33; final margin missed by 11.7 vs sims 14.1 and the book 11.9.
