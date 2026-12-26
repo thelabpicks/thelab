@@ -2,18 +2,29 @@ The Lab daily report, Saturday, Dec 26 (results from Friday, Dec 25)
 
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
-  NFL: 37-19 +8.41u / 18-12 −3.80u
+  NFL: 37-19 +8.41u / 18-13 −4.80u
   CFB: 88-22 +5.76u / 8-1 +1.78u
   NBA: 152-97 +6.35u / 26-12 +2.50u
 
 NFL
   Picks
-    - 3 picks are waiting on a final stat line: Jordan Love under 267.5 passing yards; James Cook to score a touchdown; Matthew Stafford under 1.5 passing TDs. They are graded on the next refresh after the result posts.
+    - Surest hit: Matthew Stafford under 1.5 passing TDs (60%), finished with 0.
+    - Miss: James Cook to score a touchdown at 64% (pick of the day). No touchdown.
+    - Miss: Jordan Love under 267.5 passing yards at 62%. Finished with 270.
   How the model did
-    - Featured picks this season: 360 of 626 (58%).
-    - Off calibration: TD Lean: running hot (178 of 589 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (293 of 513 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (437 of 805 hit vs 61% expected).
+    - Every graded prop and TD lean on 3 games: 61-74 (45%). By confidence: 70%+ hit 60% of 10, 60-70% hit 55% of 22, under 60% hit 42% of 103.
+    - Featured picks this season: 370 of 645 (57%).
+    - Off calibration: TD Lean: running hot (183 of 607 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (302 of 529 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (458 of 837 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.6 to 13.5, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.1 passes over 268). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.9 carries over 268). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 268). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.2 yards over 243). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+1.1 pct pts over 3104). Watching it; no automatic correction for this input.
+    - Biggest misses: C.J. Stroud pass yards (sim 242, had 114; efficiency); Caleb Williams pass yards (sim 226.4, had 120; team volume); Pat Bryant rec yards (sim 32.4, had 131; his role).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
@@ -33,12 +44,12 @@ CFB
     - Furthest off: San Diego State at UNLV (projected 50.6 total, scored 72, +21.4).
     - Suggested college bets this season: 84-111 (43%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (394 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.07 vs the pregame input (typical miss 7.4).
-    - Yards per play ran −0.05 vs the pregame input (typical miss 1).
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (396 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.07 vs the pregame input (typical miss 7.3).
+    - Yards per play ran −0.04 vs the pregame input (typical miss 1).
     - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
   Model changes
-    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+    - Totals: typical miss 12.4 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
 
 NBA
   Picks
