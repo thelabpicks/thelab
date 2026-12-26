@@ -50,4 +50,4 @@ NBA
     - Refit this morning on every box score through 2026-12-23; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
     - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
   Game sims vs the final
-    - Last 30 days: 126 games, winner right in 63 (50%); each team's points missed by 10.8 on average (the book's line by 9), running -3.3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 52 games, winner right in 34; final margin missed by 12.3 vs sims 14.7 and the book 12.4.
+    - Last 30 days: 127 games, winner right in 64 (50%); each team's points missed by 10.8 on average (the book's line by 9), running -3.2 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 53 games, winner right in 34; final margin missed by 12.6 vs sims 14.8 and the book 12.7.
