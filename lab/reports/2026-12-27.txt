@@ -8,12 +8,21 @@ Records count only picks at a line a sportsbook posted with a 60%+ chance at loc
 
 NFL
   Picks
-    - 1 pick is waiting on a final stat line: Anthony Gould under 2.5 receptions. It is graded on the next refresh after the result posts.
+    - Miss: Anthony Gould under 2.5 receptions at 61%. Finished with 5.
   How the model did
-    - Featured picks this season: 370 of 645 (57%).
-    - Off calibration: TD Lean: running hot (183 of 607 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (302 of 529 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (458 of 837 hit vs 61% expected).
+    - Every graded prop and TD lean on 2 games: 29-45 (39%). By confidence: 70%+ hit 33% of 3, 60-70% hit 53% of 15, under 60% hit 36% of 56.
+    - Featured picks this season: 374 of 654 (57%).
+    - Off calibration: TD Lean: running hot (187 of 617 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (304 of 535 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (467 of 851 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.8 to 13.6, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.2 passes over 272). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.9 carries over 272). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 272). Watching it; no automatic correction for this input.
+    - Yards per pass attempt keeps running above the pregame input (+0.2 yards over 247). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Snap share keeps running above the pregame input (+1.1 pct pts over 3150). Watching it; no automatic correction for this input.
+    - Biggest misses: Joe Burrow pass yards (sim 267.6, had 117; team volume); C.J. Stroud pass yards (sim 242, had 114; efficiency); Samaje Perine rush yards (sim 19.1, had 137; efficiency).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
