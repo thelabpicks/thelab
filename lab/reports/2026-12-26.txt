@@ -32,7 +32,7 @@ NFL
     - LA 13-20 SEA (sims LA 18-21 SEA, winner ✓); biggest misses: Emanuel Wilson 113 rushing yards (sims 40.9), Konata Mumpfield 73 receiving yards (sims 33)
     - BUF 24-20 DEN (sims BUF 28-25 DEN, winner ✓); biggest misses: Pat Bryant 131 receiving yards (sims 49.4), Khalil Shakir 103 receiving yards (sims 52.5)
     - GB 19-21 CHI (sims GB 23-26 CHI, winner ✓); biggest misses: Savion Williams 105 receiving yards (sims 26.8), Rome Odunze 16 receiving yards (sims 60)
-    - Last 30 days: 53 games, winner right in 35 (66%); each team's points missed by 6.7 on average, running 0 vs projected. Furthest-leaning stat: passing yards, -19.8 per player vs projected.
+    - Last 30 days: 53 games, winner right in 35 (66%); each team's points missed by 6.6 on average, running +0.3 vs projected. Furthest-leaning stat: passing yards, -19.2 per player vs projected.
 
 CFB
   Picks
