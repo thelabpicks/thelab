@@ -29,7 +29,7 @@ NFL
   Game sims vs the final
     - WAS 17-10 MIN (sims WAS 17-24 MIN, winner ✗); biggest misses: Jacory Croskey-Merritt 128 rushing yards (sims 51.5), Antonio Williams 103 receiving yards (sims 38.4)
     - CIN 41-23 IND (sims CIN 32-22 IND, winner ✓); biggest misses: Samaje Perine 137 rushing yards (sims 24.4), Ja'Marr Chase 30 receiving yards (sims 97.7)
-    - Last 30 days: 54 games, winner right in 35 (65%); each team's points missed by 6.6 on average, running +0.2 vs projected. Furthest-leaning stat: passing yards, -18.8 per player vs projected.
+    - Last 30 days: 53 games, winner right in 35 (66%); each team's points missed by 6.5 on average, running +0.3 vs projected. Furthest-leaning stat: passing yards, -17.6 per player vs projected.
 
 CFB
   Picks
