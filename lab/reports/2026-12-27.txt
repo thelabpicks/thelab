@@ -3,7 +3,7 @@ The Lab daily report, Sunday, Dec 27 (results from Saturday, Dec 26)
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 18-13 −4.80u
-  CFB: 88-22 +5.76u / 8-1 +1.78u
+  CFB: 91-23 +6.16u / 8-1 +1.78u
   NBA: 153-99 +6.35u / 26-12 +2.50u
 
 NFL
@@ -33,9 +33,14 @@ NFL
 
 CFB
   Picks
-    - 4 picks are waiting on a final stat line: James Madison to win (ML -225); North Carolina to win (ML -325); Marshall to win (ML -238); UCF to win (ML -185). They are graded on the next refresh after the result posts.
+    - Surest hit: Marshall to win (ML -238) (67%), final 41–24.
+    - Miss: North Carolina to win (ML -325) at 75%. Final 35–14.
   How the model did
-    - Suggested college bets this season: 84-111 (43%).
+    - Winners (5 games): 2-3 (40%). By confidence: 70%+ hit 0% of 1, 60-70% hit 100% of 1, under 60% hit 33% of 3.
+    - Spreads (5 games): 2-3 (40%). By confidence: under 60% hit 40% of 5.
+    - Totals (5 games): 4-1 (80%). By confidence: under 60% hit 80% of 5.
+    - Furthest off: Marshall at Central Michigan (projected 43.9 total, scored 65, +21.1); Minnesota at UCF (projected 41.7 total, scored 27, −14.7).
+    - Suggested college bets this season: 85-112 (43%).
   Where it was off and why
     - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (396 games), so most of the miss was the inputs, not chance.
     - Pace (plays) ran −0.07 vs the pregame input (typical miss 7.3).
