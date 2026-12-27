@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "ran_at": "2026-12-26T19:12:28+00:00",
+  "date": "2026-12-27",
+  "ran_at": "2026-12-27T19:17:55+00:00",
   "files": [
     {
       "file": "cfb_schedules_2010.csv",
@@ -68,8 +68,7 @@
     },
     {
       "file": "cfb_schedules_2026.csv",
-      "status": "downloaded",
-      "bytes": 257577
+      "status": "failed: HTTP Error 503: Backend.max_conn reached"
     },
     {
       "file": "team_box_2012.csv",
@@ -130,7 +129,7 @@
     {
       "file": "team_box_2026.csv",
       "status": "downloaded",
-      "bytes": 200824
+      "bytes": 201905
     },
     {
       "file": "player_box_2021.csv",
@@ -155,12 +154,12 @@
     {
       "file": "player_box_2026.csv",
       "status": "downloaded",
-      "bytes": 8859783
+      "bytes": 8901742
     },
     {
       "file": "cfb_line_odds.csv.gz",
       "status": "downloaded",
-      "bytes": 7047701
+      "bytes": 6254974
     },
     {
       "file": "pbp_stats_2014.csv",
@@ -213,26 +212,26 @@
     {
       "file": "play_by_play_2026.parquet",
       "status": "downloaded",
-      "bytes": 121365128
+      "bytes": 121751283
     }
   ],
   "espn": {
     "scoreboard": {
-      "saved": "2026-12-26.json",
-      "items": 24
+      "saved": "2026-12-27.json",
+      "items": 19
     },
     "rankings": {
-      "saved": "2026-12-26.json",
+      "saved": "2026-12-27.json",
       "items": 4
     },
     "finals": {
-      "games": 9,
-      "saved": "2026-12-26.json"
+      "games": 11,
+      "saved": "2026-12-27.json"
     }
   },
   "odds": {
-    "skipped": "would drop below the 200-credit reserve",
-    "credits_remaining": 144.0
+    "skipped": "not a line day (Tuesday and Saturday)",
+    "credits_remaining": 72.0
   },
   "license": "College football scores, schedules, closing lines and player stats: cfbfastR / CollegeFootballData.com, https://github.com/sportsdataverse/cfbfastR-data. Scoreboard: ESPN public site feed. Prices: The Odds API."
 }
