@@ -2,7 +2,7 @@ The Lab daily report, Sunday, Dec 27 (results from Saturday, Dec 26)
 
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
-  NFL: 37-19 +8.41u / 18-13 −4.80u
+  NFL: 37-19 +8.41u / 19-13 −4.80u
   CFB: 91-23 +6.16u / 8-1 +1.78u
   NBA: 153-99 +6.35u / 26-12 +2.50u
 
@@ -11,25 +11,25 @@ NFL
     - Miss: Anthony Gould under 2.5 receptions at 61%. Finished with 5.
   How the model did
     - Every graded prop and TD lean on 2 games: 29-45 (39%). By confidence: 70%+ hit 33% of 3, 60-70% hit 53% of 15, under 60% hit 36% of 56.
-    - Featured picks this season: 374 of 654 (57%).
-    - Off calibration: TD Lean: running hot (187 of 617 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (304 of 535 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (467 of 851 hit vs 61% expected).
+    - Featured picks this season: 397 of 692 (57%).
+    - Off calibration: TD Lean: running hot (196 of 655 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (323 of 568 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (496 of 907 hit vs 61% expected).
   Where it was off and why
-    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.8 to 13.6, mostly from his role.
-    - Team pass attempts keeps running below the pregame input (-1.2 passes over 272). A correction was tested on past weeks and did not help yet, so it is left alone.
-    - Team rush attempts keeps running above the pregame input (+0.9 carries over 272). A correction was tested on past weeks and did not help yet, so it is left alone.
-    - Expected players who sat out keeps running above the pregame input (+0.7 players over 272). Watching it; no automatic correction for this input.
-    - Yards per pass attempt keeps running above the pregame input (+0.2 yards over 247). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.8 to 13.5, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.1 passes over 288). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.9 carries over 288). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.7 players over 288). Watching it; no automatic correction for this input.
+    - Target share keeps running above the pregame input (+0.3 pct pts over 2089). Watching it; no automatic correction for this input.
     - Snap share keeps running above the pregame input (+1.1 pct pts over 3150). Watching it; no automatic correction for this input.
-    - Biggest misses: Joe Burrow pass yards (sim 267.6, had 117; team volume); C.J. Stroud pass yards (sim 242, had 114; efficiency); Samaje Perine rush yards (sim 19.1, had 137; efficiency).
+    - Biggest misses: Tommy DeVito pass yards (sim 214.9, had 49; team volume); Joe Burrow pass yards (sim 267.6, had 117; team volume); Caleb Douglas rec yards (sim 38.8, had 180; efficiency).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
   Game sims vs the final
     - WAS 17-10 MIN (sims WAS 17-24 MIN, winner ✗); biggest misses: Jacory Croskey-Merritt 128 rushing yards (sims 51.5), Antonio Williams 103 receiving yards (sims 38.4)
     - CIN 41-23 IND (sims CIN 32-22 IND, winner ✓); biggest misses: Samaje Perine 137 rushing yards (sims 24.4), Ja'Marr Chase 30 receiving yards (sims 97.7)
-    - Last 30 days: 53 games, winner right in 35 (66%); each team's points missed by 6.5 on average, running +0.3 vs projected. Furthest-leaning stat: passing yards, -17.6 per player vs projected.
+    - Last 30 days: 60 games, winner right in 41 (68%); each team's points missed by 6.7 on average, running -0.1 vs projected. Furthest-leaning stat: passing yards, -20.1 per player vs projected.
 
 CFB
   Picks
@@ -77,4 +77,4 @@ NBA
   Game sims vs the final
     - PHX 109-117 DAL (sims PHX 113-120 DAL, winner ✓; team model PHX 112-113 DAL, winner ✓); biggest misses: Zaccharie Risacher 3 points (sims 13.2), Santi Aldama 18 points (sims 10.7)
     - NO 110-113 BKN (sims NO 111-118 BKN, winner ✓; team model NO 111-113 BKN, winner ✓); biggest misses: Danny Wolf 0 points (sims 10.1), Bryce McGowens 0 points (sims 7.6)
-    - Last 30 days: 129 games, winner right in 65 (50%); each team's points missed by 10.8 on average (the book's line by 8.9), running -3.3 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 56 games, winner right in 37; final margin missed by 12.1 vs sims 14.3 and the book 12.1.
+    - Last 30 days: 124 games, winner right in 63 (51%); each team's points missed by 10.6 on average (the book's line by 8.9), running -2.8 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 56 games, winner right in 37; final margin missed by 12.1 vs sims 14.3 and the book 12.1.
