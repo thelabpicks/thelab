@@ -71,7 +71,7 @@ NBA
     - Unders 61% (439), overs 52% (445).
     - Furthest off among confident leans: Jalen Wilson pra (projected 8.6, had 23, line 13.5); Jalen Wilson points (projected 5, had 16, line 8.5); Al Horford pra (projected 16.6, had 6, line 8.5).
   Where it was off and why
-    - Re-run with the minutes players really got, 7123 of 15132 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 7124 of 15132 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 4.8).
     - Team scoring: rotations scored −4.7 points per team vs projected (typical miss 12.5).
     - Pts + Reb + Ast has run below the projections for 7 days (−1.70 per player). If it holds, that's a skewed input to correct.
