@@ -11,20 +11,19 @@ NFL
     - Surest hit: Chuba Hubbard to score a touchdown (64%), scored.
     - Miss: Zachariah Branch under 3.5 receptions at 62%. Finished with 4.
     - Miss: Kenyon Sadiq under 2.5 receptions at 59%. Finished with 4.
-    - 3 picks are waiting on a final stat line: Bucky Irving to score a touchdown; Bhayshul Tuten to score a touchdown; Trevor Lawrence over 1.5 passing TDs. They are graded on the next refresh after the result posts.
+    - 1 pick is waiting on a final stat line: Bucky Irving to score a touchdown. It is graded on the next refresh after the result posts.
   How the model did
-    - Every graded prop and TD lean on 8 games: 128-192 (40%). By confidence: 70%+ hit 60% of 15, 60-70% hit 55% of 58, under 60% hit 35% of 247.
-    - Featured picks this season: 397 of 692 (57%).
-    - Off calibration: TD Lean: running hot (196 of 655 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (323 of 568 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (496 of 907 hit vs 61% expected).
+    - Every graded prop and TD lean on 9 games: 152-231 (40%). By confidence: 70%+ hit 61% of 18, 60-70% hit 55% of 73, under 60% hit 35% of 292.
+    - Featured picks this season: 404 of 704 (57%).
+    - Off calibration: TD Lean: running hot (196 of 661 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (329 of 577 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (501 of 917 hit vs 61% expected).
   Where it was off and why
-    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.8 to 13.5, mostly from his role.
-    - Team pass attempts keeps running below the pregame input (-1.1 passes over 288). A correction was tested on past weeks and did not help yet, so it is left alone.
-    - Team rush attempts keeps running above the pregame input (+0.9 carries over 288). A correction was tested on past weeks and did not help yet, so it is left alone.
-    - Expected players who sat out keeps running above the pregame input (+0.7 players over 288). Watching it; no automatic correction for this input.
-    - Target share keeps running above the pregame input (+0.3 pct pts over 2089). Watching it; no automatic correction for this input.
-    - Snap share keeps running above the pregame input (+1.1 pct pts over 3150). Watching it; no automatic correction for this input.
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.7 to 13.4, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.1 passes over 290). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.9 carries over 290). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.6 players over 290). Watching it; no automatic correction for this input.
+    - Snap share keeps running above the pregame input (+1.1 pct pts over 3355). Watching it; no automatic correction for this input.
     - Biggest misses: Tommy DeVito pass yards (sim 214.9, had 49; team volume); Joe Burrow pass yards (sim 267.6, had 117; team volume); Caleb Douglas rec yards (sim 38.8, had 180; efficiency).
   Model changes
     - Adopted: catch rate correction, which tested better on recent weeks.
@@ -87,4 +86,4 @@ NBA
     - BKN 106-115 NY (sims BKN 110-110 NY, winner ✓; team model BKN 103-109 NY, winner ✓); biggest misses: Mikal Bridges 27 points (sims 13.7), Josh Hart 3 points (sims 9.2)
     - MIL 92-113 ORL (sims MIL 110-125 ORL, winner ✓; team model MIL 106-114 ORL, winner ✓); biggest misses: Kevin Porter Jr. 27 points (sims 8.7), Ryan Rollins 6 points (sims 19.4)
     - UTAH 122-117 SAC (sims UTAH 122-123 SAC, winner ✗; team model UTAH 117-112 SAC, winner ✓); biggest misses: Brice Sensabaugh 0 points (sims 12), Domantas Sabonis 25 points (sims 14.6)
-    - Last 30 days: 127 games, winner right in 65 (51%); each team's points missed by 10.7 on average (the book's line by 8.7), running -2.8 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 64 games, winner right in 44; final margin missed by 12.2 vs sims 14.2 and the book 12.1.
+    - Last 30 days: 125 games, winner right in 65 (52%); each team's points missed by 10.6 on average (the book's line by 8.7), running -2.8 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 64 games, winner right in 44; final margin missed by 12.2 vs sims 14.2 and the book 12.1.
