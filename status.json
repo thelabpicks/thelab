@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "ran_at": "2026-12-27T19:17:55+00:00",
+  "date": "2026-12-28",
+  "ran_at": "2026-12-29T00:00:12+00:00",
   "files": [
     {
       "file": "cfb_schedules_2010.csv",
@@ -68,7 +68,8 @@
     },
     {
       "file": "cfb_schedules_2026.csv",
-      "status": "failed: HTTP Error 503: Backend.max_conn reached"
+      "status": "downloaded",
+      "bytes": 257727
     },
     {
       "file": "team_box_2012.csv",
@@ -212,21 +213,21 @@
     {
       "file": "play_by_play_2026.parquet",
       "status": "downloaded",
-      "bytes": 121751283
+      "bytes": 122172121
     }
   ],
   "espn": {
     "scoreboard": {
-      "saved": "2026-12-27.json",
+      "saved": "2026-12-28.json",
       "items": 19
     },
     "rankings": {
-      "saved": "2026-12-27.json",
+      "saved": "2026-12-28.json",
       "items": 4
     },
     "finals": {
-      "games": 11,
-      "saved": "2026-12-27.json"
+      "games": 7,
+      "saved": "2026-12-28.json"
     }
   },
   "odds": {
