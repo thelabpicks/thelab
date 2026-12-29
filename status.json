@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "ran_at": "2026-12-29T00:00:12+00:00",
+  "date": "2026-12-29",
+  "ran_at": "2026-12-29T21:39:40+00:00",
   "files": [
     {
       "file": "cfb_schedules_2010.csv",
@@ -69,7 +69,7 @@
     {
       "file": "cfb_schedules_2026.csv",
       "status": "downloaded",
-      "bytes": 257727
+      "bytes": 257787
     },
     {
       "file": "team_box_2012.csv",
@@ -159,8 +159,7 @@
     },
     {
       "file": "cfb_line_odds.csv.gz",
-      "status": "downloaded",
-      "bytes": 6254974
+      "status": "kept"
     },
     {
       "file": "pbp_stats_2014.csv",
@@ -212,26 +211,25 @@
     },
     {
       "file": "play_by_play_2026.parquet",
-      "status": "downloaded",
-      "bytes": 122172121
+      "status": "kept"
     }
   ],
   "espn": {
     "scoreboard": {
-      "saved": "2026-12-28.json",
-      "items": 19
+      "saved": "2026-12-29.json",
+      "items": 17
     },
     "rankings": {
-      "saved": "2026-12-28.json",
+      "saved": "2026-12-29.json",
       "items": 4
     },
     "finals": {
       "games": 7,
-      "saved": "2026-12-28.json"
+      "saved": "2026-12-29.json"
     }
   },
   "odds": {
-    "skipped": "not a line day (Tuesday and Saturday)",
+    "skipped": "would drop below the 200-credit reserve",
     "credits_remaining": 72.0
   },
   "license": "College football scores, schedules, closing lines and player stats: cfbfastR / CollegeFootballData.com, https://github.com/sportsdataverse/cfbfastR-data. Scoreboard: ESPN public site feed. Prices: The Odds API."
