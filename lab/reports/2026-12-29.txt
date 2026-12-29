@@ -8,15 +8,22 @@ Records count only picks at a line a sportsbook posted with a 60%+ chance at loc
 
 NFL
   Picks
-    - 3 picks are waiting on a final stat line: Jared Goff under 2.5 passing TDs; Isaiah Likely over 4.5 receptions; Cam Skattebo under 48.5 rushing yards. They are graded on the next refresh after the result posts.
+    - Surest hit: Jared Goff under 2.5 passing TDs (60%), finished with 1.
   How the model did
-    - Featured picks this season: 404 of 704 (57%).
-    - Off calibration: TD Lean: running hot (196 of 661 hit vs 26% expected).
-    - Off calibration: Props Strong: running cold (329 of 577 hit vs 70% expected).
-    - Off calibration: Props Solid: running cold (501 of 917 hit vs 61% expected).
+    - Every graded prop and TD lean on 1 game: 14-17 (45%). By confidence: 70%+ hit 100% of 1, 60-70% hit 100% of 4, under 60% hit 35% of 26.
+    - Featured picks this season: 408 of 708 (58%).
+    - Off calibration: TD Lean: running hot (197 of 666 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (332 of 580 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (503 of 921 hit vs 61% expected).
+  Where it was off and why
+    - Rushing yards: knowing who played, the team's volume and each player's role would have cut the typical miss from 22.6 to 13.4, mostly from his role.
+    - Team pass attempts keeps running below the pregame input (-1.1 passes over 292). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Team rush attempts keeps running above the pregame input (+0.9 carries over 292). A correction was tested on past weeks and did not help yet, so it is left alone.
+    - Expected players who sat out keeps running above the pregame input (+0.6 players over 292). Watching it; no automatic correction for this input.
+    - Snap share keeps running above the pregame input (+1.1 pct pts over 3377). Watching it; no automatic correction for this input.
+    - Biggest misses: Tommy DeVito pass yards (sim 214.9, had 49; team volume); Joe Burrow pass yards (sim 267.6, had 117; team volume); Caleb Douglas rec yards (sim 38.8, had 180; efficiency).
   Model changes
-    - Adopted: catch rate correction, which tested better on recent weeks.
-    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
+    - Tested and rejected (no reliable gain on recent weeks): catch rate (+0.0009), yards per target (−0.0009), yards per carry (+0.0007), volume (+0.0000).
   Game sims vs the final
     - NYG 10-17 DET (sims NYG 22-28 DET, winner ✓); biggest misses: Jalin Hyatt 45 receiving yards (sims 3.6), Malachi Fields 9 receiving yards (sims 47.5)
     - Last 30 days: 56 games, winner right in 37 (66%); each team's points missed by 6.8 on average, running -0.4 vs projected. Furthest-leaning stat: passing yards, -23 per player vs projected.
