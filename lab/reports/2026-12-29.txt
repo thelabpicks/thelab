@@ -19,7 +19,7 @@ NFL
     - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0010), yards per carry (+0.0006), volume (−0.0003).
   Game sims vs the final
     - NYG 10-17 DET (sims NYG 22-28 DET, winner ✓); biggest misses: Jalin Hyatt 45 receiving yards (sims 3.6), Malachi Fields 9 receiving yards (sims 47.5)
-    - Last 30 days: 62 games, winner right in 43 (69%); each team's points missed by 6.7 on average, running -0.3 vs projected. Furthest-leaning stat: passing yards, -20 per player vs projected.
+    - Last 30 days: 56 games, winner right in 37 (66%); each team's points missed by 6.8 on average, running -0.4 vs projected. Furthest-leaning stat: passing yards, -23 per player vs projected.
 
 CFB
   Picks
