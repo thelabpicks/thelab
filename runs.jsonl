@@ -66,3 +66,4 @@
 {"date": "2026-12-27", "ran_at": "2026-12-27T19:17:55+00:00", "odds": {"skipped": "not a line day (Tuesday and Saturday)", "credits_remaining": 72.0}}
 {"date": "2026-12-28", "ran_at": "2026-12-29T00:00:12+00:00", "odds": {"skipped": "not a line day (Tuesday and Saturday)", "credits_remaining": 72.0}}
 {"date": "2026-12-29", "ran_at": "2026-12-29T21:39:40+00:00", "odds": {"skipped": "would drop below the 200-credit reserve", "credits_remaining": 72.0}}
+{"date": "2026-12-30", "ran_at": "2026-12-30T20:58:27+00:00", "odds": {"skipped": "would drop below the 200-credit reserve", "credits_remaining": 72.0}}
