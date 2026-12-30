@@ -3,7 +3,7 @@ The Lab daily report, Wednesday, Dec 30 (results from Tuesday, Dec 29)
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 19-13 −4.80u
-  CFB: 92-23 +6.51u / 9-1 +2.21u
+  CFB: 93-24 +5.95u / 9-1 +2.21u
   NBA: 161-108 +6.35u / 26-12 +2.50u
 
 NFL
@@ -21,12 +21,17 @@ NFL
 
 CFB
   Picks
-    - 2 picks are waiting on a final stat line: Clemson to win (ML -218); Oregon to win (ML -225). They are graded on the next refresh after the result posts.
+    - Surest hit: Oregon to win (ML -225) (69%), final 16–38.
+    - Miss: Clemson to win (ML -218) at 67%. Final 44–21.
   How the model did
+    - Winners (3 games): 2-1 (67%). By confidence: 70%+ hit 100% of 1, 60-70% hit 50% of 2.
+    - Spreads (3 games): 1-2 (33%). By confidence: under 60% hit 33% of 3.
+    - Totals (3 games): 2-1 (67%). By confidence: under 60% hit 67% of 3.
+    - Furthest off: Oklahoma State at Clemson (projected 49.1 total, scored 65, +15.9); East Carolina at South Carolina (projected 49.2 total, scored 62, +12.8).
     - Suggested college bets this season: 85-113 (43%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (401 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.11 vs the pregame input (typical miss 7.4).
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (406 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.09 vs the pregame input (typical miss 7.4).
     - Yards per play ran −0.04 vs the pregame input (typical miss 1).
     - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
   Model changes
