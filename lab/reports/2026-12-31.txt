@@ -1,0 +1,66 @@
+The Lab daily report, Thursday, Dec 31 (results from Wednesday, Dec 30)
+
+Records (top 10 / picks of the day, season):
+Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
+  NFL: 37-19 +8.41u / 19-13 −4.80u
+  CFB: 93-24 +5.95u / 9-1 +2.21u
+  NBA: 167-110 +6.35u / 26-12 +2.50u
+
+NFL
+  Picks
+    - No NFL picks were played on this day.
+  How the model did
+    - Featured picks this season: 408 of 708 (58%).
+    - Off calibration: TD Lean: running hot (197 of 666 hit vs 26% expected).
+    - Off calibration: Props Strong: running cold (332 of 580 hit vs 70% expected).
+    - Off calibration: Props Solid: running cold (503 of 921 hit vs 61% expected).
+  Model changes
+    - Tested and rejected (no reliable gain on recent weeks): catch rate (+0.0009), yards per target (−0.0009), yards per carry (+0.0007), volume (+0.0000).
+  Game sims vs the final
+    - Last 30 days: 51 games, winner right in 35 (69%); each team's points missed by 6.8 on average, running -0.6 vs projected. Furthest-leaning stat: passing yards, -23.4 per player vs projected.
+
+CFB
+  Picks
+    - 3 picks are waiting on a final stat line: Auburn to win (ML -485); Kentucky to win (ML -185); Utah to win (ML -110). They are graded on the next refresh after the result posts.
+  How the model did
+    - Winners (1 game): 1-0 (100%). By confidence: 60-70% hit 100% of 1.
+    - Spreads (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
+    - Totals (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
+    - Furthest off: Houston at Oregon (projected 59.4 total, scored 54, −5.4).
+    - Suggested college bets this season: 85-113 (43%).
+  Where it was off and why
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (406 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.09 vs the pregame input (typical miss 7.4).
+    - Yards per play ran −0.04 vs the pregame input (typical miss 1).
+    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+  Model changes
+    - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
+
+NBA
+  Picks
+    - Surest hit: Marcus Smart under 4.5 assists (63%), finished with 2.
+    - Miss: Kentavious Caldwell-Pope under 1.5 threes made at 63%. Finished with 3.
+    - Miss: Isaiah Joe under 3.5 rebounds at 62%. Finished with 4.
+    - Miss: Matas Buzelis over 1.5 assists at 55%. Finished with 1.
+    - Miss: Mikal Bridges over 2.5 assists at 55%. Finished with 0.
+    - Miss: Reed Sheppard under 3.5 assists at 55%. Finished with 5.
+    - Miss: Yaxel Lendeborg over 5.5 assists at 55%. Finished with 2.
+    - Miss: Jabari Smith Jr. under 2.5 threes made at 55%. Finished with 4.
+  How the model did
+    - Every lean the model made on 6 games: 244-188 (56%). By confidence: 70%+ hit 96% of 24, 60-70% hit 73% of 45, under 60% hit 52% of 363.
+    - Unders 57% (225), overs 56% (207).
+    - Furthest off among confident leans: Deandre Ayton pra (projected 14.3, had 4, line 6.5).
+  Where it was off and why
+    - Re-run with the minutes players really got, 7446 of 15786 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
+    - Minutes ran −0.5 per player vs the projection (typical miss 4.8).
+    - Team scoring: rotations scored −4.7 points per team vs projected (typical miss 12.5).
+    - Pts + Reb + Ast has run below the projections for 7 days (−1.65 per player). If it holds, that's a skewed input to correct.
+  Model changes
+    - Refit this morning on every box score through 2026-12-30; 5 of 5 markets passed the test on unseen games (assists, points, pra, rebounds, threes).
+    - Team scoring correction kept: 65%+ leans hit 67% with it vs 66% without on unseen seasons.
+  Game sims vs the final
+    - PHI 117-123 PHX (sims PHI 113-109 PHX, winner ✗; team model PHI 110-111 PHX, winner ✓); biggest misses: Jaylen Brown 36 points (sims 18.7), Miles Bridges 33 points (sims 16.9)
+    - NY 115-111 UTAH (sims NY 109-121 UTAH, winner ✗; team model NY 113-108 UTAH, winner ✓); biggest misses: Svi Mykhailiuk 23 points (sims 9.5), OG Anunoby 25 points (sims 15.4)
+    - BOS 115-100 CHI (sims BOS 111-116 CHI, winner ✗; team model BOS 117-108 CHI, winner ✓); biggest misses: Payton Pritchard 27 points (sims 14.2), Caleb Wilson 3 points (sims 12.8)
+    - NO 97-115 DET (sims NO 103-124 DET, winner ✓; team model NO 106-115 DET, winner ✓); biggest misses: Bennedict Mathurin 20 points (sims 4.3), Paul Reed 2 points (sims 12.6)
+    - Last 30 days: 130 games, winner right in 64 (49%); each team's points missed by 10.8 on average (the book's line by 8.8), running -2.5 vs projected. Furthest-leaning stat: assists, -0.3 per player vs projected. Team model (shown beside the sims): 78 games, winner right in 56; final margin missed by 11.5 vs sims 14.2 and the book 11.4.
