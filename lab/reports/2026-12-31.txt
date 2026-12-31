@@ -15,7 +15,8 @@ NFL
     - Off calibration: Props Strong: running cold (332 of 580 hit vs 70% expected).
     - Off calibration: Props Solid: running cold (503 of 921 hit vs 61% expected).
   Model changes
-    - Tested and rejected (no reliable gain on recent weeks): catch rate (+0.0009), yards per target (−0.0009), yards per carry (+0.0007), volume (+0.0000).
+    - Adopted: catch rate correction, which tested better on recent weeks.
+    - Tested and rejected (no reliable gain on recent weeks): yards per target (−0.0003), yards per carry (+0.0003), volume (+0.0003).
   Game sims vs the final
     - Last 30 days: 51 games, winner right in 35 (69%); each team's points missed by 6.8 on average, running -0.6 vs projected. Furthest-leaning stat: passing yards, -23.4 per player vs projected.
 
