@@ -3,7 +3,7 @@ The Lab daily report, Thursday, Dec 31 (results from Wednesday, Dec 30)
 Records (top 10 / picks of the day, season):
 Records count only picks at a line a sportsbook posted with a 60%+ chance at lock; units risk 1 unit a pick at the price shown.
   NFL: 37-19 +8.41u / 19-13 −4.80u
-  CFB: 93-24 +5.95u / 9-1 +2.21u
+  CFB: 94-25 +5.16u / 10-1 +2.42u
   NBA: 167-110 +6.35u / 26-12 +2.50u
 
 NFL
@@ -21,18 +21,19 @@ NFL
 
 CFB
   Picks
-    - 3 picks are waiting on a final stat line: Auburn to win (ML -485); Kentucky to win (ML -185); Utah to win (ML -110). They are graded on the next refresh after the result posts.
+    - Surest hit: Auburn to win (ML -485) (87%), final 17–61.
+    - Miss: Kentucky to win (ML -185) at 65%. Final 27–20.
   How the model did
-    - Winners (1 game): 1-0 (100%). By confidence: 60-70% hit 100% of 1.
-    - Spreads (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
-    - Totals (1 game): 1-0 (100%). By confidence: under 60% hit 100% of 1.
-    - Furthest off: Houston at Oregon (projected 59.4 total, scored 54, −5.4).
+    - Winners (4 games): 3-1 (75%). By confidence: 70%+ hit 100% of 1, 60-70% hit 50% of 2, under 60% hit 100% of 1.
+    - Spreads (4 games): 3-1 (75%). By confidence: under 60% hit 75% of 4.
+    - Totals (4 games): 3-1 (75%). By confidence: under 60% hit 75% of 4.
+    - Furthest off: Louisville at Auburn (projected 51.2 total, scored 78, +26.8); Miami at Utah (projected 61.3 total, scored 53, −8.3).
     - Suggested college bets this season: 85-113 (43%).
   Where it was off and why
-    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (406 games), so most of the miss was the inputs, not chance.
-    - Pace (plays) ran −0.09 vs the pregame input (typical miss 7.4).
+    - Re-run with the real plays, yards per play and turnovers, the total's typical miss falls from 18 to 8.2 points (409 games), so most of the miss was the inputs, not chance.
+    - Pace (plays) ran −0.09 vs the pregame input (typical miss 7.3).
     - Yards per play ran −0.04 vs the pregame input (typical miss 1).
-    - Turnovers ran +0.03 vs the pregame input (typical miss 0.9).
+    - Turnovers ran +0.04 vs the pregame input (typical miss 0.9).
   Model changes
     - Totals: typical miss 12.3 points vs 12.2 for the closing line. Ratings refit every morning on the newest finals; new inputs ship only after testing better in the Monday review.
 
