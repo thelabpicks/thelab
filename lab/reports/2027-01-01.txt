@@ -54,7 +54,7 @@ NBA
     - Unders 62% (319), overs 54% (338).
     - Furthest off among confident leans: Ryan Conwell pra (projected 6.8, had 20, line 10.5); Ryan Conwell points (projected 4.9, had 17, line 8.5); Brook Lopez pra (projected 20, had 13, line 13.5).
   Where it was off and why
-    - Re-run with the minutes players really got, 7569 of 16063 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
+    - Re-run with the minutes players really got, 7569 of 16064 losing leans would have been right, so minutes caused 47% of the misses and production the rest (last 2 weeks).
     - Minutes ran −0.5 per player vs the projection (typical miss 4.8).
     - Team scoring: rotations scored −4.7 points per team vs projected (typical miss 12.5).
   Model changes
