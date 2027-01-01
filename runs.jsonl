@@ -293,3 +293,4 @@
 {"date": "2026-12-31", "ran_at": "2027-01-01T02:06:42+00:00", "box_scores": {"season": 2027, "games": 497, "player_rows": 10955, "last_game_date": "2026-12-30"}, "odds": {"kept": "2026-12-31.json"}}
 {"date": "2026-12-31", "ran_at": "2027-01-01T03:00:05+00:00", "box_scores": {"season": 2027, "games": 497, "player_rows": 10955, "last_game_date": "2026-12-30"}, "odds": {"kept": "2026-12-31.json"}}
 {"date": "2027-01-01", "ran_at": "2027-01-01T10:24:17+00:00", "box_scores": {"season": 2027, "games": 497, "player_rows": 10955, "last_game_date": "2026-12-30"}, "odds": {"saved": "2027-01-01.json", "game_lines": 0, "props": 0, "credits_remaining": 500.0, "errors": []}}
+{"date": "2027-01-01", "ran_at": "2027-01-01T15:55:26+00:00", "box_scores": {"season": 2027, "games": 497, "player_rows": 10955, "last_game_date": "2026-12-30"}, "odds": {"kept": "2027-01-01.json"}}
