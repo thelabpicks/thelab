@@ -68,3 +68,4 @@
 {"date": "2026-12-29", "ran_at": "2026-12-29T21:39:40+00:00", "odds": {"skipped": "would drop below the 200-credit reserve", "credits_remaining": 72.0}}
 {"date": "2026-12-30", "ran_at": "2026-12-30T20:58:27+00:00", "odds": {"skipped": "would drop below the 200-credit reserve", "credits_remaining": 72.0}}
 {"date": "2026-12-31", "ran_at": "2026-12-31T21:08:05+00:00", "odds": {"skipped": "would drop below the 200-credit reserve", "credits_remaining": 72.0}}
+{"date": "2027-01-01", "ran_at": "2027-01-01T21:31:11+00:00", "odds": {"saved": "2027-01-01.json", "game_lines": 240, "team_totals": 0, "props": 0, "credits_remaining": 494.0, "errors": []}}
